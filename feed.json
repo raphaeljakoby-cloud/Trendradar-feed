@@ -1,0 +1,94 @@
+{
+  "format": "radar-feed",
+  "version": 1,
+  "erstellt": "2026-11-28T10:00:00+00:00",
+  "radare": [
+    {
+      "id": "technik",
+      "name": "Technik-Radar",
+      "stand": "2026-11-28",
+      "eintraege": [
+        {
+          "titel": "SPIELDATEN – App-Test",
+          "bereich": "Hinweis",
+          "tag": "stabil",
+          "kurztext": "Dieser Feed enthält Beispieldaten für den ersten App-Test. Echte Daten kommen, sobald der lokale Export läuft.",
+          "quellen": [],
+          "datum": "2026-11-28",
+          "ring": "Beobachten"
+        },
+        {
+          "titel": "Beispiel: Color Dithering im Slicer",
+          "bereich": "Multimaterial & Farbe",
+          "tag": "neu",
+          "kurztext": "Farbverläufe mit wenigen Filamenten durch Rastern statt Farbwechsel.",
+          "quellen": [
+            {
+              "titel": "Quelle (Beispiel)",
+              "url": "https://github.com/SoftFever/OrcaSlicer/releases"
+            }
+          ],
+          "datum": "2026-11-28",
+          "ring": "Testen",
+          "prio": 77
+        },
+        {
+          "titel": "Beispiel: Slicer-Update",
+          "bereich": "Slicer & Firmware",
+          "tag": "steigt",
+          "kurztext": "Neue Version mit verbesserten Stützstrukturen.",
+          "quellen": [
+            {
+              "titel": "Quelle (Beispiel)",
+              "url": "https://github.com/bambulab/BambuStudio/releases"
+            }
+          ],
+          "datum": "2026-11-28",
+          "ring": "Beobachten",
+          "prio": 54
+        },
+        {
+          "titel": "Beispiel: Text-to-CAD",
+          "bereich": "KI & Automatisierung",
+          "tag": "steigt",
+          "kurztext": "Parametrische Modelle per Sprache – noch unzuverlässig bei Passungen.",
+          "quellen": [],
+          "datum": "2026-11-28",
+          "ring": "Beobachten",
+          "prio": 48
+        }
+      ]
+    },
+    {
+      "id": "trend",
+      "name": "Trend-Radar",
+      "stand": "2026-11-28",
+      "eintraege": [
+        {
+          "titel": "Beispiel: Personalisierte Weihnachtsanhänger",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Saisonal stark, gut für Kleinserien mit Namen.",
+          "quellen": [],
+          "datum": "2026-11-28"
+        },
+        {
+          "titel": "Beispiel: Kabelorganizer für Schreibtische",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Dauerbrenner, B2B-tauglich für Büroausstatter.",
+          "quellen": [],
+          "datum": "2026-11-28"
+        },
+        {
+          "titel": "Beispiel: Messe Formnext",
+          "bereich": "Info",
+          "tag": "",
+          "kurztext": "Branchentreff für additive Fertigung.",
+          "quellen": [],
+          "datum": "2026-11-28"
+        }
+      ]
+    }
+  ]
+}
