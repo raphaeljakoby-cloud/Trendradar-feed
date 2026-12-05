@@ -1,92 +1,932 @@
 {
   "format": "radar-feed",
   "version": 1,
-  "erstellt": "2026-11-28T10:00:00+00:00",
+  "erstellt": "2026-12-05T22:52:03+00:00",
   "radare": [
     {
       "id": "technik",
       "name": "Technik-Radar",
-      "stand": "2026-11-28",
+      "stand": "2026-12-05",
       "eintraege": [
         {
-          "titel": "SPIELDATEN – App-Test",
-          "bereich": "Hinweis",
-          "tag": "stabil",
-          "kurztext": "Dieser Feed enthält Beispieldaten für den ersten App-Test. Echte Daten kommen, sobald der lokale Export läuft.",
-          "quellen": [],
-          "datum": "2026-11-28",
-          "ring": "Beobachten"
-        },
-        {
-          "titel": "Beispiel: Color Dithering im Slicer",
+          "titel": "Toolchanger & Mehrkopf",
           "bereich": "Multimaterial & Farbe",
-          "tag": "neu",
-          "kurztext": "Farbverläufe mit wenigen Filamenten durch Rastern statt Farbwechsel.",
+          "tag": "mega",
+          "kurztext": "Toolchanger kommen in die Breite: Bambu P3C und Snapmaker U1 (4 Köpfe, unter 900 $) senken die Einstiegskosten.",
           "quellen": [
             {
-              "titel": "Quelle (Beispiel)",
-              "url": "https://github.com/SoftFever/OrcaSlicer/releases"
+              "titel": "🦖 Self-Balancing Dinosaur #3dprinting #3dprinted #snapmakeru1 #toys #dinosaur #diy #fun #games",
+              "url": "https://www.youtube.com/shorts/PdnJmQINi-k"
+            },
+            {
+              "titel": "Naughty Santa Surprise Box 🎅🎁 #3dprinting #3dprinted #snapmakeru1 #christmas #giftbox #surprisebox",
+              "url": "https://www.youtube.com/shorts/BUBdO65ykZY"
+            },
+            {
+              "titel": "U1 Video Guide: How to Print a CMYK Color Lithophane (Snapmaker Lab)",
+              "url": "https://www.youtube.com/watch?v=pq9xEkrLUx0"
+            },
+            {
+              "titel": "🌿Knitted-Texture Planter & Vase Set #3dprinting #3dprinted #snapmakeru1 #vase #planter #knitted #diy",
+              "url": "https://www.youtube.com/shorts/eQZqbyH2zyw"
             }
           ],
           "datum": "2026-11-28",
-          "ring": "Testen",
-          "prio": 77
+          "ring": "Einsetzen",
+          "prio": 70
         },
         {
-          "titel": "Beispiel: Slicer-Update",
+          "titel": "Druckfarm & Kleinserie",
+          "bereich": "Workflow & Kleinserie",
+          "tag": "neu",
+          "kurztext": "Bambu Lab zeigt, wie ein Kleinbetrieb seine Druckfarm skaliert; der Rest der Treffer ist Industrie (Metallpulver, Luftfahrt).",
+          "quellen": [
+            {
+              "titel": "Markforged erweitert industriellen 3D-Drucker FX10 um Kupfer",
+              "url": "https://3druck.com/industrie/markforged-erweitert-industriellen-3d-drucker-fx10-um-kupfer-51166680"
+            },
+            {
+              "titel": "Equispheres wins $4 million FedDev Ontario award",
+              "url": "https://www.voxelmatters.com/equispheres-wins-4-million-feddev-ontario-award"
+            },
+            {
+              "titel": "AMPulse Asia: From Investment to Ignition",
+              "url": "https://3dprint.com/338048/ampulse-asia-from-investment-to-ignition"
+            },
+            {
+              "titel": "3D-Druckfarm: Windy Ridge Makers verkürzt Fertigungszeiten mit Bambu-Lab-Druckern",
+              "url": "https://3druck.com/case-studies/3d-druckfarm-windy-ridge-makers-verkuerzt-fertigungszeiten-mit-bambu-lab-druckern-37166591"
+            }
+          ],
+          "datum": "2026-12-04",
+          "ring": "Testen",
+          "prio": 63
+        },
+        {
+          "titel": "Spülabfall & Purge",
+          "bereich": "Multimaterial & Farbe",
+          "tag": "steigt",
+          "kurztext": "Gleichzeitig Berichte, dass Slicer-Spülmengen nicht stimmen.",
+          "quellen": [
+            {
+              "titel": "Snapmaker U1 Brings Purge-Free, Four-Toolhead Printing to the Desktop for Under $900",
+              "url": "https://3dprintingindustry.com/news/snapmaker-u1-brings-purge-free-four-toolhead-printing-to-the-desktop-for-under-900-257284"
+            },
+            {
+              "titel": "OrcaSlicer V2.5.2 Official Release",
+              "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.2"
+            },
+            {
+              "titel": "INDX - First layer issues - initial purge doesn't wipe the nozzle properly",
+              "url": "https://www.reddit.com/r/prusa3d/comments/1xwzk9z/indx_first_layer_issues_initial_purge_doesnt_wipe"
+            },
+            {
+              "titel": "Flush shown zero but still pooping a lot during multi print",
+              "url": "https://www.reddit.com/r/OrcaSlicer/comments/1xtnerz/flush_shown_zero_but_still_pooping_a_lot_during"
+            }
+          ],
+          "datum": "2026-11-29",
+          "ring": "Testen",
+          "prio": 61
+        },
+        {
+          "titel": "Color Dithering & Halftoning",
+          "bereich": "Multimaterial & Farbe",
+          "tag": "mega",
+          "kurztext": "",
+          "quellen": [
+            {
+              "titel": "Full-Color Resin 3D Printing for $1,299 - Lynxel at Formnext 2026",
+              "url": "https://www.youtube.com/watch?v=HUKpgCukus8"
+            },
+            {
+              "titel": "Mix your own colors with Bambu Studio. 🎄",
+              "url": "https://www.youtube.com/shorts/XWqmiJfhMn4"
+            },
+            {
+              "titel": "Fraunhofer IGD Makes Metal 3D Printing Simulations Up to 100x Faster",
+              "url": "https://3dprintingindustry.com/news/fraunhofer-igd-makes-metal-3d-printing-simulations-up-to-100x-faster-257388"
+            },
+            {
+              "titel": "Mehr als nur Drucken: Wie der LONGER ePrint über 20 kreative Techniken für die Desktop-Personalisierung kombiniert",
+              "url": "https://www.3dnatives.com/de/longer-eprint-kreative-techniken-desktop-personalisierung-16112026"
+            }
+          ],
+          "datum": "2026-12-04",
+          "ring": "Einsetzen",
+          "prio": 60
+        },
+        {
+          "titel": "Code-CAD (CadQuery & Co.)",
+          "bereich": "KI & Automatisierung",
+          "tag": "mega",
+          "kurztext": "Neues Open-Source „Text-to-CAD, headless CAD for agents“ und ein CAD-Generierungs-Benchmark (PySWBench). Direkt relevant für 3D-Gen/Bauteil-Assistent: vermutlich Ideen für Agenten-Workflows und Bewertung.",
+          "quellen": [
+            {
+              "titel": "v0.14.0",
+              "url": "https://github.com/gumyr/build123d/releases/tag/v0.14.0"
+            },
+            {
+              "titel": "Show HN: TypePart – Text to CAD that measures the part it made",
+              "url": "https://typepart.com"
+            },
+            {
+              "titel": "ParamaCraft: Browser-Tool formt Druckmodelle per Schieberegler, Desktop-App entwirft Teile mit KI-Agent",
+              "url": "https://3druck.com/programme/paramacraft-browser-tool-formt-druckmodelle-per-schieberegler-desktop-app-entwirft-teile-mit-ki-agent-53166671"
+            },
+            {
+              "titel": "astrodingra/brepline (image-to-3d)",
+              "url": "https://huggingface.co/astrodingra/brepline"
+            }
+          ],
+          "datum": "2026-12-01",
+          "ring": "Testen",
+          "prio": 55
+        },
+        {
+          "titel": "Multimaterial-Verbindungen",
+          "bereich": "Multimaterial & Farbe",
+          "tag": "steigt",
+          "kurztext": "Bambu P3C mit 7-fach-Werkzeugwechsler für 1.149 € macht Toolchanger-Multimaterial günstig – Mitbewerber holen beim Multimaterial auf. Fraunhofer zeigt Funktionsintegration in Druckteile.",
+          "quellen": [
+            {
+              "titel": "Bambu Lab Launches P3C with Flagship Technology at Half the Price, Plus MakerKids",
+              "url": "https://3dprint.com/337814/bambu-lab-brings-flagship-3d-printing-to-half-the-price-and-targets-a-new-generation-of-makers"
+            },
+            {
+              "titel": "WAAM3D upgrades MiniWAAM with dual-wire feeding as standard for multi-material metal parts",
+              "url": "https://3dprintingindustry.com/news/waam3d-upgrades-miniwaam-with-dual-wire-feeding-as-standard-for-multi-material-metal-parts-257404"
+            },
+            {
+              "titel": "Bambu Lab P3C vorgestellt: 3D-Drucker mit 7-fachem Werkzeugwechsler für 1.149 Euro",
+              "url": "https://3druck.com/drucker-und-produkte/bambu-lab-p3c-werkzeugwechsler-41166237"
+            },
+            {
+              "titel": "Bambu Lab P3C. Now live in your space.",
+              "url": "https://www.youtube.com/watch?v=cOQaOv190UA"
+            }
+          ],
+          "datum": "2026-12-01",
+          "ring": "Beobachten",
+          "prio": 44
+        },
+        {
+          "titel": "Neue Drucker",
+          "bereich": "Hardware",
+          "tag": "mega",
+          "kurztext": "Übrige Meldungen betreffen Industrie-AM (EOS, Massivit, AMT-Insolvenz) ohne direkten Bezug.",
+          "quellen": [
+            {
+              "titel": "MIT builds LUCID, an implantable ultrasound device for brain drug delivery",
+              "url": "https://www.voxelmatters.com/mit-builds-lucid-an-implantable-ultrasound-device-for-brain-drug-delivery"
+            },
+            {
+              "titel": "3D medicine printer arrives at a Rotterdam hospital",
+              "url": "https://www.voxelmatters.com/3d-medicine-printer-arrives-at-a-rotterdam-hospital"
+            },
+            {
+              "titel": "INNOSPACE flies SEBIT rocket in preparation for commercial launch services",
+              "url": "https://www.voxelmatters.com/innospace-flies-sebit-rocket-in-preparation-for-commercial-launch-services"
+            },
+            {
+              "titel": "Bambu Lab launches year-end sale with 3D printers starting at $199",
+              "url": "https://3dprintingindustry.com/news/bambu-lab-launches-year-end-sale-with-3d-printers-starting-at-199-257708"
+            }
+          ],
+          "datum": "2026-12-03",
+          "ring": "Beobachten",
+          "prio": 40
+        },
+        {
+          "titel": "Qualitätskontrolle & Kalibrierung",
+          "bereich": "Workflow & Kleinserie",
+          "tag": "steigt",
+          "kurztext": "Viele Beiträge zu Kalibrierproblemen bei Toolchangern (v. a. Prusa INDX) und ASA-Kalibrierung.",
+          "quellen": [
+            {
+              "titel": "Show HN: Tacit, silent speech headphones that work without calibration",
+              "url": "https://news.ycombinator.com/item?id=50762807"
+            },
+            {
+              "titel": "How Proximity Sensors Enable Automated Build-Plate Calibration",
+              "url": "https://3dprint.com/337910/how-proximity-sensors-enable-automated-build-plate-calibration"
+            },
+            {
+              "titel": "OrcaSlicer V2.5.3 Official Release",
+              "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3"
+            },
+            {
+              "titel": "CORE One+ INDX: Tool 8 scraped into the tool offset sensor during calibration. Has anyone seen this?",
+              "url": "https://www.reddit.com/r/prusa3d/comments/1xy7mpo/core_one_indx_tool_8_scraped_into_the_tool_offset"
+            }
+          ],
+          "datum": "2026-11-26",
+          "ring": "Beobachten",
+          "prio": 38
+        },
+        {
+          "titel": "Nahtstellen & Oberflächen",
           "bereich": "Slicer & Firmware",
           "tag": "steigt",
-          "kurztext": "Neue Version mit verbesserten Stützstrukturen.",
+          "kurztext": "Strick-Texturen für Vasen/Übertöpfe und Ironing für glatte Deckflächen tauchen auf; OrcaSlicer 2.5.3 ist erschienen.",
           "quellen": [
             {
-              "titel": "Quelle (Beispiel)",
-              "url": "https://github.com/bambulab/BambuStudio/releases"
+              "titel": "🌿Knitted-Texture Planter & Vase Set #3dprinting #3dprinted #snapmakeru1 #vase #planter #knitted #diy",
+              "url": "https://www.youtube.com/shorts/eQZqbyH2zyw"
+            },
+            {
+              "titel": "Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images",
+              "url": "https://arxiv.org/abs/2612.01372v1"
+            },
+            {
+              "titel": "HeatGen: Intrinsic Texture Diffusion with Heat-Closed Chart Tokens",
+              "url": "https://arxiv.org/abs/2611.39999v1"
+            },
+            {
+              "titel": "OrcaSlicer V2.5.3 Official Release",
+              "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3"
+            }
+          ],
+          "datum": "2026-12-04",
+          "ring": "Testen",
+          "prio": 38
+        },
+        {
+          "titel": "Bild-/Text-zu-3D",
+          "bereich": "KI & Automatisierung",
+          "tag": "mega",
+          "kurztext": "Viele neue Bild-zu-3D-Modelle auf Hugging Face (u. a. TripoSR-Ableger, brepline).",
+          "quellen": [
+            {
+              "titel": "sazid63/qwen2-5-3b-archspec-lora (text-to-3d)",
+              "url": "https://huggingface.co/sazid63/qwen2-5-3b-archspec-lora"
+            },
+            {
+              "titel": "ricardoe123/TRELLIS.2-4B (image-to-3d)",
+              "url": "https://huggingface.co/ricardoe123/TRELLIS.2-4B"
+            },
+            {
+              "titel": "HaploApps/trellis-text-coreml (text-to-3d)",
+              "url": "https://huggingface.co/HaploApps/trellis-text-coreml"
+            },
+            {
+              "titel": "MGTK/FoundSurface-1.3B (image-to-3d)",
+              "url": "https://huggingface.co/MGTK/FoundSurface-1.3B"
+            }
+          ],
+          "datum": "2026-12-01",
+          "ring": "Beobachten",
+          "prio": 35
+        },
+        {
+          "titel": "Düsen, Hotends & Zubehör",
+          "bereich": "Hardware",
+          "tag": "mega",
+          "kurztext": "Viel Bewegung um Formnext (QIDI Dual-Nozzle, WASP) und Prusa INDX-Probleme (TPU, Purge).",
+          "quellen": [
+            {
+              "titel": "Glow in the Dark 3D Prints: 6 Creative Ideas and Printing Tips",
+              "url": "https://blog.snapmaker.com/blog/glow-in-the-dark-3d-prints"
+            },
+            {
+              "titel": "Snapmaker U1 Brings Purge-Free, Four-Toolhead Printing to the Desktop for Under $900",
+              "url": "https://3dprintingindustry.com/news/snapmaker-u1-brings-purge-free-four-toolhead-printing-to-the-desktop-for-under-900-257284"
+            },
+            {
+              "titel": "Rapid Fusion and LEAM Co-Design Heated Nozzle to Print Certified PEEK and PEI at Large Scale",
+              "url": "https://3dprintingindustry.com/news/rapid-fusion-and-leam-co-design-heated-nozzle-to-print-certified-peek-and-pei-at-large-scale-257219"
+            },
+            {
+              "titel": "Black Friday 2026 3D printing deals: printers, scanners, filament and upgrades",
+              "url": "https://3dprintingindustry.com/news/black-friday-2026-3d-printing-deals-printers-scanners-filament-and-upgrades-257275"
+            }
+          ],
+          "datum": "2026-11-21",
+          "ring": "Beobachten",
+          "prio": 35
+        },
+        {
+          "titel": "Slicer-Updates",
+          "bereich": "Slicer & Firmware",
+          "tag": "mega",
+          "kurztext": "OrcaSlicer 2.5.2 ist offiziell erschienen, PrusaSlicer 3.0 wird angekündigt. Crash-Meldungen zu Orca deuten auf Kinderkrankheiten.",
+          "quellen": [
+            {
+              "titel": "Mix your own colors with Bambu Studio. 🎄",
+              "url": "https://www.youtube.com/shorts/XWqmiJfhMn4"
+            },
+            {
+              "titel": "OrcaSlicer V2.5.3 Official Release",
+              "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3"
+            },
+            {
+              "titel": "PrusaSlicer 3.0.0 | Sidebar Transparency",
+              "url": "https://www.youtube.com/shorts/Y188LPFq3KA"
+            },
+            {
+              "titel": "bambu-cli: Kommandozeilen-Tool slicet, überträgt und startet Drucke auf Bambu-Lab-Druckern",
+              "url": "https://3druck.com/programme/bambu-cli-kommandozeilen-tool-slicet-uebertraegt-und-startet-drucke-auf-bambu-lab-druckern-30166250"
+            }
+          ],
+          "datum": "2026-11-22",
+          "ring": "Beobachten",
+          "prio": 35
+        },
+        {
+          "titel": "Claude Code & KI-Assistenten",
+          "bereich": "KI & Automatisierung",
+          "tag": "neu",
+          "kurztext": "Laufende Claude-Code-Updates (v2.1.334/335) und diverse Agenten-Tools auf HN; nichts davon zielt direkt auf CAD/3D-Druck. Für 3D-Gen/CadQuery-Workflow nur indirekt relevant.",
+          "quellen": [
+            {
+              "titel": "v2.1.337",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+            },
+            {
+              "titel": "ParamaCraft: Browser-Tool formt Druckmodelle per Schieberegler, Desktop-App entwirft Teile mit KI-Agent",
+              "url": "https://3druck.com/programme/paramacraft-browser-tool-formt-druckmodelle-per-schieberegler-desktop-app-entwirft-teile-mit-ki-agent-53166671"
+            },
+            {
+              "titel": "Mirdain One: Autonomer 3D-Drucker mit KI-Agent geht in die Reservierung",
+              "url": "https://3druck.com/drucker-und-produkte/mirdain-one-autonomer-3d-drucker-mit-ki-agent-geht-in-die-reservierung-58166637"
+            },
+            {
+              "titel": "Benny Yuan-Chen Guo: Von KI-generierten Spielzeugen zu industriellem CAD – Tripos Vision für die Zukunft des 3D-Drucks",
+              "url": "https://3druck.com/programme/benny-yuan-chen-guo-von-ki-generierten-spielzeugen-zu-industriellem-cad-tripos-vision-fuer-die-zukunft-des-3d-drucks-03166628"
+            }
+          ],
+          "datum": "2026-12-03",
+          "ring": "Beobachten",
+          "prio": 34
+        },
+        {
+          "titel": "Holz + Druck",
+          "bereich": "Hybrid & Formenbau",
+          "tag": "neu",
+          "kurztext": "Einzelbeispiele: Dübel-Monitorregal mit eigenem Design-Tool, Holzwerker nutzt Multifarbdruck.",
+          "quellen": [
+            {
+              "titel": "Catch some rays on 3D printed Loop sunbeds",
+              "url": "https://www.voxelmatters.com/catch-some-rays-on-3d-printed-loop-sunbeds"
+            },
+            {
+              "titel": "🎄 Christmas Chimney Advent Calendar 🎅📅 #3dprinting #3dprinted #snapmakeru1 #christmas #candy #sweet",
+              "url": "https://www.youtube.com/shorts/m06jTQLjATY"
+            },
+            {
+              "titel": "Swiss to test wood in space, see if they can stick with it",
+              "url": "https://www.theregister.com/offbeat/2026/11/30/swiss-to-test-wood-in-space-see-if-they-can-stick-with-it/5313429"
+            },
+            {
+              "titel": "I couldn’t find a dowel monitor shelf that fit my desk, so I built a tool to design one. Would love honest feedback",
+              "url": "https://www.reddit.com/r/BambuLab/comments/1xvfqxp/i_couldnt_find_a_dowel_monitor_shelf_that_fit_my"
+            }
+          ],
+          "datum": "2026-12-01",
+          "ring": "Beobachten",
+          "prio": 34
+        },
+        {
+          "titel": "Technische Filamente",
+          "bereich": "Material",
+          "tag": "steigt",
+          "kurztext": "Treffer betreffen PEEK/PEI auf Industriedruckern (INTAMSYS, AON3D, Rapid Fusion) und Medizin. Vermutlich nicht mit den vorhandenen Druckern umsetzbar; PA-GF/PPA-CF bleiben das Mittel für Funktionsteile.",
+          "quellen": [
+            {
+              "titel": "Wie AON3D den Hochtemperatur-3D-Druck zuverlässiger machen will",
+              "url": "https://www.3dnatives.com/de/aon3d-hylo-3d-drucker-03122026"
+            },
+            {
+              "titel": "EOS HELIOR Makes Drone Parts 40% Faster for Shapeways’ Light-Show Swarms",
+              "url": "https://3dprintingindustry.com/news/eos-helior-makes-drone-parts-40-faster-for-shapeways-light-show-swarms-257425"
+            },
+            {
+              "titel": "SINTX completes 3D printing facility for silicon nitride–PEEK implants",
+              "url": "https://www.voxelmatters.com/sintx-completes-3d-printing-facility-for-silicon-nitride-peek-implants"
+            },
+            {
+              "titel": "SINTX Completes 3D Printing Facility for Patient-Specific Silicon Nitride-PEEK Implants",
+              "url": "https://3dprintingindustry.com/news/sintx-completes-3d-printing-facility-for-patient-specific-silicon-nitride-peek-implants-257435"
+            }
+          ],
+          "datum": "2026-12-04",
+          "ring": "Beobachten",
+          "prio": 33
+        },
+        {
+          "titel": "Bilddruck mit Schichtfarben",
+          "bereich": "Multimaterial & Farbe",
+          "tag": "steigt",
+          "kurztext": "Hueforge und Farb-Lithophane (Snapmaker Lab) bleiben beliebt.",
+          "quellen": [
+            {
+              "titel": "U1 Video Guide: How to Print a CMYK Color Lithophane (Snapmaker Lab)",
+              "url": "https://www.youtube.com/watch?v=pq9xEkrLUx0"
+            },
+            {
+              "titel": "29 kostenlose Tools für den 3D-Druck: Modelle erstellen, bearbeiten und reparieren – Übersicht 2026",
+              "url": "https://3druck.com/programme/kostenlose-tools-3d-druck-uebersicht-44162321"
+            },
+            {
+              "titel": "Turn Your Favorite Photo into a Color Lithophane with Snapmaker Lab",
+              "url": "https://blog.snapmaker.com/blog/turn-your-favorite-photo-into-a-color-lithophane-with-snapmaker-lab"
+            },
+            {
+              "titel": "Print of the Month: Mandalorian Monochrome Lithophane",
+              "url": "https://www.reddit.com/r/prusa3d/comments/1xy8t61/print_of_the_month_mandalorian_monochrome"
+            }
+          ],
+          "datum": "2026-11-21",
+          "ring": "Beobachten",
+          "prio": 33
+        },
+        {
+          "titel": "Neue Filamente & Effekte",
+          "bereich": "Material",
+          "tag": "mega",
+          "kurztext": "",
+          "quellen": [
+            {
+              "titel": "Stop Using Matte PLA for Thin Functional Parts",
+              "url": "https://www.youtube.com/shorts/67TLeYtp_aE"
+            },
+            {
+              "titel": "🎄 Christmas Chimney Advent Calendar 🎅📅 #3dprinting #3dprinted #snapmakeru1 #christmas #candy #sweet",
+              "url": "https://www.youtube.com/shorts/m06jTQLjATY"
+            },
+            {
+              "titel": "Fraunhofer ILT Repairs Landing Gear Without Replacing It",
+              "url": "https://3dprintingindustry.com/news/fraunhofer-ilt-repairs-landing-gear-without-replacing-it-257526"
+            },
+            {
+              "titel": "🎄👛 3D Printed Christmas Bag #3dprinting #snapmakeru1 #christmas #bags #merrychristmas #diy #gift",
+              "url": "https://www.youtube.com/shorts/35AQe0ydxTs"
+            }
+          ],
+          "datum": "2026-12-03",
+          "ring": "Testen",
+          "prio": 30
+        },
+        {
+          "titel": "Nachbearbeitung & Finish",
+          "bereich": "Workflow & Kleinserie",
+          "tag": "steigt",
+          "kurztext": "Meist Pulver-/Metall-Nachbearbeitung.",
+          "quellen": [
+            {
+              "titel": "The End of AMT and What Comes Next",
+              "url": "https://3dprint.com/338123/the-end-of-amt-and-what-comes-next"
+            },
+            {
+              "titel": "Stratasys unveils the H550",
+              "url": "https://develop3d.com/3d-printing/stratasys-unveils-the-h550"
+            },
+            {
+              "titel": "3D Printing Tips EP. 2: Still Using Full Brims? Try This Trick!",
+              "url": "https://www.youtube.com/shorts/D_tSlV3LZ3c"
+            },
+            {
+              "titel": "Bambu Lab S1 | 3D Scanner",
+              "url": "https://www.youtube.com/watch?v=OPW4twsbbaI"
+            }
+          ],
+          "datum": "2026-11-25",
+          "ring": "Beobachten",
+          "prio": 28
+        },
+        {
+          "titel": "Metall + Druck",
+          "bereich": "Hybrid & Formenbau",
+          "tag": "stabil",
+          "kurztext": "Galvanisieren von Drucken taucht vereinzelt auf.",
+          "quellen": [
+            {
+              "titel": "3D-Druck ermöglicht neue Konstruktionsansätze für Elektromotoren",
+              "url": "https://3druck.com/forschung/3d-druck-ermoeglicht-neue-konstruktionsansaetze-fuer-elektromotoren-54166320"
+            },
+            {
+              "titel": "My latest 3D print with electroplating",
+              "url": "https://www.reddit.com/r/3Dprinting/comments/1xvezx4/my_latest_3d_print_with_electroplating"
+            },
+            {
+              "titel": "DRAFT: Decoding and Reconstructing 3D Room Layouts from fMRI and Camera Trajectories",
+              "url": "https://arxiv.org/abs/2610.31108v1"
+            },
+            {
+              "titel": "That sinking feeling when your ring rolls into the sink drain.",
+              "url": "https://www.youtube.com/shorts/7-3LTaK0eeA"
+            }
+          ],
+          "datum": "2026-11-26",
+          "ring": "Beobachten",
+          "prio": 24
+        },
+        {
+          "titel": "Nicht-planar & G-Code-Design",
+          "bereich": "Slicer & Firmware",
+          "tag": "stabil",
+          "kurztext": "Neue nicht-planare Slicer (z. B. PancakeSlicer) versprechen glattere Oberseiten. Auf Bambu-Druckern vermutlich nur mit Risiko (Kollision Druckkopf) nutzbar; arXiv-Treffer sind größtenteils fachfremd.",
+          "quellen": [
+            {
+              "titel": "Printing Smooth Upper Surfaces with a Non-Planar Slicer",
+              "url": "https://hackaday.com/2026/11/15/printing-smooth-upper-surfaces-with-a-non-planar-slicer"
+            },
+            {
+              "titel": "PancakeSlicer: Self-hostable and non-planar slicer for 3D Printing",
+              "url": "https://github.com/ZimengXiong/PancakeSlicer"
+            },
+            {
+              "titel": "The signature-changing soft-gluon term as a possible source of non-planar $ζ_2$ terms at small $x$ in the non-singlet q…",
+              "url": "https://arxiv.org/abs/2610.40823v1"
+            },
+            {
+              "titel": "quARtet Marker: A 3D-Printable Multi-Tag Fiducial for Robust Near-Frontal Pose Estimation",
+              "url": "https://arxiv.org/abs/2610.01072v2"
             }
           ],
           "datum": "2026-11-28",
           "ring": "Beobachten",
-          "prio": 54
+          "prio": 19
         },
         {
-          "titel": "Beispiel: Text-to-CAD",
-          "bereich": "KI & Automatisierung",
-          "tag": "steigt",
-          "kurztext": "Parametrische Modelle per Sprache – noch unzuverlässig bei Passungen.",
-          "quellen": [],
+          "titel": "Metallguss & Lost-PLA",
+          "bereich": "Hybrid & Formenbau",
+          "tag": "neu",
+          "kurztext": "Fabri automatisiert Feinguss mit gedruckten Modellen; sonst Industrie-SLA/Keramik.",
+          "quellen": [
+            {
+              "titel": "Rangeview fertigt keramische Gussformen für Turbinenbauteile per 3D-Druck",
+              "url": "https://3druck.com/case-studies/rangeview-fertigt-keramische-gussformen-fuer-turbinenbauteile-per-3d-druck-46166678"
+            },
+            {
+              "titel": "3D Systems Receives $9 Million Order for SLA Systems for Metal Casting",
+              "url": "https://3dprint.com/338051/3d-systems-gets-9-million-order-for-sla-systems"
+            },
+            {
+              "titel": "v2.1.336",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
+            },
+            {
+              "titel": "Rangeview closes $43 million Series A with Sequoia Capital",
+              "url": "https://www.voxelmatters.com/rangeview-closes-43-million-series-a-with-sequoia-capital"
+            }
+          ],
+          "datum": "2026-12-01",
+          "ring": "Ignorieren",
+          "prio": 17
+        },
+        {
+          "titel": "Trocknung & Lagerung",
+          "bereich": "Material",
+          "tag": "stabil",
+          "kurztext": "Trocknung ist für PA-GF/PPA-CF wichtig, die Datenlage hier aber dünn.",
+          "quellen": [
+            {
+              "titel": "AMS 3H Silica Dry Box with Hygrometer (H3C)",
+              "url": "https://www.reddit.com/r/BambuLab/comments/1xu7m5d/ams_3h_silica_dry_box_with_hygrometer_h3c"
+            }
+          ],
           "datum": "2026-11-28",
           "ring": "Beobachten",
-          "prio": 48
+          "prio": 14
+        },
+        {
+          "titel": "Metall- & Keramikfilament",
+          "bereich": "Material",
+          "tag": "neu",
+          "kurztext": "Treffer handeln von SLS (EOS HELIOR, TPU-Gitter), Forschung und Mondstaub, nicht von Metall-/Keramikfilament für FDM. Kein Bezug zu den vorhandenen Geräten.",
+          "quellen": [
+            {
+              "titel": "Futurewave Prints a Screenless Fitness Tracker Band",
+              "url": "https://3dprintingindustry.com/news/futurewave-prints-a-screenless-fitness-tracker-band-257695"
+            },
+            {
+              "titel": "Futurewave’s Lattice, an SLS printed TPU mesh for a stylish fitness tracker band",
+              "url": "https://www.voxelmatters.com/futurewaves-lattice-an-sls-printed-tpu-mesh-for-a-stylish-fitness-tracker-band"
+            },
+            {
+              "titel": "EOS HELIOR Makes Drone Parts 40% Faster for Shapeways’ Light-Show Swarms",
+              "url": "https://3dprintingindustry.com/news/eos-helior-makes-drone-parts-40-faster-for-shapeways-light-show-swarms-257425"
+            },
+            {
+              "titel": "EOS Presents HELIOR Triple-Laser SLS Platform at Formnext 2026: Technical Specifications and Pricing",
+              "url": "https://3dprintingindustry.com/news/eos-presents-helior-triple-laser-sls-platform-at-formnext-2026-technical-specifications-and-pricing-256919"
+            }
+          ],
+          "datum": "2026-12-04",
+          "ring": "Ignorieren",
+          "prio": 12
+        },
+        {
+          "titel": "Keramik & Schlickerguss",
+          "bereich": "Hybrid & Formenbau",
+          "tag": "steigt",
+          "kurztext": "Meldungen betreffen industriellen Keramik-AM (Lithoz, 3DCERAM-Buyout, Implantate, Rüstung) – für ein FDM-Kleingewerbe ohne Keramikanlage nicht nutzbar.",
+          "quellen": [
+            {
+              "titel": "3D Printing News Briefs, December 2, 2026: Software Integration, Defense, Ceramics, & More",
+              "url": "https://3dprint.com/337894/3d-printing-news-briefs-12-2-2026"
+            },
+            {
+              "titel": "Australian Munitions Plant to Bring In Ceramic 3D Printing with US$10M Queensland Grant",
+              "url": "https://3dprintingindustry.com/news/australian-munitions-plant-to-bring-in-ceramic-3d-printing-with-us10m-queensland-grant-257551"
+            },
+            {
+              "titel": "SINTX completes 3D printing facility for silicon nitride–PEEK implants",
+              "url": "https://www.voxelmatters.com/sintx-completes-3d-printing-facility-for-silicon-nitride-peek-implants"
+            },
+            {
+              "titel": "Sinto Exits 3DCERAM as Employees Take Over Ceramic AM Firm in Management Buyout",
+              "url": "https://3dprintingindustry.com/news/sinto-exits-3dceram-as-employees-take-over-ceramic-am-firm-in-management-buyout-257460"
+            }
+          ],
+          "datum": "2026-12-03",
+          "ring": "Ignorieren",
+          "prio": 11
+        },
+        {
+          "titel": "Firmware & Klipper",
+          "bereich": "Slicer & Firmware",
+          "tag": "steigt",
+          "kurztext": "Klipper v0.14.0 und Prusa-Firmware – betrifft Bambu-Drucker nicht (geschlossene Firmware).",
+          "quellen": [
+            {
+              "titel": "docs: Note the release of v0.14.0",
+              "url": "https://github.com/Klipper3d/klipper/releases/tag/v0.14.0"
+            },
+            {
+              "titel": "OrcaSlicer + Klipper = METAL 3D PRINTER?!",
+              "url": "https://www.youtube.com/shorts/o2gAHBxndEc"
+            },
+            {
+              "titel": "Can I replace my Raspberry Pi 4 with this ARM-based mini PC for Klipper?",
+              "url": "https://www.reddit.com/r/klippers/comments/1xyaucq/can_i_replace_my_raspberry_pi_4_with_this"
+            },
+            {
+              "titel": "New firmwares out 8.0.2 and 8.0.3-beta – with sources!",
+              "url": "https://www.reddit.com/r/prusa3d/comments/1xxqt7k/new_firmwares_out_802_and_803beta_with_sources"
+            }
+          ],
+          "datum": "2026-11-25",
+          "ring": "Ignorieren",
+          "prio": 11
+        },
+        {
+          "titel": "Festigkeit durch Pfadplanung",
+          "bereich": "Slicer & Firmware",
+          "tag": "stabil",
+          "kurztext": "",
+          "quellen": [
+            {
+              "titel": "3D-Druck: Hydrogel verstärkt sich durch mechanische Belastung",
+              "url": "https://3druck.com/forschung/3d-druck-hydrogel-verstaerkt-sich-durch-mechanische-belastung-27166214"
+            }
+          ],
+          "datum": "2026-11-26",
+          "ring": "Ignorieren",
+          "prio": 5
         }
       ]
     },
     {
       "id": "trend",
       "name": "Trend-Radar",
-      "stand": "2026-11-28",
+      "stand": "2026-12-05",
       "eintraege": [
         {
-          "titel": "Beispiel: Personalisierte Weihnachtsanhänger",
+          "titel": "Filament-Neuheiten",
           "bereich": "Produktidee",
           "tag": "",
-          "kurztext": "Saisonal stark, gut für Kleinserien mit Namen.",
-          "quellen": [],
+          "kurztext": "Slant 3D rät von mattem PLA für dünne Funktionsteile ab, Snapmaker zeigt Ideen mit nachleuchtendem Filament.",
+          "quellen": [
+            {
+              "titel": "Slant 3D: Stop Using Matte PLA for Thin Functional Parts",
+              "url": "https://www.youtube.com/shorts/67TLeYtp_aE"
+            },
+            {
+              "titel": "Snapmaker Blog: Glow in the Dark 3D Prints: 6 Creative Ideas and Printing Tips",
+              "url": "https://blog.snapmaker.com/blog/glow-in-the-dark-3d-prints"
+            },
+            {
+              "titel": "VoxelMatters: Velletri museum returns Roman sundial to display with 3D printing",
+              "url": "https://www.voxelmatters.com/velletri-museum-returns-roman-sundial-to-display-with-3d-printed-lions-paw"
+            }
+          ],
+          "datum": "2026-12-05"
+        },
+        {
+          "titel": "Spielzeug / Fidget",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Gelenkige Tiere (Drachen, Schmetterling), Spielzeug-Armbrust und Weihnachtsdeko als Kurzvideos mit hohen Aufrufzahlen.",
+          "quellen": [
+            {
+              "titel": "3Druck.com: CRAFT: Forschende entwickeln feinfühlige Roboterhand aus dem 3D-Drucke",
+              "url": "https://3druck.com/industrie/craft-forschende-entwickeln-feinfuehlige-roboterhand-aus-dem-3d-drucker-fuer-600-us-dollar-49166679"
+            },
+            {
+              "titel": "Snapmaker: 🦖 Self-Balancing Dinosaur #3dprinting #3dprinted #snapmakeru1 #toys #d",
+              "url": "https://www.youtube.com/shorts/PdnJmQINi-k"
+            },
+            {
+              "titel": "3Druck.com: Benny Yuan-Chen Guo: Von KI-generierten Spielzeugen zu industriellem C",
+              "url": "https://3druck.com/programme/benny-yuan-chen-guo-von-ki-generierten-spielzeugen-zu-industriellem-cad-tripos-vision-fuer-die-zukunft-des-3d-drucks-03166628"
+            },
+            {
+              "titel": "3Druck.com: Mikronadelpflaster zur Wundversorgung: Laserverfahren als Alternative",
+              "url": "https://3druck.com/forschung/mikronadelpflaster-zur-wundversorgung-laserverfahren-als-alternative-zum-3d-druck-12166589"
+            }
+          ],
           "datum": "2026-11-28"
         },
         {
-          "titel": "Beispiel: Kabelorganizer für Schreibtische",
+          "titel": "Weihnachten / Saison",
           "bereich": "Produktidee",
           "tag": "",
-          "kurztext": "Dauerbrenner, B2B-tauglich für Büroausstatter.",
-          "quellen": [],
+          "kurztext": "Kurz vor Weihnachten dominieren Adventskalender, Geschenkboxen und saisonale Deko-Kurzvideos; dazu Black-Friday-Angebote in der Fachpresse.",
+          "quellen": [
+            {
+              "titel": "Make: Magazine: 11 Maker Gifts for the Holidays",
+              "url": "https://makezine.com/article/maker-news/11-maker-gifts-for-the-holidays"
+            },
+            {
+              "titel": "Snapmaker: Naughty Santa Surprise Box 🎅🎁 #3dprinting #3dprinted #snapmakeru1 #chr",
+              "url": "https://www.youtube.com/shorts/BUBdO65ykZY"
+            },
+            {
+              "titel": "Snapmaker: 🎄 Christmas Chimney Advent Calendar 🎅📅 #3dprinting #3dprinted #snapmak",
+              "url": "https://www.youtube.com/shorts/m06jTQLjATY"
+            },
+            {
+              "titel": "Snapmaker: 🎄👛 3D Printed Christmas Bag #3dprinting #snapmakeru1 #christmas #bags",
+              "url": "https://www.youtube.com/shorts/35AQe0ydxTs"
+            }
+          ],
+          "datum": "2026-12-01"
+        },
+        {
+          "titel": "Lampen / Licht",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Neben Industrie-News zeigt ein Hersteller-Video farbige CMYK-Lithophanien; das Thema Farb-Lithophanie bleibt sichtbar.",
+          "quellen": [
+            {
+              "titel": "3D Printing Industry: Caltech and Harvard researchers turn microalgae into 3D printable comp",
+              "url": "https://3dprintingindustry.com/news/caltech-and-harvard-researchers-turn-microalgae-into-3d-printable-composites-257705"
+            },
+            {
+              "titel": "Snapmaker: U1 Video Guide: How to Print a CMYK Color Lithophane (Snapmaker Lab)",
+              "url": "https://www.youtube.com/watch?v=pq9xEkrLUx0"
+            },
+            {
+              "titel": "3D Printing Industry: LaserBond explores carbide alternatives amid tungsten supply chain ris",
+              "url": "https://3dprintingindustry.com/news/laserbond-explores-carbide-alternatives-amid-tungsten-supply-chain-risks-257615"
+            },
+            {
+              "titel": "3D Printing Industry: EOS HELIOR Makes Drone Parts 40% Faster for Shapeways’ Light-Show Swar",
+              "url": "https://3dprintingindustry.com/news/eos-helior-makes-drone-parts-40-faster-for-shapeways-light-show-swarms-257425"
+            }
+          ],
+          "datum": "2026-12-04"
+        },
+        {
+          "titel": "TPU / Flexibel",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Belastungstests flexibler Drucke, flexibles PETG (G-Flex) als TPU-Alternative und Diskussionen um harte TPU-Sorten.",
+          "quellen": [
+            {
+              "titel": "3Druck.com: CRAFT: Forschende entwickeln feinfühlige Roboterhand aus dem 3D-Drucke",
+              "url": "https://3druck.com/industrie/craft-forschende-entwickeln-feinfuehlige-roboterhand-aus-dem-3d-drucker-fuer-600-us-dollar-49166679"
+            },
+            {
+              "titel": "Maker's Muse: Testing rigid, flexible and HAIRY 3D prints to destruction!",
+              "url": "https://www.youtube.com/watch?v=yY3ZyM7z6lk"
+            },
+            {
+              "titel": "3D Printing Industry: Futurewave Prints a Screenless Fitness Tracker Band",
+              "url": "https://3dprintingindustry.com/news/futurewave-prints-a-screenless-fitness-tracker-band-257695"
+            },
+            {
+              "titel": "3Druck.com: Mikronadelpflaster zur Wundversorgung: Laserverfahren als Alternative",
+              "url": "https://3druck.com/forschung/mikronadelpflaster-zur-wundversorgung-laserverfahren-als-alternative-zum-3d-druck-12166589"
+            }
+          ],
           "datum": "2026-11-28"
         },
         {
-          "titel": "Beispiel: Messe Formnext",
+          "titel": "Ersatzteile / Reparatur",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Mehrere Berichte zu Ersatzteilfertigung per Reverse Engineering und Reparatur statt Neukauf (Marine, Drohnen, Pumpenlaufrad); Slant 3D wirbt für On-Demand-Fertigung statt Spritzguss.",
+          "quellen": [
+            {
+              "titel": "VoxelMatters: SP3D’s THEIA AI outputs editable SolidWorks and Siemens NX models from",
+              "url": "https://www.voxelmatters.com/sp3ds-new-theia-ai-outputs-editable-solidworks-and-siemens-nx-models-from-2d-drawings"
+            },
+            {
+              "titel": "Slant 3D: Why traditional plastic manufacturing is broken",
+              "url": "https://www.youtube.com/shorts/sjmxuRjYni0"
+            },
+            {
+              "titel": "VoxelMatters: NAVSUP WSS making AM a standard sourcing option for submarine parts",
+              "url": "https://www.voxelmatters.com/navsup-wss-making-am-a-standard-sourcing-option-for-submarine-parts"
+            },
+            {
+              "titel": "3D Printing Industry: Fraunhofer ILT Repairs Landing Gear Without Replacing It",
+              "url": "https://3dprintingindustry.com/news/fraunhofer-ilt-repairs-landing-gear-without-replacing-it-257526"
+            }
+          ],
+          "datum": "2026-11-29"
+        },
+        {
+          "titel": "Schilder / Personalisierung",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Wenig Substanz: Branchen-News und ein Video zu beweglichen Schlüsselanhängern als Druckvorlage.",
+          "quellen": [
+            {
+              "titel": "VoxelMatters: Shapeways changes its logo and focuses on companies developing hardwar",
+              "url": "https://www.voxelmatters.com/shapeways-changes-its-logo-and-focuses-on-companies-developing-hardware"
+            },
+            {
+              "titel": "STL Flix 3D Printing: Articulated dragon keychain STL files for FDM printing. Each baby drag",
+              "url": "https://www.youtube.com/shorts/jNvznzcZPNY"
+            },
+            {
+              "titel": "3D Printing Industry: Tekna Signs Long-Term Titanium and Aluminum Powder Supply Agreement wi",
+              "url": "https://3dprintingindustry.com/news/tekna-signs-long-term-titanium-and-aluminum-powder-supply-agreement-with-safran-257669"
+            }
+          ],
+          "datum": "2026-12-04"
+        },
+        {
+          "titel": "Slicer / Software",
           "bereich": "Info",
           "tag": "",
-          "kurztext": "Branchentreff für additive Fertigung.",
-          "quellen": [],
-          "datum": "2026-11-28"
+          "kurztext": "FreeCAD 26.3 mit neuem Release-Rhythmus und Defeaturing, Bambu Studio zeigt Farbmischung, dazu Browser-Tools für parametrische Modelle und SOLIDWORKS 2027.",
+          "quellen": [
+            {
+              "titel": "Make Magazin (heise): Werkstatt-Projekt: Halterungen mit Tinkercad",
+              "url": "https://www.heise.de/ratgeber/Werkstatt-Projekt-Halterungen-mit-Tinkercad-11545063.html"
+            },
+            {
+              "titel": "Bambu Lab: Mix your own colors with Bambu Studio. 🎄",
+              "url": "https://www.youtube.com/shorts/XWqmiJfhMn4"
+            }
+          ],
+          "datum": ""
+        },
+        {
+          "titel": "Neue Drucker / Hardware",
+          "bereich": "Info",
+          "tag": "",
+          "kurztext": "Bambu Lab bringt den P3C mit Flaggschiff-Technik zum halben Preis; daneben Industrie-News (AMT-Insolvenz, Großformat-AM, DED-Reparatur).",
+          "quellen": [
+            {
+              "titel": "VoxelMatters: INNOSPACE flies SEBIT rocket in preparation for commercial launch serv",
+              "url": "https://www.voxelmatters.com/innospace-flies-sebit-rocket-in-preparation-for-commercial-launch-services"
+            },
+            {
+              "titel": "Snapmaker: U1 Video Guide: How to Print a CMYK Color Lithophane (Snapmaker Lab)",
+              "url": "https://www.youtube.com/watch?v=pq9xEkrLUx0"
+            }
+          ],
+          "datum": ""
+        },
+        {
+          "titel": "Druckfarm / Business",
+          "bereich": "Info",
+          "tag": "",
+          "kurztext": "Slant 3D zeigt seine 1000-Maschinen-Farm und warnt vor reinem Gewinnstreben; Verkaufstipps für Etsy und Märkte; AMT ist insolvent.",
+          "quellen": [
+            {
+              "titel": "3Druck.com: Markforged erweitert industriellen 3D-Drucker FX10 um Kupfer",
+              "url": "https://3druck.com/industrie/markforged-erweitert-industriellen-3d-drucker-fx10-um-kupfer-51166680"
+            },
+            {
+              "titel": "Slant 3D: AI Built a Product Business in a Weekend",
+              "url": "https://www.youtube.com/shorts/GfLe3Nf-pck"
+            }
+          ],
+          "datum": ""
+        },
+        {
+          "titel": "Resin / SLA",
+          "bereich": "Info",
+          "tag": "",
+          "kurztext": "Industrie-News zu SLA-Anlagen, neuen Harzen und keramischem Druck; dazu Rückblick auf die Erfindung der Stereolithografie.",
+          "quellen": [
+            {
+              "titel": "VoxelMatters: Orange Maker now licensing rotational SLA 3D printing",
+              "url": "https://www.voxelmatters.com/orange-maker-now-licensing-rotational-sla-3d-printing"
+            },
+            {
+              "titel": "3D Printing Nerd: Full-Color Resin 3D Printing for $1,299 - Lynxel at Formnext 2026",
+              "url": "https://www.youtube.com/watch?v=HUKpgCukus8"
+            }
+          ],
+          "datum": ""
         }
       ]
     }
