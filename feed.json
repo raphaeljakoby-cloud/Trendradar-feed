@@ -1,12 +1,12 @@
 {
   "format": "radar-feed",
   "version": 1,
-  "erstellt": "2026-12-05T22:52:03+00:00",
+  "erstellt": "2026-12-06T12:11:55+00:00",
   "radare": [
     {
       "id": "technik",
       "name": "Technik-Radar",
-      "stand": "2026-12-05",
+      "stand": "2026-12-06",
       "eintraege": [
         {
           "titel": "Toolchanger & Mehrkopf",
@@ -14,6 +14,10 @@
           "tag": "mega",
           "kurztext": "Toolchanger kommen in die Breite: Bambu P3C und Snapmaker U1 (4 Köpfe, unter 900 $) senken die Einstiegskosten.",
           "quellen": [
+            {
+              "titel": "\"Shut Up and Take My Money!💸\" #3dprinting #3dprinted #snapmakeru1 #memes #greetingcard #futurama",
+              "url": "https://www.youtube.com/shorts/b_8n-uTGuqk"
+            },
             {
               "titel": "🦖 Self-Balancing Dinosaur #3dprinting #3dprinted #snapmakeru1 #toys #dinosaur #diy #fun #games",
               "url": "https://www.youtube.com/shorts/PdnJmQINi-k"
@@ -25,10 +29,6 @@
             {
               "titel": "U1 Video Guide: How to Print a CMYK Color Lithophane (Snapmaker Lab)",
               "url": "https://www.youtube.com/watch?v=pq9xEkrLUx0"
-            },
-            {
-              "titel": "🌿Knitted-Texture Planter & Vase Set #3dprinting #3dprinted #snapmakeru1 #vase #planter #knitted #diy",
-              "url": "https://www.youtube.com/shorts/eQZqbyH2zyw"
             }
           ],
           "datum": "2026-11-28",
@@ -42,20 +42,20 @@
           "kurztext": "Bambu Lab zeigt, wie ein Kleinbetrieb seine Druckfarm skaliert; der Rest der Treffer ist Industrie (Metallpulver, Luftfahrt).",
           "quellen": [
             {
+              "titel": "Ursa Major wins Anduril contract to develop mid-sized solid rocket motor",
+              "url": "https://www.voxelmatters.com/ursa-major-wins-anduril-contract-to-develop-mid-sized-solid-rocket-motor"
+            },
+            {
+              "titel": "Fraunhofer IFAM Dresden plans SIREN research facility",
+              "url": "https://www.voxelmatters.com/fraunhofer-ifam-dresden-plans-siren-research-facility"
+            },
+            {
               "titel": "Markforged erweitert industriellen 3D-Drucker FX10 um Kupfer",
               "url": "https://3druck.com/industrie/markforged-erweitert-industriellen-3d-drucker-fx10-um-kupfer-51166680"
             },
             {
               "titel": "Equispheres wins $4 million FedDev Ontario award",
               "url": "https://www.voxelmatters.com/equispheres-wins-4-million-feddev-ontario-award"
-            },
-            {
-              "titel": "AMPulse Asia: From Investment to Ignition",
-              "url": "https://3dprint.com/338048/ampulse-asia-from-investment-to-ignition"
-            },
-            {
-              "titel": "3D-Druckfarm: Windy Ridge Makers verkürzt Fertigungszeiten mit Bambu-Lab-Druckern",
-              "url": "https://3druck.com/case-studies/3d-druckfarm-windy-ridge-makers-verkuerzt-fertigungszeiten-mit-bambu-lab-druckern-37166591"
             }
           ],
           "datum": "2026-12-04",
@@ -90,33 +90,6 @@
           "prio": 61
         },
         {
-          "titel": "Color Dithering & Halftoning",
-          "bereich": "Multimaterial & Farbe",
-          "tag": "mega",
-          "kurztext": "",
-          "quellen": [
-            {
-              "titel": "Full-Color Resin 3D Printing for $1,299 - Lynxel at Formnext 2026",
-              "url": "https://www.youtube.com/watch?v=HUKpgCukus8"
-            },
-            {
-              "titel": "Mix your own colors with Bambu Studio. 🎄",
-              "url": "https://www.youtube.com/shorts/XWqmiJfhMn4"
-            },
-            {
-              "titel": "Fraunhofer IGD Makes Metal 3D Printing Simulations Up to 100x Faster",
-              "url": "https://3dprintingindustry.com/news/fraunhofer-igd-makes-metal-3d-printing-simulations-up-to-100x-faster-257388"
-            },
-            {
-              "titel": "Mehr als nur Drucken: Wie der LONGER ePrint über 20 kreative Techniken für die Desktop-Personalisierung kombiniert",
-              "url": "https://www.3dnatives.com/de/longer-eprint-kreative-techniken-desktop-personalisierung-16112026"
-            }
-          ],
-          "datum": "2026-12-04",
-          "ring": "Einsetzen",
-          "prio": 60
-        },
-        {
           "titel": "Code-CAD (CadQuery & Co.)",
           "bereich": "KI & Automatisierung",
           "tag": "mega",
@@ -142,6 +115,33 @@
           "datum": "2026-12-01",
           "ring": "Testen",
           "prio": 55
+        },
+        {
+          "titel": "Color Dithering & Halftoning",
+          "bereich": "Multimaterial & Farbe",
+          "tag": "neu",
+          "kurztext": "Bambu Studio bietet laut Hersteller-Titel jetzt eigenes Farbmischen; Full-Color-Druck ist auf Messen Thema.",
+          "quellen": [
+            {
+              "titel": "This Is What FULL Color 3D Printing Looks Like!",
+              "url": "https://www.youtube.com/watch?v=i1SrK-pOhyA"
+            },
+            {
+              "titel": "Full-Color Resin 3D Printing for $1,299 - Lynxel at Formnext 2026",
+              "url": "https://www.youtube.com/watch?v=HUKpgCukus8"
+            },
+            {
+              "titel": "Mix your own colors with Bambu Studio. 🎄",
+              "url": "https://www.youtube.com/shorts/XWqmiJfhMn4"
+            },
+            {
+              "titel": "Fraunhofer IGD Makes Metal 3D Printing Simulations Up to 100x Faster",
+              "url": "https://3dprintingindustry.com/news/fraunhofer-igd-makes-metal-3d-printing-simulations-up-to-100x-faster-257388"
+            }
+          ],
+          "datum": "2026-12-06",
+          "ring": "Testen",
+          "prio": 52
         },
         {
           "titel": "Multimaterial-Verbindungen",
@@ -204,6 +204,10 @@
           "kurztext": "Viele Beiträge zu Kalibrierproblemen bei Toolchangern (v. a. Prusa INDX) und ASA-Kalibrierung.",
           "quellen": [
             {
+              "titel": "RIT Dubai wins Guinness World Record for tallest 3D printed minaret",
+              "url": "https://www.voxelmatters.com/rit-dubai-wins-guinness-world-record-for-tallest-3d-printed-minaret"
+            },
+            {
               "titel": "Show HN: Tacit, silent speech headphones that work without calibration",
               "url": "https://news.ycombinator.com/item?id=50762807"
             },
@@ -214,41 +218,10 @@
             {
               "titel": "OrcaSlicer V2.5.3 Official Release",
               "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3"
-            },
-            {
-              "titel": "CORE One+ INDX: Tool 8 scraped into the tool offset sensor during calibration. Has anyone seen this?",
-              "url": "https://www.reddit.com/r/prusa3d/comments/1xy7mpo/core_one_indx_tool_8_scraped_into_the_tool_offset"
             }
           ],
           "datum": "2026-11-26",
           "ring": "Beobachten",
-          "prio": 38
-        },
-        {
-          "titel": "Nahtstellen & Oberflächen",
-          "bereich": "Slicer & Firmware",
-          "tag": "steigt",
-          "kurztext": "Strick-Texturen für Vasen/Übertöpfe und Ironing für glatte Deckflächen tauchen auf; OrcaSlicer 2.5.3 ist erschienen.",
-          "quellen": [
-            {
-              "titel": "🌿Knitted-Texture Planter & Vase Set #3dprinting #3dprinted #snapmakeru1 #vase #planter #knitted #diy",
-              "url": "https://www.youtube.com/shorts/eQZqbyH2zyw"
-            },
-            {
-              "titel": "Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images",
-              "url": "https://arxiv.org/abs/2612.01372v1"
-            },
-            {
-              "titel": "HeatGen: Intrinsic Texture Diffusion with Heat-Closed Chart Tokens",
-              "url": "https://arxiv.org/abs/2611.39999v1"
-            },
-            {
-              "titel": "OrcaSlicer V2.5.3 Official Release",
-              "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3"
-            }
-          ],
-          "datum": "2026-12-04",
-          "ring": "Testen",
           "prio": 38
         },
         {
@@ -258,50 +231,23 @@
           "kurztext": "Viele neue Bild-zu-3D-Modelle auf Hugging Face (u. a. TripoSR-Ableger, brepline).",
           "quellen": [
             {
+              "titel": "cyburn/TripoSplat-flow-ONNX-fp16 (image-to-3d)",
+              "url": "https://huggingface.co/cyburn/TripoSplat-flow-ONNX-fp16"
+            },
+            {
+              "titel": "bukuroo/ABot-Recon-ONNX (image-to-3d)",
+              "url": "https://huggingface.co/bukuroo/ABot-Recon-ONNX"
+            },
+            {
               "titel": "sazid63/qwen2-5-3b-archspec-lora (text-to-3d)",
               "url": "https://huggingface.co/sazid63/qwen2-5-3b-archspec-lora"
             },
             {
               "titel": "ricardoe123/TRELLIS.2-4B (image-to-3d)",
               "url": "https://huggingface.co/ricardoe123/TRELLIS.2-4B"
-            },
-            {
-              "titel": "HaploApps/trellis-text-coreml (text-to-3d)",
-              "url": "https://huggingface.co/HaploApps/trellis-text-coreml"
-            },
-            {
-              "titel": "MGTK/FoundSurface-1.3B (image-to-3d)",
-              "url": "https://huggingface.co/MGTK/FoundSurface-1.3B"
             }
           ],
           "datum": "2026-12-01",
-          "ring": "Beobachten",
-          "prio": 35
-        },
-        {
-          "titel": "Düsen, Hotends & Zubehör",
-          "bereich": "Hardware",
-          "tag": "mega",
-          "kurztext": "Viel Bewegung um Formnext (QIDI Dual-Nozzle, WASP) und Prusa INDX-Probleme (TPU, Purge).",
-          "quellen": [
-            {
-              "titel": "Glow in the Dark 3D Prints: 6 Creative Ideas and Printing Tips",
-              "url": "https://blog.snapmaker.com/blog/glow-in-the-dark-3d-prints"
-            },
-            {
-              "titel": "Snapmaker U1 Brings Purge-Free, Four-Toolhead Printing to the Desktop for Under $900",
-              "url": "https://3dprintingindustry.com/news/snapmaker-u1-brings-purge-free-four-toolhead-printing-to-the-desktop-for-under-900-257284"
-            },
-            {
-              "titel": "Rapid Fusion and LEAM Co-Design Heated Nozzle to Print Certified PEEK and PEI at Large Scale",
-              "url": "https://3dprintingindustry.com/news/rapid-fusion-and-leam-co-design-heated-nozzle-to-print-certified-peek-and-pei-at-large-scale-257219"
-            },
-            {
-              "titel": "Black Friday 2026 3D printing deals: printers, scanners, filament and upgrades",
-              "url": "https://3dprintingindustry.com/news/black-friday-2026-3d-printing-deals-printers-scanners-filament-and-upgrades-257275"
-            }
-          ],
-          "datum": "2026-11-21",
           "ring": "Beobachten",
           "prio": 35
         },
@@ -339,6 +285,10 @@
           "kurztext": "Laufende Claude-Code-Updates (v2.1.334/335) und diverse Agenten-Tools auf HN; nichts davon zielt direkt auf CAD/3D-Druck. Für 3D-Gen/CadQuery-Workflow nur indirekt relevant.",
           "quellen": [
             {
+              "titel": "Show HN: Wrkpanel – multitask Claude Code sessions with a peace of mind",
+              "url": "https://github.com/svamja/wrkpanel"
+            },
+            {
               "titel": "v2.1.337",
               "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
             },
@@ -349,10 +299,6 @@
             {
               "titel": "Mirdain One: Autonomer 3D-Drucker mit KI-Agent geht in die Reservierung",
               "url": "https://3druck.com/drucker-und-produkte/mirdain-one-autonomer-3d-drucker-mit-ki-agent-geht-in-die-reservierung-58166637"
-            },
-            {
-              "titel": "Benny Yuan-Chen Guo: Von KI-generierten Spielzeugen zu industriellem CAD – Tripos Vision für die Zukunft des 3D-Drucks",
-              "url": "https://3druck.com/programme/benny-yuan-chen-guo-von-ki-generierten-spielzeugen-zu-industriellem-cad-tripos-vision-fuer-die-zukunft-des-3d-drucks-03166628"
             }
           ],
           "datum": "2026-12-03",
@@ -414,31 +360,31 @@
           "prio": 33
         },
         {
-          "titel": "Bilddruck mit Schichtfarben",
-          "bereich": "Multimaterial & Farbe",
-          "tag": "steigt",
-          "kurztext": "Hueforge und Farb-Lithophane (Snapmaker Lab) bleiben beliebt.",
+          "titel": "Düsen, Hotends & Zubehör",
+          "bereich": "Hardware",
+          "tag": "mega",
+          "kurztext": "Toolchanger wird günstiger (Snapmaker U1 mit 4 Köpfen unter 900 $), Großformat/Pellet und PEEK-Düsen sind Industrie.",
           "quellen": [
             {
-              "titel": "U1 Video Guide: How to Print a CMYK Color Lithophane (Snapmaker Lab)",
-              "url": "https://www.youtube.com/watch?v=pq9xEkrLUx0"
+              "titel": "Glow in the Dark 3D Prints: 6 Creative Ideas and Printing Tips",
+              "url": "https://blog.snapmaker.com/blog/glow-in-the-dark-3d-prints"
             },
             {
-              "titel": "29 kostenlose Tools für den 3D-Druck: Modelle erstellen, bearbeiten und reparieren – Übersicht 2026",
-              "url": "https://3druck.com/programme/kostenlose-tools-3d-druck-uebersicht-44162321"
+              "titel": "Snapmaker U1 Brings Purge-Free, Four-Toolhead Printing to the Desktop for Under $900",
+              "url": "https://3dprintingindustry.com/news/snapmaker-u1-brings-purge-free-four-toolhead-printing-to-the-desktop-for-under-900-257284"
             },
             {
-              "titel": "Turn Your Favorite Photo into a Color Lithophane with Snapmaker Lab",
-              "url": "https://blog.snapmaker.com/blog/turn-your-favorite-photo-into-a-color-lithophane-with-snapmaker-lab"
+              "titel": "Rapid Fusion and LEAM Co-Design Heated Nozzle to Print Certified PEEK and PEI at Large Scale",
+              "url": "https://3dprintingindustry.com/news/rapid-fusion-and-leam-co-design-heated-nozzle-to-print-certified-peek-and-pei-at-large-scale-257219"
             },
             {
-              "titel": "Print of the Month: Mandalorian Monochrome Lithophane",
-              "url": "https://www.reddit.com/r/prusa3d/comments/1xy8t61/print_of_the_month_mandalorian_monochrome"
+              "titel": "Black Friday 2026 3D printing deals: printers, scanners, filament and upgrades",
+              "url": "https://3dprintingindustry.com/news/black-friday-2026-3d-printing-deals-printers-scanners-filament-and-upgrades-257275"
             }
           ],
-          "datum": "2026-11-21",
+          "datum": "2026-12-06",
           "ring": "Beobachten",
-          "prio": 33
+          "prio": 30
         },
         {
           "titel": "Neue Filamente & Effekte",
@@ -493,6 +439,60 @@
           "datum": "2026-11-25",
           "ring": "Beobachten",
           "prio": 28
+        },
+        {
+          "titel": "Bilddruck mit Schichtfarben",
+          "bereich": "Multimaterial & Farbe",
+          "tag": "stabil",
+          "kurztext": "CMYK-Lithophane werden von Herstellern (Snapmaker Lab) massentauglich beworben, Hueforge bleibt populär. Eigener CMYKW-Generator ist vorhanden; Wettbewerb bei Foto-Lithophanen wächst vermutlich.",
+          "quellen": [
+            {
+              "titel": "3D Printing News Briefs December 5, 2026: Footwear, Lithophanes, Mobility, Robots, & More",
+              "url": "https://3dprint.com/338007/3d-printing-news-briefs-12-5-2026"
+            },
+            {
+              "titel": "U1 Video Guide: How to Print a CMYK Color Lithophane (Snapmaker Lab)",
+              "url": "https://www.youtube.com/watch?v=pq9xEkrLUx0"
+            },
+            {
+              "titel": "29 kostenlose Tools für den 3D-Druck: Modelle erstellen, bearbeiten und reparieren – Übersicht 2026",
+              "url": "https://3druck.com/programme/kostenlose-tools-3d-druck-uebersicht-44162321"
+            },
+            {
+              "titel": "Turn Your Favorite Photo into a Color Lithophane with Snapmaker Lab",
+              "url": "https://blog.snapmaker.com/blog/turn-your-favorite-photo-into-a-color-lithophane-with-snapmaker-lab"
+            }
+          ],
+          "datum": "2026-12-06",
+          "ring": "Beobachten",
+          "prio": 28
+        },
+        {
+          "titel": "Nahtstellen & Oberflächen",
+          "bereich": "Slicer & Firmware",
+          "tag": "mega",
+          "kurztext": "Gemischte Treffer: OrcaSlicer 2.5.3, Ironing-Tipps, Strick-Texturen, dazu Forschung zu Textur-Diffusion. Kein klarer Neuheitsschub für Bambu Studio; eigene Oberflächen-Werkstatt deckt Texturen schon ab.",
+          "quellen": [
+            {
+              "titel": "🌿Knitted-Texture Planter & Vase Set #3dprinting #3dprinted #snapmakeru1 #vase #planter #knitted #diy",
+              "url": "https://www.youtube.com/shorts/eQZqbyH2zyw"
+            },
+            {
+              "titel": "Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images",
+              "url": "https://arxiv.org/abs/2612.01372v1"
+            },
+            {
+              "titel": "HeatGen: Intrinsic Texture Diffusion with Heat-Closed Chart Tokens",
+              "url": "https://arxiv.org/abs/2611.39999v1"
+            },
+            {
+              "titel": "OrcaSlicer V2.5.3 Official Release",
+              "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3"
+            }
+          ],
+          "datum": "2026-12-06",
+          "ring": "Beobachten",
+          "prio": 25
         },
         {
           "titel": "Metall + Druck",
