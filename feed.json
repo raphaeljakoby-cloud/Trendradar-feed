@@ -1,12 +1,12 @@
 {
   "format": "radar-feed",
   "version": 1,
-  "erstellt": "2026-12-07T17:31:34+00:00",
+  "erstellt": "2026-12-08T23:19:25+00:00",
   "radare": [
     {
       "id": "technik",
       "name": "Technik-Radar",
-      "stand": "2026-12-07",
+      "stand": "2026-12-08",
       "eintraege": [
         {
           "titel": "Toolchanger & Mehrkopf",
@@ -14,6 +14,10 @@
           "tag": "mega",
           "kurztext": "Toolchanger kommen in die Breite: Bambu P3C und Snapmaker U1 (4 Köpfe, unter 900 $) senken die Einstiegskosten.",
           "quellen": [
+            {
+              "titel": "✨ Vintage Tiffany-Style Lamp 💡#3dprinting #3dprinted #snapmakeru1 #lamp #vintage #tiffany",
+              "url": "https://www.youtube.com/shorts/mL2AtXNWIqY"
+            },
             {
               "titel": "🎄🍬Holly Berry Candy Container #3dprinting #3dprinted #snapmakeru1 #christmas #sweet #candy",
               "url": "https://www.youtube.com/shorts/oPWIV-uGzLU"
@@ -25,42 +29,11 @@
             {
               "titel": "\"Shut Up and Take My Money!💸\" #3dprinting #3dprinted #snapmakeru1 #memes #greetingcard #futurama",
               "url": "https://www.youtube.com/shorts/b_8n-uTGuqk"
-            },
-            {
-              "titel": "🦖 Self-Balancing Dinosaur #3dprinting #3dprinted #snapmakeru1 #toys #dinosaur #diy #fun #games",
-              "url": "https://www.youtube.com/shorts/PdnJmQINi-k"
             }
           ],
           "datum": "2026-11-28",
           "ring": "Einsetzen",
           "prio": 70
-        },
-        {
-          "titel": "Druckfarm & Kleinserie",
-          "bereich": "Workflow & Kleinserie",
-          "tag": "neu",
-          "kurztext": "Bambu Lab zeigt, wie ein Kleinbetrieb seine Druckfarm skaliert; der Rest der Treffer ist Industrie (Metallpulver, Luftfahrt).",
-          "quellen": [
-            {
-              "titel": "INTERVIEW: Carbon’s consumer growth strategy: build demand, then scale production",
-              "url": "https://3dprintingindustry.com/news/interview-carbons-consumer-growth-strategy-build-demand-then-scale-production-257772"
-            },
-            {
-              "titel": "FOMAS Group orders new VIGA plant from INTECO to expand MIMETE powder output",
-              "url": "https://www.voxelmatters.com/fomas-group-orders-new-viga-plant-from-inteco-to-expand-mimete-powder-output"
-            },
-            {
-              "titel": "Low-Cost 3D Printer Modified for Hospital Bioprinting and PCL Scaffolds by LMU Munich Researchers",
-              "url": "https://3dprintingindustry.com/news/low-cost-3d-printer-modified-for-hospital-bioprinting-and-pcl-scaffolds-by-lmu-munich-researchers-257734"
-            },
-            {
-              "titel": "Slant 3D: Live in the 1000 machine Portals print farm",
-              "url": "https://www.youtube.com/watch?v=hmpZ0WGZKaY"
-            }
-          ],
-          "datum": "2026-12-04",
-          "ring": "Testen",
-          "prio": 63
         },
         {
           "titel": "Spülabfall & Purge",
@@ -117,26 +90,53 @@
           "prio": 60
         },
         {
+          "titel": "Druckfarm & Kleinserie",
+          "bereich": "Workflow & Kleinserie",
+          "tag": "mega",
+          "kurztext": "Viel Berichterstattung zu Druckfarmen (Slant 3D mit 1000 Maschinen, Carbon skaliert Produktion). a. planbarer Ablauf über drei Drucker, nicht Farmgröße.",
+          "quellen": [
+            {
+              "titel": "Tripo AI introduces its H3.5 foundation model for print-ready 3D generation",
+              "url": "https://www.voxelmatters.com/tripo-ai-introduces-its-h3-5-foundation-model-for-print-ready-3d-generation"
+            },
+            {
+              "titel": "Why Companies Pay Extra for a Prebuilt Print Farm",
+              "url": "https://www.youtube.com/shorts/8kgfelJXGNE"
+            },
+            {
+              "titel": "INTERVIEW: Carbon’s consumer growth strategy: build demand, then scale production",
+              "url": "https://3dprintingindustry.com/news/interview-carbons-consumer-growth-strategy-build-demand-then-scale-production-257772"
+            },
+            {
+              "titel": "FOMAS Group orders new VIGA plant from INTECO to expand MIMETE powder output",
+              "url": "https://www.voxelmatters.com/fomas-group-orders-new-viga-plant-from-inteco-to-expand-mimete-powder-output"
+            }
+          ],
+          "datum": "2026-12-08",
+          "ring": "Testen",
+          "prio": 55
+        },
+        {
           "titel": "Code-CAD (CadQuery & Co.)",
           "bereich": "KI & Automatisierung",
           "tag": "mega",
           "kurztext": "Neues Open-Source „Text-to-CAD, headless CAD for agents“ und ein CAD-Generierungs-Benchmark (PySWBench). Direkt relevant für 3D-Gen/Bauteil-Assistent: vermutlich Ideen für Agenten-Workflows und Bewertung.",
           "quellen": [
             {
+              "titel": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+              "url": "https://arxiv.org/abs/2612.11712v1"
+            },
+            {
               "titel": "v0.14.0",
               "url": "https://github.com/gumyr/build123d/releases/tag/v0.14.0"
             },
             {
+              "titel": "v0.14.0",
+              "url": "https://github.com/build123d/build123d/releases/tag/v0.14.0"
+            },
+            {
               "titel": "Show HN: TypePart – Text to CAD that measures the part it made",
               "url": "https://typepart.com"
-            },
-            {
-              "titel": "ParamaCraft: Browser-Tool formt Druckmodelle per Schieberegler, Desktop-App entwirft Teile mit KI-Agent",
-              "url": "https://3druck.com/programme/paramacraft-browser-tool-formt-druckmodelle-per-schieberegler-desktop-app-entwirft-teile-mit-ki-agent-53166671"
-            },
-            {
-              "titel": "astrodingra/brepline (image-to-3d)",
-              "url": "https://huggingface.co/astrodingra/brepline"
             }
           ],
           "datum": "2026-12-01",
@@ -150,6 +150,10 @@
           "kurztext": "Bambu Studio bietet laut Hersteller-Titel jetzt eigenes Farbmischen; Full-Color-Druck ist auf Messen Thema.",
           "quellen": [
             {
+              "titel": "✨ Vintage Tiffany-Style Lamp 💡#3dprinting #3dprinted #snapmakeru1 #lamp #vintage #tiffany",
+              "url": "https://www.youtube.com/shorts/mL2AtXNWIqY"
+            },
+            {
               "titel": "Palace3D launches free full-color 3MF plugins for Houdini",
               "url": "https://www.voxelmatters.com/palace3d-launches-free-full-color-3mf-plugins-for-houdini"
             },
@@ -160,10 +164,6 @@
             {
               "titel": "Full-Color Resin 3D Printing for $1,299 - Lynxel at Formnext 2026",
               "url": "https://www.youtube.com/watch?v=HUKpgCukus8"
-            },
-            {
-              "titel": "Mix your own colors with Bambu Studio. 🎄",
-              "url": "https://www.youtube.com/shorts/XWqmiJfhMn4"
             }
           ],
           "datum": "2026-12-06",
@@ -204,20 +204,20 @@
           "kurztext": "Übrige Meldungen betreffen Industrie-AM (EOS, Massivit, AMT-Insolvenz) ohne direkten Bezug.",
           "quellen": [
             {
-              "titel": "Palace3D launches free full-color 3MF plugins for Houdini",
-              "url": "https://www.voxelmatters.com/palace3d-launches-free-full-color-3mf-plugins-for-houdini"
+              "titel": "nurb Releases Free iPhone and iPad App for Designing 3D Printable Parts Through AI Chat",
+              "url": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777"
             },
             {
-              "titel": "SnowPod: SnowX bringt SLM-Metalldrucker für den Desktop ab 5.299 US-Dollar auf Kickstarter",
-              "url": "https://3druck.com/drucker-und-produkte/snowpod-snowx-bringt-slm-metalldrucker-fuer-den-desktop-ab-5-299-us-dollar-auf-kickstarter-44167276"
+              "titel": "Marforged FX10 now supports copper 3D printing",
+              "url": "https://www.voxelmatters.com/marforged-fx10-now-supports-copper-3d-printing"
             },
             {
-              "titel": "Tripo Studio MCP: Claude Code, Codex und Cursor erzeugen 3D-Modelle per Chat",
-              "url": "https://3druck.com/programme/tripo-studio-mcp-claude-code-codex-und-cursor-erzeugen-3d-modelle-per-chat-43167273"
+              "titel": "Tripo H3.5: KI macht aus einem Foto ein druckfertiges 3D-Modell",
+              "url": "https://3druck.com/programme/tripo-h3-5-ki-macht-aus-einem-foto-ein-druckfertiges-3d-modell-07167287"
             },
             {
-              "titel": "Figaro AI assistant gets boost in new Figurement release",
-              "url": "https://develop3d.com/visualisation/figaro-ai-assistant-gets-boost-in-new-figurement-release"
+              "titel": "LEGO Adds Another 3D Printed Part to Its New Clock Tower Set",
+              "url": "https://3dprint.com/338294/lego-adds-another-3d-printed-part-to-its-new-clock-tower-set"
             }
           ],
           "datum": "2026-12-03",
@@ -258,20 +258,20 @@
           "kurztext": "Viele neue Bild-zu-3D-Modelle auf Hugging Face (u. a. TripoSR-Ableger, brepline).",
           "quellen": [
             {
-              "titel": "miro-dynamics/MiroHand (image-to-3d)",
-              "url": "https://huggingface.co/miro-dynamics/MiroHand"
+              "titel": "Tripo AI introduces its H3.5 foundation model for print-ready 3D generation",
+              "url": "https://www.voxelmatters.com/tripo-ai-introduces-its-h3-5-foundation-model-for-print-ready-3d-generation"
             },
             {
-              "titel": "Tripo Studio MCP: Claude Code, Codex und Cursor erzeugen 3D-Modelle per Chat",
-              "url": "https://3druck.com/programme/tripo-studio-mcp-claude-code-codex-und-cursor-erzeugen-3d-modelle-per-chat-43167273"
+              "titel": "Tripo H3.5: KI macht aus einem Foto ein druckfertiges 3D-Modell",
+              "url": "https://3druck.com/programme/tripo-h3-5-ki-macht-aus-einem-foto-ein-druckfertiges-3d-modell-07167287"
             },
             {
-              "titel": "Tripo H3.5 AI updates 3D asset fidelity and printability",
-              "url": "https://develop3d.com/ai/tripo-h3-5-ai-updates-3d-asset-fidelity-and-printability"
+              "titel": "FraserB-dev/stable-fast-3d-onnx (image-to-3d)",
+              "url": "https://huggingface.co/FraserB-dev/stable-fast-3d-onnx"
             },
             {
-              "titel": "tazmannner/H3-Image-to-Splat (image-to-3d)",
-              "url": "https://huggingface.co/tazmannner/H3-Image-to-Splat"
+              "titel": "agrim-rai/depthProSplat (image-to-3d)",
+              "url": "https://huggingface.co/agrim-rai/depthProSplat"
             }
           ],
           "datum": "2026-12-01",
@@ -285,20 +285,20 @@
           "kurztext": "Laufende Claude-Code-Updates (v2.1.334/335) und diverse Agenten-Tools auf HN; nichts davon zielt direkt auf CAD/3D-Druck. Für 3D-Gen/CadQuery-Workflow nur indirekt relevant.",
           "quellen": [
             {
-              "titel": "Show HN: Claude Context Breakdown – /context on steroids",
-              "url": "https://github.com/chapati23/claude-context-breakdown"
+              "titel": "v2.1.340",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
             },
             {
-              "titel": "Tripo Studio MCP: Claude Code, Codex und Cursor erzeugen 3D-Modelle per Chat",
-              "url": "https://3druck.com/programme/tripo-studio-mcp-claude-code-codex-und-cursor-erzeugen-3d-modelle-per-chat-43167273"
+              "titel": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
+              "url": "https://github.com/1broseidon/hotline"
             },
             {
-              "titel": "Tripo AI’s Polipop, an AI agent, takes AI 3D generation into functional parts",
-              "url": "https://www.voxelmatters.com/tripo-ais-polipop-an-ai-agent-takes-ai-3d-generation-into-functional-parts"
+              "titel": "Show HN: Connect AI agents to iMessage from your iPhone, no Mac needed",
+              "url": "https://misento.app/agents"
             },
             {
-              "titel": "Claude Fixed This 3D Model's Broken Feature",
-              "url": "https://www.youtube.com/shorts/-KKaalvtKz4"
+              "titel": "nurb Releases Free iPhone and iPad App for Designing 3D Printable Parts Through AI Chat",
+              "url": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777"
             }
           ],
           "datum": "2026-12-03",
@@ -360,6 +360,33 @@
           "prio": 33
         },
         {
+          "titel": "Nahtstellen & Oberflächen",
+          "bereich": "Slicer & Firmware",
+          "tag": "stabil",
+          "kurztext": "Ironing für glatte Oberseiten und Strick-Texturen bei Vasen werden gezeigt; OrcaSlicer 2.5.3 ist erschienen.",
+          "quellen": [
+            {
+              "titel": "Palace3D veröffentlicht kostenlose 3MF-Plugins für Houdini mit Farb- und Texturunterstützung",
+              "url": "https://3druck.com/programme/palace3d-veroeffentlicht-kostenlose-3mf-plugins-fuer-houdini-mit-farb-und-texturunterstuetzung-44167281"
+            },
+            {
+              "titel": "🌿Knitted-Texture Planter & Vase Set #3dprinting #3dprinted #snapmakeru1 #vase #planter #knitted #diy",
+              "url": "https://www.youtube.com/shorts/eQZqbyH2zyw"
+            },
+            {
+              "titel": "Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images",
+              "url": "https://arxiv.org/abs/2612.01372v1"
+            },
+            {
+              "titel": "HeatGen: Intrinsic Texture Diffusion with Heat-Closed Chart Tokens",
+              "url": "https://arxiv.org/abs/2611.39999v1"
+            }
+          ],
+          "datum": "2026-12-08",
+          "ring": "Testen",
+          "prio": 33
+        },
+        {
           "titel": "Düsen, Hotends & Zubehör",
           "bereich": "Hardware",
           "tag": "mega",
@@ -393,6 +420,10 @@
           "kurztext": "",
           "quellen": [
             {
+              "titel": "✨ Vintage Tiffany-Style Lamp 💡#3dprinting #3dprinted #snapmakeru1 #lamp #vintage #tiffany",
+              "url": "https://www.youtube.com/shorts/mL2AtXNWIqY"
+            },
+            {
               "titel": "Why audio matters more than video on YouTube",
               "url": "https://www.youtube.com/shorts/uBlLShdElBY"
             },
@@ -403,10 +434,6 @@
             {
               "titel": "Stop Using Matte PLA for Thin Functional Parts",
               "url": "https://www.youtube.com/shorts/67TLeYtp_aE"
-            },
-            {
-              "titel": "🎄 Christmas Chimney Advent Calendar 🎅📅 #3dprinting #3dprinted #snapmakeru1 #christmas #candy #sweet",
-              "url": "https://www.youtube.com/shorts/m06jTQLjATY"
             }
           ],
           "datum": "2026-12-03",
@@ -466,33 +493,6 @@
           "datum": "2026-12-06",
           "ring": "Beobachten",
           "prio": 28
-        },
-        {
-          "titel": "Nahtstellen & Oberflächen",
-          "bereich": "Slicer & Firmware",
-          "tag": "mega",
-          "kurztext": "Gemischte Treffer: OrcaSlicer 2.5.3, Ironing-Tipps, Strick-Texturen, dazu Forschung zu Textur-Diffusion. Kein klarer Neuheitsschub für Bambu Studio; eigene Oberflächen-Werkstatt deckt Texturen schon ab.",
-          "quellen": [
-            {
-              "titel": "🌿Knitted-Texture Planter & Vase Set #3dprinting #3dprinted #snapmakeru1 #vase #planter #knitted #diy",
-              "url": "https://www.youtube.com/shorts/eQZqbyH2zyw"
-            },
-            {
-              "titel": "Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images",
-              "url": "https://arxiv.org/abs/2612.01372v1"
-            },
-            {
-              "titel": "HeatGen: Intrinsic Texture Diffusion with Heat-Closed Chart Tokens",
-              "url": "https://arxiv.org/abs/2611.39999v1"
-            },
-            {
-              "titel": "OrcaSlicer V2.5.3 Official Release",
-              "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.3"
-            }
-          ],
-          "datum": "2026-12-06",
-          "ring": "Beobachten",
-          "prio": 25
         },
         {
           "titel": "Metall + Druck",
@@ -555,6 +555,10 @@
           "kurztext": "Fabri automatisiert Feinguss mit gedruckten Modellen; sonst Industrie-SLA/Keramik.",
           "quellen": [
             {
+              "titel": "v2.1.339",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
+            },
+            {
               "titel": "Rangeview fertigt keramische Gussformen für Turbinenbauteile per 3D-Druck",
               "url": "https://3druck.com/case-studies/rangeview-fertigt-keramische-gussformen-fuer-turbinenbauteile-per-3d-druck-46166678"
             },
@@ -565,42 +569,11 @@
             {
               "titel": "v2.1.336",
               "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
-            },
-            {
-              "titel": "Rangeview closes $43 million Series A with Sequoia Capital",
-              "url": "https://www.voxelmatters.com/rangeview-closes-43-million-series-a-with-sequoia-capital"
             }
           ],
           "datum": "2026-12-01",
           "ring": "Ignorieren",
           "prio": 17
-        },
-        {
-          "titel": "Metall- & Keramikfilament",
-          "bereich": "Material",
-          "tag": "steigt",
-          "kurztext": "Die Titel handeln überwiegend von SLS-Anlagen (EOS HELIOR), TPU-Gittern und Forschung (Mondstaub, Lungen-Phantom), nicht von Metall- oder Keramikfilament für FDM.",
-          "quellen": [
-            {
-              "titel": "Futurewave Prints a Screenless Fitness Tracker Band",
-              "url": "https://3dprintingindustry.com/news/futurewave-prints-a-screenless-fitness-tracker-band-257695"
-            },
-            {
-              "titel": "Futurewave’s Lattice, an SLS printed TPU mesh for a stylish fitness tracker band",
-              "url": "https://www.voxelmatters.com/futurewaves-lattice-an-sls-printed-tpu-mesh-for-a-stylish-fitness-tracker-band"
-            },
-            {
-              "titel": "EOS HELIOR Makes Drone Parts 40% Faster for Shapeways’ Light-Show Swarms",
-              "url": "https://3dprintingindustry.com/news/eos-helior-makes-drone-parts-40-faster-for-shapeways-light-show-swarms-257425"
-            },
-            {
-              "titel": "EOS Presents HELIOR Triple-Laser SLS Platform at Formnext 2026: Technical Specifications and Pricing",
-              "url": "https://3dprintingindustry.com/news/eos-presents-helior-triple-laser-sls-platform-at-formnext-2026-technical-specifications-and-pricing-256919"
-            }
-          ],
-          "datum": "2026-12-07",
-          "ring": "Beobachten",
-          "prio": 16
         },
         {
           "titel": "Trocknung & Lagerung",
@@ -616,6 +589,33 @@
           "datum": "2026-11-28",
           "ring": "Beobachten",
           "prio": 14
+        },
+        {
+          "titel": "Metall- & Keramikfilament",
+          "bereich": "Material",
+          "tag": "neu",
+          "kurztext": "Die aktuellen Titel betreffen vor allem SLS (EOS HELIOR, TPU-Mesh) und Medizinphantome, nicht Metall- oder Keramikfilament für FDM.",
+          "quellen": [
+            {
+              "titel": "Airbus Développement backs Verne AM’s laser-sintered Luneburg lenses",
+              "url": "https://www.voxelmatters.com/airbus-developpement-backs-verne-ams-laser-sintered-luneburg-lenses"
+            },
+            {
+              "titel": "Futurewave Prints a Screenless Fitness Tracker Band",
+              "url": "https://3dprintingindustry.com/news/futurewave-prints-a-screenless-fitness-tracker-band-257695"
+            },
+            {
+              "titel": "Futurewave’s Lattice, an SLS printed TPU mesh for a stylish fitness tracker band",
+              "url": "https://www.voxelmatters.com/futurewaves-lattice-an-sls-printed-tpu-mesh-for-a-stylish-fitness-tracker-band"
+            },
+            {
+              "titel": "EOS HELIOR Makes Drone Parts 40% Faster for Shapeways’ Light-Show Swarms",
+              "url": "https://3dprintingindustry.com/news/eos-helior-makes-drone-parts-40-faster-for-shapeways-light-show-swarms-257425"
+            }
+          ],
+          "datum": "2026-12-08",
+          "ring": "Ignorieren",
+          "prio": 12
         },
         {
           "titel": "Keramik & Schlickerguss",
@@ -691,8 +691,33 @@
     {
       "id": "trend",
       "name": "Trend-Radar",
-      "stand": "2026-12-06",
+      "stand": "2026-12-07",
       "eintraege": [
+        {
+          "titel": "Ersatzteile / Reparatur",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "KI-Werkzeuge erzeugen editierbare CAD-Modelle aus technischen Zeichnungen; Marine und Industrie setzen auf Reverse Engineering und 3D-gedruckte Ersatzteile.",
+          "quellen": [
+            {
+              "titel": "3Druck.com: SP3D automatisiert die Erstellung editierbarer 3D-Modelle aus technisc",
+              "url": "https://3druck.com/programme/sp3d-automatisiert-die-erstellung-editierbarer-3d-modelle-aus-technischen-zeichnungen-42167255"
+            },
+            {
+              "titel": "Slant 3D: Claude Fixed This 3D Model's Broken Feature",
+              "url": "https://www.youtube.com/shorts/-KKaalvtKz4"
+            },
+            {
+              "titel": "VoxelMatters: SP3D’s THEIA AI outputs editable SolidWorks and Siemens NX models from",
+              "url": "https://www.voxelmatters.com/sp3ds-new-theia-ai-outputs-editable-solidworks-and-siemens-nx-models-from-2d-drawings"
+            },
+            {
+              "titel": "VoxelMatters: NAVSUP WSS making AM a standard sourcing option for submarine parts",
+              "url": "https://www.voxelmatters.com/navsup-wss-making-am-a-standard-sourcing-option-for-submarine-parts"
+            }
+          ],
+          "datum": "2026-12-07"
+        },
         {
           "titel": "Lampen / Licht",
           "bereich": "Produktidee",
@@ -700,23 +725,157 @@
           "kurztext": "Neben Industrie-News zeigt ein Hersteller-Video farbige CMYK-Lithophanien; das Thema Farb-Lithophanie bleibt sichtbar.",
           "quellen": [
             {
-              "titel": "Hackaday 3D-Druck: Stop Motion and Modern 3D Printing",
-              "url": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing"
+              "titel": "VoxelMatters: SeoulTech researchers build Biowork Pen handheld bioprinter",
+              "url": "https://www.voxelmatters.com/seoultech-researchers-build-biowork-pen-handheld-bioprinter"
             },
             {
               "titel": "Snapmaker: U1 Video Guide: How to Print a CMYK Color Lithophane (Snapmaker Lab)",
               "url": "https://www.youtube.com/watch?v=pq9xEkrLUx0"
             },
             {
-              "titel": "3DPrint.com: 3D Printing News Briefs December 5, 2026: Footwear, Lithophanes, Mobil",
-              "url": "https://3dprint.com/338007/3d-printing-news-briefs-12-5-2026"
+              "titel": "3D Printing Industry: NTU Develops Non-Toxic Photoinitiators as TPO and BAPO Bans Spread",
+              "url": "https://3dprintingindustry.com/news/ntu-develops-non-toxic-photoinitiators-as-tpo-and-bapo-bans-spread-257752"
             },
             {
-              "titel": "3D Printing Industry: Caltech and Harvard researchers turn microalgae into 3D printable comp",
-              "url": "https://3dprintingindustry.com/news/caltech-and-harvard-researchers-turn-microalgae-into-3d-printable-composites-257705"
+              "titel": "Hackaday 3D-Druck: Stop Motion and Modern 3D Printing",
+              "url": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing"
             }
           ],
           "datum": "2026-12-04"
+        },
+        {
+          "titel": "Multicolor / AMS",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Toolchanger werden Standard: Bambu P3C, Elegoo- und Phaetus-Toolchanger erzeugen viel Aufmerksamkeit, dazu AMS-Zubehör wie Umspuler.",
+          "quellen": [
+            {
+              "titel": "VoxelMatters: Palace3D launches free full-color 3MF plugins for Houdini",
+              "url": "https://www.voxelmatters.com/palace3d-launches-free-full-color-3mf-plugins-for-houdini"
+            },
+            {
+              "titel": "Bambu Lab: Tool Changer. Now Standard. Here's how to start your P3C journey.",
+              "url": "https://www.youtube.com/shorts/gnUvwJBj25g"
+            },
+            {
+              "titel": "Snapmaker Blog: 3D Printed Slug: 5 Ideas and a Practical Printing Guide",
+              "url": "https://blog.snapmaker.com/blog/3d-printed-slug"
+            },
+            {
+              "titel": "3Druck.com: OpenAMS: Bambu Lab AMS läuft mit Cortex Bridge jetzt auch an Klipper-3",
+              "url": "https://3druck.com/diy/openams-bambu-lab-ams-laeuft-mit-cortex-bridge-jetzt-auch-an-klipper-3d-druckern-58167235"
+            }
+          ],
+          "datum": "2026-11-28"
+        },
+        {
+          "titel": "Weihnachten / Saison",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Kurz vor Weihnachten dominieren Adventskalender, Geschenkboxen und saisonale Deko-Kurzvideos; dazu Black-Friday-Angebote in der Fachpresse.",
+          "quellen": [
+            {
+              "titel": "Snapmaker: 🎄🍬Holly Berry Candy Container #3dprinting #3dprinted #snapmakeru1 #chr",
+              "url": "https://www.youtube.com/shorts/oPWIV-uGzLU"
+            },
+            {
+              "titel": "Make: Magazine: 11 Maker Gifts for the Holidays",
+              "url": "https://makezine.com/article/maker-news/11-maker-gifts-for-the-holidays"
+            },
+            {
+              "titel": "Snapmaker: Naughty Santa Surprise Box 🎅🎁 #3dprinting #3dprinted #snapmakeru1 #chr",
+              "url": "https://www.youtube.com/shorts/BUBdO65ykZY"
+            },
+            {
+              "titel": "Snapmaker: 🎄 Christmas Chimney Advent Calendar 🎅📅 #3dprinting #3dprinted #snapmak",
+              "url": "https://www.youtube.com/shorts/m06jTQLjATY"
+            }
+          ],
+          "datum": "2026-12-01"
+        },
+        {
+          "titel": "Filament-Neuheiten",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Slant 3D rät von mattem PLA für dünne Funktionsteile ab, Snapmaker zeigt Ideen mit nachleuchtendem Filament.",
+          "quellen": [
+            {
+              "titel": "Snapmaker Blog: 3D Printed Slug: 5 Ideas and a Practical Printing Guide",
+              "url": "https://blog.snapmaker.com/blog/3d-printed-slug"
+            },
+            {
+              "titel": "Slant 3D: Stop Using Matte PLA for Thin Functional Parts",
+              "url": "https://www.youtube.com/shorts/67TLeYtp_aE"
+            },
+            {
+              "titel": "Snapmaker Blog: Glow in the Dark 3D Prints: 6 Creative Ideas and Printing Tips",
+              "url": "https://blog.snapmaker.com/blog/glow-in-the-dark-3d-prints"
+            },
+            {
+              "titel": "VoxelMatters: Velletri museum returns Roman sundial to display with 3D printing",
+              "url": "https://www.voxelmatters.com/velletri-museum-returns-roman-sundial-to-display-with-3d-printed-lions-paw"
+            }
+          ],
+          "datum": "2026-12-05"
+        },
+        {
+          "titel": "Funktionsteile / Engineering",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Ein Video erklärt, warum komplexe Scharniere nur im 3D-Druck sinnvoll sind; sonst Industrie-Reparatur- und Recycling-News.",
+          "quellen": [
+            {
+              "titel": "3Druck.com: Interview mit Ryan Liu von FibreSeek: Wie der 3D-Druck mit Endlosfaser",
+              "url": "https://3druck.com/drucker-und-produkte/interview-mit-ryan-liu-von-fibreseek-wie-der-3d-druck-mit-endlosfasern-zur-desktop-technologie-wird-08166643"
+            },
+            {
+              "titel": "Slant 3D: Why complex hinges are impossible to injection mold",
+              "url": "https://www.youtube.com/shorts/UmGT4y9pivA"
+            },
+            {
+              "titel": "3D Printing Industry: Fraunhofer ILT Repairs Landing Gear Without Replacing It",
+              "url": "https://3dprintingindustry.com/news/fraunhofer-ilt-repairs-landing-gear-without-replacing-it-257526"
+            },
+            {
+              "titel": "3DPrint.com: re:3D’s Push to Turn Plastic Waste Into Military Parts",
+              "url": "https://3dprint.com/337532/re3ds-push-to-turn-plastic-waste-into-military-parts"
+            }
+          ],
+          "datum": "2026-12-04"
+        },
+        {
+          "titel": "Neue Drucker / Hardware",
+          "bereich": "Info",
+          "tag": "",
+          "kurztext": "Hardware- und Software-News: Bambu-Jahresendrabatte, ein Desktop-Metalldrucker auf Kickstarter, Vollfarb-3MF-Plugins und KI-Werkzeuge, die 3D-Modelle per Chat erzeugen.",
+          "quellen": [
+            {
+              "titel": "VoxelMatters: Palace3D launches free full-color 3MF plugins for Houdini",
+              "url": "https://www.voxelmatters.com/palace3d-launches-free-full-color-3mf-plugins-for-houdini"
+            },
+            {
+              "titel": "Snapmaker: U1 Video Guide: How to Print a CMYK Color Lithophane (Snapmaker Lab)",
+              "url": "https://www.youtube.com/watch?v=pq9xEkrLUx0"
+            }
+          ],
+          "datum": ""
+        },
+        {
+          "titel": "Resin / SLA",
+          "bereich": "Info",
+          "tag": "",
+          "kurztext": "Vollfarb-Resindrucker für 1.299 $ auf der Formnext, Großaufträge für industrielle SLA-Anlagen und Creality-Produkte im US-Bastelhandel.",
+          "quellen": [
+            {
+              "titel": "3D Printing Industry: Creality 3D Printing Products Now at Select Michaels Stores",
+              "url": "https://3dprintingindustry.com/news/creality-3d-printing-products-now-at-select-michaels-stores-257763"
+            },
+            {
+              "titel": "3D Printing Nerd: Full-Color Resin 3D Printing for $1,299 - Lynxel at Formnext 2026",
+              "url": "https://www.youtube.com/watch?v=HUKpgCukus8"
+            }
+          ],
+          "datum": ""
         },
         {
           "titel": "Druckfarm / Business",
@@ -725,12 +884,12 @@
           "kurztext": "Branchen-News: Markforged FX10 druckt Kupfer, Shapeways richtet sich auf Hardware-Firmen aus, Druckfarmen mit Bambu-Druckern verkürzen Fertigungszeiten; YouTube zeigt Massen-Figuren- und KI-Produktgeschäfte.",
           "quellen": [
             {
-              "titel": "STL Flix 3D Printing: $2 a Figure… and $70,000 a Month in Profit: the Secret Behind Brazil's",
-              "url": "https://www.youtube.com/watch?v=wM2PMFB8hdY"
+              "titel": "3D Printing Industry: INTERVIEW: Carbon’s consumer growth strategy: build demand, then scale",
+              "url": "https://3dprintingindustry.com/news/interview-carbons-consumer-growth-strategy-build-demand-then-scale-production-257772"
             },
             {
-              "titel": "3Druck.com: Markforged erweitert industriellen 3D-Drucker FX10 um Kupfer",
-              "url": "https://3druck.com/industrie/markforged-erweitert-industriellen-3d-drucker-fx10-um-kupfer-51166680"
+              "titel": "Slant 3D: Slant 3D: Live in the 1000 machine Portals print farm",
+              "url": "https://www.youtube.com/watch?v=hmpZ0WGZKaY"
             }
           ],
           "datum": ""
@@ -742,8 +901,8 @@
           "kurztext": "FreeCAD 26.3 mit neuem Release-Rhythmus und Defeaturing, Bambu Studio zeigt Farbmischung, dazu Browser-Tools für parametrische Modelle und SOLIDWORKS 2027.",
           "quellen": [
             {
-              "titel": "3Druck.com: 3D-Druck-Teile mit Smartphone und KI entwerfen: nurb startet App für i",
-              "url": "https://3druck.com/programme/3d-druck-teile-mit-smartphone-und-ki-entwerfen-nurb-startet-app-fuer-iphone-und-ipad-37166708"
+              "titel": "3Druck.com: SP3D automatisiert die Erstellung editierbarer 3D-Modelle aus technisc",
+              "url": "https://3druck.com/programme/sp3d-automatisiert-die-erstellung-editierbarer-3d-modelle-aus-technischen-zeichnungen-42167255"
             },
             {
               "titel": "Bambu Lab: Mix your own colors with Bambu Studio. 🎄",
