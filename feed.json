@@ -1,12 +1,12 @@
 {
   "format": "radar-feed",
   "version": 1,
-  "erstellt": "2026-12-20T12:50:30+00:00",
+  "erstellt": "2026-12-21T07:46:25+00:00",
   "radare": [
     {
       "id": "technik",
       "name": "Technik-Radar",
-      "stand": "2026-12-20",
+      "stand": "2026-12-21",
       "eintraege": [
         {
           "titel": "Technische Filamente",
@@ -42,20 +42,20 @@
           "kurztext": "Sehr hohe Aktivität: HP und Fusion bauen MCP-CAD-Skills aus, nurb bringt KI-Chat-CAD aufs iPad, Claude Code erscheint fast täglich neu.",
           "quellen": [
             {
+              "titel": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
+              "url": "https://github.com/simoneamico-ux-dev/allowance"
+            },
+            {
+              "titel": "Tripo AI: Wie generative KI die Lücke zwischen Idee und 3D-Druck schließen will",
+              "url": "https://www.3dnatives.com/de/tripo-ai-generative-ki-21122026"
+            },
+            {
+              "titel": "Ask HN: Can a .txt-to-assembly LLM compiler cook, or is it just hype?",
+              "url": "https://news.ycombinator.com/item?id=50982359"
+            },
+            {
               "titel": "Bob: Open-Source-3D-Engine für KI-Agenten prüft Modelle vor dem STL-Export",
               "url": "https://3druck.com/programme/bob-open-source-3d-engine-fuer-ki-agenten-prueft-modelle-vor-dem-stl-export-58167837"
-            },
-            {
-              "titel": "Ask HN: Are LLMs \"street smart\", not just \"book smart\"?",
-              "url": "https://news.ycombinator.com/item?id=50966033"
-            },
-            {
-              "titel": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
-              "url": "https://narioinc.github.io/sentinel-v2"
-            },
-            {
-              "titel": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
-              "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell"
             }
           ],
           "datum": "2026-12-10",
@@ -96,6 +96,10 @@
           "kurztext": "Bambu Studio hat heute v02.09.02.65 veröffentlicht (nach 2.9.2 Public Release am 25.11.), dazu eine Farbmisch-Funktion.",
           "quellen": [
             {
+              "titel": "Tripo AI: Wie generative KI die Lücke zwischen Idee und 3D-Druck schließen will",
+              "url": "https://www.3dnatives.com/de/tripo-ai-generative-ki-21122026"
+            },
+            {
               "titel": "Toucan3D aus Graz: Österreichisches Startup erhält Investment für FDM-Druckkopf mit 0,4 bis 3,0 mm Linienbreite",
               "url": "https://3druck.com/drucker-und-produkte/toucan3d-3d-druck-startup-graz-32167782"
             },
@@ -106,10 +110,6 @@
             {
               "titel": "PrusaSlicer 3.0.0 | Projects in tabs",
               "url": "https://www.youtube.com/shorts/Hm1ulhmcxjE"
-            },
-            {
-              "titel": "OrcaSlicer V2.5.4 Official Release",
-              "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.4"
             }
           ],
           "datum": "2026-12-07",
@@ -362,20 +362,20 @@
           "kurztext": "Viele neue Image-to-3D-Modelle auf HF und arXiv (z. B. Fast-SAM3Dv2, Direct3D-v3).",
           "quellen": [
             {
+              "titel": "Tripo AI: Wie generative KI die Lücke zwischen Idee und 3D-Druck schließen will",
+              "url": "https://www.3dnatives.com/de/tripo-ai-generative-ki-21122026"
+            },
+            {
+              "titel": "jianiankarl/JIGAR (image-to-3d)",
+              "url": "https://huggingface.co/jianiankarl/JIGAR"
+            },
+            {
               "titel": "julienkay/BLIP-3D-gguf (image-to-3d)",
               "url": "https://huggingface.co/julienkay/BLIP-3D-gguf"
             },
             {
-              "titel": "Nikolaowo/MeshAxiom-Base-Comfy (image-to-3d)",
-              "url": "https://huggingface.co/Nikolaowo/MeshAxiom-Base-Comfy"
-            },
-            {
-              "titel": "jmcgomes/VecShape-fp16 (image-to-3d)",
-              "url": "https://huggingface.co/jmcgomes/VecShape-fp16"
-            },
-            {
-              "titel": "signalNotNoise/flito-mlx (image-to-3d)",
-              "url": "https://huggingface.co/signalNotNoise/flito-mlx"
+              "titel": "krumo/EmoteGPT-7B (text-to-3d)",
+              "url": "https://huggingface.co/krumo/EmoteGPT-7B"
             }
           ],
           "datum": "2026-12-18",
@@ -389,6 +389,10 @@
           "kurztext": "Ein Gratis-Tool erzeugt vorbemalte 3MF aus texturierten Modellen, dazu Houdini-Plugins mit Farbe/Textur. Spart vermutlich Malarbeit in Bambu Studio bei Mehrfarb-Modellen.",
           "quellen": [
             {
+              "titel": "R3DBridge: Structured-Latent Bridge for 3D Restoration",
+              "url": "https://arxiv.org/abs/2612.29992v1"
+            },
+            {
               "titel": "melmass/grog3d-mlx (image-to-3d)",
               "url": "https://huggingface.co/melmass/grog3d-mlx"
             },
@@ -399,10 +403,6 @@
             {
               "titel": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
               "url": "https://arxiv.org/abs/2612.16782v1"
-            },
-            {
-              "titel": "Texturierte 3D-Modelle für den Mehrfarbdruck: Gratis-Tool erzeugt vorbemalte 3MF-Dateien",
-              "url": "https://3druck.com/programme/texturierte-3d-modelle-fuer-den-mehrfarbdruck-gratis-tool-erzeugt-vorbemalte-3mf-dateien-44167304"
             }
           ],
           "datum": "2026-12-13",
@@ -699,32 +699,53 @@
     {
       "id": "trend",
       "name": "Trend-Radar",
-      "stand": "2026-12-19",
+      "stand": "2026-12-20",
       "eintraege": [
         {
-          "titel": "Lampen / Licht",
+          "titel": "Auto / Fahrzeug",
           "bereich": "Produktidee",
           "tag": "",
-          "kurztext": "Druckerhersteller zeigen kurz vor Weihnachten leuchtende Deko und eine Lampe mit verdeckten Steckverbindungen. Mehrere Pressetreffer gehören inhaltlich nicht zum Thema.",
+          "kurztext": "Ein Tacho-Schlüsselhalter und weihnachtliche Auto-Anhänger laufen auf YouTube; dazu kommen Presseberichte über Einzelteile für Fahrräder und Motorräder. Die höchste Aufrufzahl stammt von einem allgemeinen Auto-Video ohne Druckteil.",
           "quellen": [
             {
-              "titel": "Formlabs: Taking my Christmas Lights to the Next Level",
-              "url": "https://www.youtube.com/shorts/QpWOO3kzchA"
+              "titel": "Snapmaker: 🚗 Hanging Christmas Car Friends 🎄#3dprinting #3dprinted #snapmakeru1 #",
+              "url": "https://www.youtube.com/shorts/GUt6y2ILghw"
             },
             {
-              "titel": "VoxelMatters: UT Austin chemist Zak Page wins Hackerman Award",
-              "url": "https://www.voxelmatters.com/ut-austin-chemist-zak-page-wins-hackerman-award"
+              "titel": "3Druck.com: Urwahn erweitert Fahrradplattform um Stahlrahmen mit tieferem Einstieg",
+              "url": "https://3druck.com/case-studies/urwahn-erweitert-fahrradplattform-um-stahlrahmen-mit-tieferem-einstieg-und-3d-druck-52167748"
             },
             {
-              "titel": "TCT Magazine: AM's Defining Moments #18: adidas Futurecraft 4D 3D printed midsole",
-              "url": "https://www.tctmagazine.com/ams-defining-moments-18-adidas-futurecraft-4d-3d-printed-midsole"
+              "titel": "Snapmaker: ⏱️🔑 Tachometer Car Key Holder #3dprinting #3dprinted #keychain #keyhol",
+              "url": "https://www.youtube.com/shorts/MiGuzm0azBk"
             },
             {
-              "titel": "VoxelMatters: Missouri S&T-led team advance underwater 3D concrete printing",
-              "url": "https://www.voxelmatters.com/missouri-st-led-team-advance-underwater-3d-concrete-printing"
+              "titel": "Adam Savage's Tested: Is Adam Savage a Car Guy?",
+              "url": "https://www.youtube.com/watch?v=Y3AtOcacgy8"
             }
           ],
-          "datum": "2026-12-19"
+          "datum": "2026-12-20"
+        },
+        {
+          "titel": "Funktionsteile / Engineering",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Slant 3D behandelt, warum klassische Filmscharniere versagen. Die Presse berichtet über industriellen Metalldruck und Endlosfaser-Druck für den Desktop.",
+          "quellen": [
+            {
+              "titel": "Slant 3D: Why traditional compliant hinges always fail",
+              "url": "https://www.youtube.com/shorts/awcjoqryMkg"
+            },
+            {
+              "titel": "VoxelMatters: At Formnext, HBD showcases industrial-scale metal AM applications as i",
+              "url": "https://www.voxelmatters.com/at-formnext-hbd-showcases-industrial-scale-metal-am-applications-as-it-scales-up-in-emea"
+            },
+            {
+              "titel": "3Druck.com: Interview mit Ryan Liu von FibreSeek: Wie der 3D-Druck mit Endlosfaser",
+              "url": "https://3druck.com/drucker-und-produkte/interview-mit-ryan-liu-von-fibreseek-wie-der-3d-druck-mit-endlosfasern-zur-desktop-technologie-wird-08166643"
+            }
+          ],
+          "datum": "2026-12-20"
         },
         {
           "titel": "Weihnachten / Saison",
@@ -733,65 +754,23 @@
           "kurztext": "Kurz vor Weihnachten viele Listen mit Ornamenten, Geschenken und befüllbaren Adventshäusern.",
           "quellen": [
             {
-              "titel": "Formlabs: Taking my Christmas Lights to the Next Level",
-              "url": "https://www.youtube.com/shorts/QpWOO3kzchA"
+              "titel": "Elegoo: What if you could only use ONE color to show your Christmas mood? 🤎🎄",
+              "url": "https://www.youtube.com/shorts/Br21fVecfCE"
             },
             {
               "titel": "3Druck.com: QIDI senkt zu Weihnachten die Preise der 3D-Drucker Max4, Plus5 und Q2",
               "url": "https://3druck.com/drucker-und-produkte/qidi-senkt-zu-weihnachten-die-preise-der-3d-drucker-max4-plus5-und-q2-20167796"
             },
             {
-              "titel": "Elegoo: How would you style your Christmas corner in white?",
-              "url": "https://www.youtube.com/shorts/vQ9W4PECyp8"
+              "titel": "Snapmaker: 🚗 Hanging Christmas Car Friends 🎄#3dprinting #3dprinted #snapmakeru1 #",
+              "url": "https://www.youtube.com/shorts/GUt6y2ILghw"
             },
             {
-              "titel": "Bambu Lab: Printed a 3D advent house, tucked some treats and tiny surprises insid",
-              "url": "https://www.youtube.com/shorts/0GvDdGqTPms"
+              "titel": "Formlabs: Taking my Christmas Lights to the Next Level",
+              "url": "https://www.youtube.com/shorts/QpWOO3kzchA"
             }
           ],
           "datum": "2026-12-18"
-        },
-        {
-          "titel": "Schilder / Personalisierung",
-          "bereich": "Produktidee",
-          "tag": "",
-          "kurztext": "Ein Schiebeschild „Besetzt/Frei“ und ein Schlüsselhalter in Tacho-Optik erreichen bei Snapmaker je über 50.000 Aufrufe. Die Pressetreffer gehören inhaltlich nicht zum Thema.",
-          "quellen": [
-            {
-              "titel": "VoxelMatters: Hypersonix signs DIU contract to build second DART AE hypersonic aircr",
-              "url": "https://www.voxelmatters.com/hypersonix-signs-diu-contract-to-build-second-dart-ae-hypersonic-aircraft"
-            },
-            {
-              "titel": "Snapmaker: 🚪Busy or Free | Sliding Door Sign #3dprinting #3dprinted #snapmakeru1",
-              "url": "https://www.youtube.com/shorts/16wRgoraI2o"
-            },
-            {
-              "titel": "Snapmaker: ⏱️🔑 Tachometer Car Key Holder #3dprinting #3dprinted #keychain #keyhol",
-              "url": "https://www.youtube.com/shorts/MiGuzm0azBk"
-            },
-            {
-              "titel": "VoxelMatters: PLD Space signs Mitsubishi Electric as first commercial launch custome",
-              "url": "https://www.voxelmatters.com/pld-space-signs-mitsubishi-electric-as-first-commercial-launch-customer-for-miura-5"
-            }
-          ],
-          "datum": "2026-12-19"
-        },
-        {
-          "titel": "Neue Drucker / Hardware",
-          "bereich": "Info",
-          "tag": "",
-          "kurztext": "",
-          "quellen": [
-            {
-              "titel": "3Druck.com: NeVA: Italienische Architekten entwickeln modulares Wohnsystem aus dem",
-              "url": "https://3druck.com/case-studies/neva-italienische-architekten-entwickeln-modulares-wohnsystem-aus-dem-3d-drucker-52167808"
-            },
-            {
-              "titel": "Snapmaker: U1 Video Guide: Touchscreen Replacement",
-              "url": "https://www.youtube.com/watch?v=xUWyCz2Z7Ak"
-            }
-          ],
-          "datum": ""
         },
         {
           "titel": "Druckfarm / Business",
@@ -800,46 +779,12 @@
           "kurztext": "Jahresrückblick zu Übernahmen, Etsy-Einstiegstipps und Slant 3D zu Großfarmen und Druckdienstleistung.",
           "quellen": [
             {
-              "titel": "Slant 3D: Print Farms With More Than 1000 Machines! The Biggest 3D Print Farms i",
-              "url": "https://www.youtube.com/watch?v=CPj4tsABUiU"
+              "titel": "Slant 3D: Print Farm opened a 3D Print store!",
+              "url": "https://www.youtube.com/watch?v=JeM-EaTGJoY"
             },
             {
-              "titel": "3DPrint.com: 3D Printing M&A: The Deals That Shaped 2026",
-              "url": "https://3dprint.com/338250/3d-printing-ma-the-deals-that-shaped-2026"
-            }
-          ],
-          "datum": ""
-        },
-        {
-          "titel": "Slicer / Software",
-          "bereich": "Info",
-          "tag": "",
-          "kurztext": "PrusaSlicer 3.0 mit Projekt-Tabs, Browser-CAD und KI-Werkzeuge (2D-Zeichnung zu 3D, vorbemalte 3MF).",
-          "quellen": [
-            {
-              "titel": "3Druck.com: 3D-Druck im Unterricht: Schüler entwickelt Kabelorganisator mit Kegelr",
-              "url": "https://3druck.com/case-studies/3d-druck-im-unterricht-schueler-entwickelt-kabelorganisator-mit-kegelradgetriebe-37167804"
-            },
-            {
-              "titel": "Prusa Research: PrusaSlicer 3.0.0 | Projects in tabs",
-              "url": "https://www.youtube.com/shorts/Hm1ulhmcxjE"
-            }
-          ],
-          "datum": ""
-        },
-        {
-          "titel": "Resin / SLA",
-          "bereich": "Info",
-          "tag": "",
-          "kurztext": "Neue Harze (Hochtemperatur, Engineering) und Desktop-SLA-Systeme, dazu Einsteiger-Videos und Handelsnachrichten.",
-          "quellen": [
-            {
-              "titel": "3Druck.com: 3D-Druck: PostProcess patentiert IPA-freies Reinigungsmittel für SLA-",
-              "url": "https://3druck.com/industrie/3d-druck-postprocess-patentiert-ipa-freies-reinigungsmittel-fuer-sla-und-dlp-bauteile-29167801"
-            },
-            {
-              "titel": "Formlabs: The 3D Printing Resins You’ve Been Waiting For | Formlabs Alpha Resins",
-              "url": "https://www.youtube.com/watch?v=3vrSuuylINg"
+              "titel": "3DPrint.com: 3D Printing News Briefs, December 19, 2026: Executives, Relocation, US",
+              "url": "https://3dprint.com/338900/3d-printing-news-briefs-12-19-2026"
             }
           ],
           "datum": ""
