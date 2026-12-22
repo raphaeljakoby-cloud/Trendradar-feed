@@ -1,40 +1,13 @@
 {
   "format": "radar-feed",
   "version": 1,
-  "erstellt": "2026-12-21T07:46:25+00:00",
+  "erstellt": "2026-12-22T08:54:21+00:00",
   "radare": [
     {
       "id": "technik",
       "name": "Technik-Radar",
-      "stand": "2026-12-21",
+      "stand": "2026-12-22",
       "eintraege": [
-        {
-          "titel": "Technische Filamente",
-          "bereich": "Material",
-          "tag": "steigt",
-          "kurztext": "Die Meldungen drehen sich um PEEK/PEI auf Hochtemperaturdruckern, vermutlich außerhalb der eigenen Geräte. Das Muster zählt: Die Uni Mainz senkt mit selbst gedruckter Ausrüstung Kosten und Lieferzeiten. Mit PA-GF und PPA-CF lässt sich das für Vorrichtungen übertragen.",
-          "quellen": [
-            {
-              "titel": "Universität Mainz fertigt chemikalienbeständige Laborausrüstung per PEEK-3D-Druck",
-              "url": "https://3druck.com/case-studies/universitaet-mainz-fertigt-chemikalienbestaendige-laborausruestung-per-peek-3d-druck-01167750"
-            },
-            {
-              "titel": "Johannes Gutenberg University Mainz cuts lab costs and lead times with the HT90",
-              "url": "https://blog.prusa3d.com/jgu-mainz-cuts-lab-costs-with-the-ht90"
-            },
-            {
-              "titel": "IEMAI 3D Magic-HT-M: Kompakter Hochtemperatur-3D-Drucker für PEEK, PEI und PPSU",
-              "url": "https://3druck.com/drucker-und-produkte/iemai-3d-magic-ht-m-kompakter-hochtemperatur-3d-drucker-fuer-peek-pei-und-ppsu-43167551"
-            },
-            {
-              "titel": "Icarus Medical bringt 3D-gedruckte Hüftorthese mit einstellbarer Zugkraft auf den Markt",
-              "url": "https://3druck.com/medizin/icarus-medical-bringt-3d-gedruckte-hueftorthese-mit-einstellbarer-zugkraft-auf-den-markt-22167508"
-            }
-          ],
-          "datum": "2026-12-19",
-          "ring": "Testen",
-          "prio": 73
-        },
         {
           "titel": "Claude Code & KI-Assistenten",
           "bereich": "KI & Automatisierung",
@@ -42,20 +15,20 @@
           "kurztext": "Sehr hohe Aktivität: HP und Fusion bauen MCP-CAD-Skills aus, nurb bringt KI-Chat-CAD aufs iPad, Claude Code erscheint fast täglich neu.",
           "quellen": [
             {
-              "titel": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
-              "url": "https://github.com/simoneamico-ux-dev/allowance"
+              "titel": "Anthropic startet 3D Builds: Claude konstruiert mit Opus 5.6 jetzt Teile für den 3D-Druck",
+              "url": "https://3druck.com/programme/anthropic-startet-3d-builds-claude-konstruiert-mit-opus-5-6-jetzt-teile-fuer-den-3d-druck-09167910"
             },
             {
-              "titel": "Tripo AI: Wie generative KI die Lücke zwischen Idee und 3D-Druck schließen will",
-              "url": "https://www.3dnatives.com/de/tripo-ai-generative-ki-21122026"
+              "titel": "v2.1.355",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
             },
             {
-              "titel": "Ask HN: Can a .txt-to-assembly LLM compiler cook, or is it just hype?",
-              "url": "https://news.ycombinator.com/item?id=50982359"
+              "titel": "v2.1.354",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354"
             },
             {
-              "titel": "Bob: Open-Source-3D-Engine für KI-Agenten prüft Modelle vor dem STL-Export",
-              "url": "https://3druck.com/programme/bob-open-source-3d-engine-fuer-ki-agenten-prueft-modelle-vor-dem-stl-export-58167837"
+              "titel": "Show HN: We built a multiplayer party game in one week using AI agents",
+              "url": "https://playwinterpost.com/"
             }
           ],
           "datum": "2026-12-10",
@@ -69,6 +42,10 @@
           "kurztext": "Snapmaker U1 meldet 200.000 ausgelieferte Toolchanger – Mehrkopf wird Massenmarkt.",
           "quellen": [
             {
+              "titel": "🧢🌋 Lava Cap #3dprinting #3dprinted #snapmakeru1 #hat #multicolor #lava #fashion #wearables",
+              "url": "https://www.youtube.com/shorts/j-gpf7zGl_4"
+            },
+            {
               "titel": "🚗 Hanging Christmas Car Friends 🎄#3dprinting #3dprinted #snapmakeru1 #christmas #tesla #cardecor",
               "url": "https://www.youtube.com/shorts/GUt6y2ILghw"
             },
@@ -79,10 +56,6 @@
             {
               "titel": "🪄⛄ The Snowman Magic Wand #3dprinting #3dprinted #snapmakeru1 #magicwand #snowman #christmas #toys",
               "url": "https://www.youtube.com/shorts/QDlnEhTvbAU"
-            },
-            {
-              "titel": "Bambu Lab H3C: Israelischer Importeur Mafil bringt Toolchanger-Drucker mit bis zu neun Druckköpfen in den Handel",
-              "url": "https://3druck.com/drucker-und-produkte/bambu-lab-h3c-israel-56167731"
             }
           ],
           "datum": "2026-12-12",
@@ -90,11 +63,42 @@
           "prio": 70
         },
         {
+          "titel": "Druckfarm & Kleinserie",
+          "bereich": "Workflow & Kleinserie",
+          "tag": "mega",
+          "kurztext": "Viel Berichterstattung zu Druckfarmen (Slant 3D mit 1000 Maschinen, Carbon skaliert Produktion). a. planbarer Ablauf über drei Drucker, nicht Farmgröße.",
+          "quellen": [
+            {
+              "titel": "KONGSBERG Turns to amsight for Metal 3D Printing Quality Data Ahead of Fleet Expansion",
+              "url": "https://3dprintingindustry.com/news/kongsberg-turns-to-amsight-for-metal-3d-printing-quality-data-ahead-of-fleet-expansion-290598"
+            },
+            {
+              "titel": "Repentium’s RX150 Prints with Three Nozzle Sizes in One Job: Technical Specifications and Pricing",
+              "url": "https://3dprintingindustry.com/news/repentiums-rx150-prints-with-three-nozzle-sizes-in-one-job-technical-specifications-and-pricing-290606"
+            },
+            {
+              "titel": "The Best Desktop resin 3D printers of 2026: 2026 3D Printing Industry Awards shortlist",
+              "url": "https://3dprintingindustry.com/news/the-best-desktop-resin-3d-printers-of-2026-2026-3d-printing-industry-awards-shortlist-290581"
+            },
+            {
+              "titel": "Inside Gantri's 1,000-machine 3D print farm",
+              "url": "https://www.youtube.com/shorts/2q0LTIqEYr4"
+            }
+          ],
+          "datum": "2026-12-08",
+          "ring": "Testen",
+          "prio": 55
+        },
+        {
           "titel": "Slicer-Updates",
           "bereich": "Slicer & Firmware",
           "tag": "mega",
-          "kurztext": "Bambu Studio hat heute v02.09.02.65 veröffentlicht (nach 2.9.2 Public Release am 25.11.), dazu eine Farbmisch-Funktion.",
+          "kurztext": "OrcaSlicer 2.5.4 ist offiziell erschienen, PrusaSlicer 3.0.0 als Beta mit Projekten in Tabs.",
           "quellen": [
+            {
+              "titel": "IngeniForge verbindet KI-gestütztes CAD mit Verdrahtung und 3D-Druck",
+              "url": "https://3druck.com/programme/ingeniforge-verbindet-ki-gestuetztes-cad-mit-verdrahtung-und-3d-druck-08167894"
+            },
             {
               "titel": "Tripo AI: Wie generative KI die Lücke zwischen Idee und 3D-Druck schließen will",
               "url": "https://www.3dnatives.com/de/tripo-ai-generative-ki-21122026"
@@ -106,40 +110,9 @@
             {
               "titel": "PrusaSlicer 3.0.0-beta1",
               "url": "https://github.com/prusa3d/PrusaSlicer/releases/tag/version_3.0.0-beta1"
-            },
-            {
-              "titel": "PrusaSlicer 3.0.0 | Projects in tabs",
-              "url": "https://www.youtube.com/shorts/Hm1ulhmcxjE"
             }
           ],
-          "datum": "2026-12-07",
-          "ring": "Einsetzen",
-          "prio": 60
-        },
-        {
-          "titel": "Druckfarm & Kleinserie",
-          "bereich": "Workflow & Kleinserie",
-          "tag": "mega",
-          "kurztext": "Viel Berichterstattung zu Druckfarmen (Slant 3D mit 1000 Maschinen, Carbon skaliert Produktion). a. planbarer Ablauf über drei Drucker, nicht Farmgröße.",
-          "quellen": [
-            {
-              "titel": "Print Farm opened a 3D Print store!",
-              "url": "https://www.youtube.com/watch?v=JeM-EaTGJoY"
-            },
-            {
-              "titel": "How to Test Risky Feature Branches in Production Without Breaking Everything",
-              "url": "https://medium.com/@saleyn/catch-it-before-production-does-experiment-pods-in-kubernetes-8b269605d725"
-            },
-            {
-              "titel": "Parallax acquires Velo3D Sapphire XC systems for gas turbine development",
-              "url": "https://www.voxelmatters.com/parallax-acquires-velo3d-sapphire-xc-systems-for-gas-turbine-development"
-            },
-            {
-              "titel": "Print Farms With More Than 1000 Machines! The Biggest 3D Print Farms in 2026",
-              "url": "https://www.youtube.com/watch?v=CPj4tsABUiU"
-            }
-          ],
-          "datum": "2026-12-08",
+          "datum": "2026-12-22",
           "ring": "Testen",
           "prio": 55
         },
@@ -149,6 +122,10 @@
           "tag": "mega",
           "kurztext": "build123d v0.14.0 erschienen, dazu Text-to-CAD-Tools (TypePart misst das erzeugte Teil) und Forschung zu Bild-zu-CAD-Programmen. Stärkt vermutlich den eigenen CadQuery-/3D-Gen-Weg für Vorrichtungen.",
           "quellen": [
+            {
+              "titel": "PhysCAD: physics-grounded text-to-CAD benchmarking and preference optimization",
+              "url": "https://arxiv.org/abs/2612.35089v1"
+            },
             {
               "titel": "v0.15.0",
               "url": "https://github.com/build123d/build123d/releases/tag/v0.15.0"
@@ -160,10 +137,6 @@
             {
               "titel": "Show HN: TypeRoof – Open-source parametric typography with variable fonts",
               "url": "https://app.typeroof.org/app/wikipedia"
-            },
-            {
-              "titel": "Cat Cottage: A parametric 3D-printable outdoor cat house in OpenSCAD",
-              "url": "https://github.com/nijaba/cat-house"
             }
           ],
           "datum": "2026-12-18",
@@ -198,38 +171,15 @@
           "prio": 51
         },
         {
-          "titel": "Qualitätskontrolle & Kalibrierung",
-          "bereich": "Workflow & Kleinserie",
-          "tag": "stabil",
-          "kurztext": "Wenig Neues: Printables startet einen Katalog für Web-Tools, dazu ein Beitrag über Sensoren zur Druckbett-Kalibrierung. Mehrere Treffer sind themenfremd.",
-          "quellen": [
-            {
-              "titel": "Printables startet App-Katalog für Web-Tools rund um den 3D-Druck",
-              "url": "https://3druck.com/programme/printables-startet-app-katalog-fuer-web-tools-rund-um-den-3d-druck-38167727"
-            },
-            {
-              "titel": "3D-Druck: Neue Photoinitiatoren sollen Harzschrumpfung und Zelltoxizität reduzieren",
-              "url": "https://3druck.com/forschung/3d-druck-neue-photoinitiatoren-sollen-harzschrumpfung-und-zelltoxizitaet-reduzieren-20167361"
-            },
-            {
-              "titel": "RIT Dubai wins Guinness World Record for tallest 3D printed minaret",
-              "url": "https://www.voxelmatters.com/rit-dubai-wins-guinness-world-record-for-tallest-3d-printed-minaret"
-            },
-            {
-              "titel": "Show HN: Tacit, silent speech headphones that work without calibration",
-              "url": "https://news.ycombinator.com/item?id=50762807"
-            }
-          ],
-          "datum": "2026-12-19",
-          "ring": "Testen",
-          "prio": 48
-        },
-        {
           "titel": "Metall + Druck",
           "bereich": "Hybrid & Formenbau",
           "tag": "steigt",
           "kurztext": "Faradaic druckt Kunststoff und verkupfert Leiterbahnen im selben Gerät, braucht also eigene Hardware.",
           "quellen": [
+            {
+              "titel": "Metal 3D Printing Could Put Magnetic Zones in One Part",
+              "url": "https://3dprintingindustry.com/news/metal-3d-printing-could-put-magnetic-zones-in-one-part-290612"
+            },
             {
               "titel": "Faradaic: 3D-Drucker druckt Kunststoff und verkupfert Leiterbahnen gleich mit",
               "url": "https://3druck.com/diy/faradaic-3d-drucker-druckt-kunststoff-und-verkupfert-leiterbahnen-gleich-mit-46167541"
@@ -241,10 +191,6 @@
             {
               "titel": "Faradaic Printer Extrudes, Electroplates",
               "url": "https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates"
-            },
-            {
-              "titel": "3D-Druck ermöglicht neue Konstruktionsansätze für Elektromotoren",
-              "url": "https://3druck.com/forschung/3d-druck-ermoeglicht-neue-konstruktionsansaetze-fuer-elektromotoren-54166320"
             }
           ],
           "datum": "2026-12-19",
@@ -258,6 +204,10 @@
           "kurztext": "Mehrdüsen-Geräte wie der Creality K3 verbreiten sich, Bambu Lab meldet ein Patent zur Erkennung vergessener Druckplatten an.",
           "quellen": [
             {
+              "titel": "Repentium’s RX150 Prints with Three Nozzle Sizes in One Job: Technical Specifications and Pricing",
+              "url": "https://3dprintingindustry.com/news/repentiums-rx150-prints-with-three-nozzle-sizes-in-one-job-technical-specifications-and-pricing-290606"
+            },
+            {
               "titel": "9 3D Printed Christmas Ornaments for Your Tree",
               "url": "https://blog.snapmaker.com/blog/3d-printed-christmas-ornaments-and-cnc-laser-engraved"
             },
@@ -268,15 +218,65 @@
             {
               "titel": "AM's Defining Moments #15: GE Aerospace's LEAP fuel nozzle",
               "url": "https://www.tctmagazine.com/ams-defining-moments-15-ge-aerospaces-leap-fuel-nozzle"
-            },
-            {
-              "titel": "Bambu Lab will vergessene Druckplatten per Sensor erkennen: Patentanmeldung beschreibt Prüfung vor dem Druckstart",
-              "url": "https://3druck.com/drucker-und-produkte/bambu-lab-patent-druckplatten-20167563"
             }
           ],
           "datum": "2026-12-20",
           "ring": "Beobachten",
           "prio": 45
+        },
+        {
+          "titel": "Technische Filamente",
+          "bereich": "Material",
+          "tag": "mega",
+          "kurztext": "Die aktuellen Titel drehen sich um PEEK, PEI und PPSU auf speziellen Hochtemperaturdruckern, z. B. Laborteile der Uni Mainz.",
+          "quellen": [
+            {
+              "titel": "Repentium’s RX150 Prints with Three Nozzle Sizes in One Job: Technical Specifications and Pricing",
+              "url": "https://3dprintingindustry.com/news/repentiums-rx150-prints-with-three-nozzle-sizes-in-one-job-technical-specifications-and-pricing-290606"
+            },
+            {
+              "titel": "Through Everything (999): hingeless 3D printed eyewear",
+              "url": "https://www.voxelmatters.com/through-everything-999-hingeless-3d-printed-eyewear"
+            },
+            {
+              "titel": "Universität Mainz fertigt chemikalienbeständige Laborausrüstung per PEEK-3D-Druck",
+              "url": "https://3druck.com/case-studies/universitaet-mainz-fertigt-chemikalienbestaendige-laborausruestung-per-peek-3d-druck-01167750"
+            },
+            {
+              "titel": "Johannes Gutenberg University Mainz cuts lab costs and lead times with the HT90",
+              "url": "https://blog.prusa3d.com/jgu-mainz-cuts-lab-costs-with-the-ht90"
+            }
+          ],
+          "datum": "2026-12-22",
+          "ring": "Beobachten",
+          "prio": 45
+        },
+        {
+          "titel": "Qualitätskontrolle & Kalibrierung",
+          "bereich": "Workflow & Kleinserie",
+          "tag": "steigt",
+          "kurztext": "Wenig Neues mit direktem Nutzen: ein Beitrag zu Näherungssensoren für die Druckbett-Kalibrierung und ein App-Katalog für Web-Tools bei Printables. Mehrere Treffer sind fachfremd, der Anstieg ist daher vermutlich überzeichnet.",
+          "quellen": [
+            {
+              "titel": "Show HN: I measure your true real-time concurrency and compute calibration",
+              "url": "https://console.scaledynamics.com/playground"
+            },
+            {
+              "titel": "Printables startet App-Katalog für Web-Tools rund um den 3D-Druck",
+              "url": "https://3druck.com/programme/printables-startet-app-katalog-fuer-web-tools-rund-um-den-3d-druck-38167727"
+            },
+            {
+              "titel": "3D-Druck: Neue Photoinitiatoren sollen Harzschrumpfung und Zelltoxizität reduzieren",
+              "url": "https://3druck.com/forschung/3d-druck-neue-photoinitiatoren-sollen-harzschrumpfung-und-zelltoxizitaet-reduzieren-20167361"
+            },
+            {
+              "titel": "RIT Dubai wins Guinness World Record for tallest 3D printed minaret",
+              "url": "https://www.voxelmatters.com/rit-dubai-wins-guinness-world-record-for-tallest-3d-printed-minaret"
+            }
+          ],
+          "datum": "2026-12-22",
+          "ring": "Beobachten",
+          "prio": 44
         },
         {
           "titel": "Color Dithering & Halftoning",
@@ -362,20 +362,20 @@
           "kurztext": "Viele neue Image-to-3D-Modelle auf HF und arXiv (z. B. Fast-SAM3Dv2, Direct3D-v3).",
           "quellen": [
             {
-              "titel": "Tripo AI: Wie generative KI die Lücke zwischen Idee und 3D-Druck schließen will",
-              "url": "https://www.3dnatives.com/de/tripo-ai-generative-ki-21122026"
+              "titel": "vanch007/ActionMeshV2-MLX-bf16 (image-to-3d)",
+              "url": "https://huggingface.co/vanch007/ActionMeshV2-MLX-bf16"
             },
             {
-              "titel": "jianiankarl/JIGAR (image-to-3d)",
-              "url": "https://huggingface.co/jianiankarl/JIGAR"
+              "titel": "tarruda/trellis.2-gguf (image-to-3d)",
+              "url": "https://huggingface.co/tarruda/trellis.2-gguf"
             },
             {
-              "titel": "julienkay/BLIP-3D-gguf (image-to-3d)",
-              "url": "https://huggingface.co/julienkay/BLIP-3D-gguf"
+              "titel": "melmass/actionmesh-v2-mlx (image-to-3d)",
+              "url": "https://huggingface.co/melmass/actionmesh-v2-mlx"
             },
             {
-              "titel": "krumo/EmoteGPT-7B (text-to-3d)",
-              "url": "https://huggingface.co/krumo/EmoteGPT-7B"
+              "titel": "NTRanch/FLiTo (image-to-3d)",
+              "url": "https://huggingface.co/NTRanch/FLiTo"
             }
           ],
           "datum": "2026-12-18",
@@ -416,6 +416,10 @@
           "kurztext": "",
           "quellen": [
             {
+              "titel": "Ursa Major Self-Funds High-Speed Flight Test for HAVOC Missile System",
+              "url": "https://3dprintingindustry.com/news/ursa-major-self-funds-high-speed-flight-test-for-havoc-missile-system-290602"
+            },
+            {
               "titel": "Ring-Shaped Laser Lets Metal 3D Printer Change Direction Without Turning the Wire Feeder",
               "url": "https://3dprintingindustry.com/news/ring-shaped-laser-lets-metal-3d-printer-change-direction-without-turning-the-wire-feeder-290464"
             },
@@ -426,10 +430,6 @@
             {
               "titel": "Why marble filament makes 3D prints look pro",
               "url": "https://www.youtube.com/shorts/rCSJv3tdei0"
-            },
-            {
-              "titel": "🚂 Christmas Light-Up Train 🎄✨ #3dprinting #3dprinted #snapmakeru1 #christmas #train #toys #diy",
-              "url": "https://www.youtube.com/shorts/AnlixA8Q0Hk"
             }
           ],
           "datum": "2026-12-18",
@@ -512,20 +512,20 @@
           "kurztext": "Aktuelle Meldungen betreffen vor allem Metall-AM, Bau-/Granulatdruck und Raketenteile – Industrieklasse ohne direkten Bezug zum eigenen Gerätepark.",
           "quellen": [
             {
-              "titel": "3D prints that change color at different angles: CMYKForge develops OpticalShift",
-              "url": "https://www.voxelmatters.com/3d-prints-that-change-color-at-different-angles-cmykforge-develops-opticalshift"
+              "titel": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+              "url": "https://news.ycombinator.com/item?id=51003559"
             },
             {
-              "titel": "Norvale StarForm: Metall-3D-Drucker mit 300-W-Faserlaser kommt auf Kickstarter, ab 3.999 US-Dollar",
-              "url": "https://3druck.com/drucker-und-produkte/norvale-starform-metall-3d-drucker-01167834"
+              "titel": "Ursa Major Self-Funds High-Speed Flight Test for HAVOC Missile System",
+              "url": "https://3dprintingindustry.com/news/ursa-major-self-funds-high-speed-flight-test-for-havoc-missile-system-290602"
             },
             {
-              "titel": "v0.15.0",
-              "url": "https://github.com/build123d/build123d/releases/tag/v0.15.0"
+              "titel": "Seco releases Seco Capto cassette system with AM cassettes",
+              "url": "https://www.voxelmatters.com/seco-releases-seco-capto-cassette-system-with-am-cassettes"
             },
             {
-              "titel": "NeVA: Italienische Architekten entwickeln modulares Wohnsystem aus dem 3D-Drucker",
-              "url": "https://3druck.com/case-studies/neva-italienische-architekten-entwickeln-modulares-wohnsystem-aus-dem-3d-drucker-52167808"
+              "titel": "Hi3D AI V3.0 Flash generates 3D models in 18 seconds",
+              "url": "https://www.voxelmatters.com/hi3d-ai-v3-0-flash-generates-3d-models-in-18-seconds"
             }
           ],
           "datum": "2026-12-18",
@@ -699,53 +699,32 @@
     {
       "id": "trend",
       "name": "Trend-Radar",
-      "stand": "2026-12-20",
+      "stand": "2026-12-21",
       "eintraege": [
         {
-          "titel": "Auto / Fahrzeug",
+          "titel": "Spielzeug / Fidget",
           "bereich": "Produktidee",
           "tag": "",
-          "kurztext": "Ein Tacho-Schlüsselhalter und weihnachtliche Auto-Anhänger laufen auf YouTube; dazu kommen Presseberichte über Einzelteile für Fahrräder und Motorräder. Die höchste Aufrufzahl stammt von einem allgemeinen Auto-Video ohne Druckteil.",
+          "kurztext": "Snapmaker zeigt saisonale Fidget- und Spielzeug-Shorts (Hexagon-Fidget, Flexi-Kuh, Schneemann-Zauberstab) mit bis zu 30.000 Aufrufen; die Presse-Treffer betreffen eher Bambu-Hardware.",
           "quellen": [
             {
-              "titel": "Snapmaker: 🚗 Hanging Christmas Car Friends 🎄#3dprinting #3dprinted #snapmakeru1 #",
-              "url": "https://www.youtube.com/shorts/GUt6y2ILghw"
+              "titel": "Snapmaker: 🎅 Santa Claus Hexagon Fidget Toy #3dprinting #3dprinted #snapmakeru1 #",
+              "url": "https://www.youtube.com/shorts/jKNejnMiQ70"
             },
             {
-              "titel": "3Druck.com: Urwahn erweitert Fahrradplattform um Stahlrahmen mit tieferem Einstieg",
-              "url": "https://3druck.com/case-studies/urwahn-erweitert-fahrradplattform-um-stahlrahmen-mit-tieferem-einstieg-und-3d-druck-52167748"
+              "titel": "3Druck.com: Bambu Lab H3C: Israelischer Importeur Mafil bringt Toolchanger-Drucker",
+              "url": "https://3druck.com/drucker-und-produkte/bambu-lab-h3c-israel-56167731"
             },
             {
-              "titel": "Snapmaker: ⏱️🔑 Tachometer Car Key Holder #3dprinting #3dprinted #keychain #keyhol",
-              "url": "https://www.youtube.com/shorts/MiGuzm0azBk"
+              "titel": "Snapmaker: 🪄⛄ The Snowman Magic Wand #3dprinting #3dprinted #snapmakeru1 #magicwa",
+              "url": "https://www.youtube.com/shorts/QDlnEhTvbAU"
             },
             {
-              "titel": "Adam Savage's Tested: Is Adam Savage a Car Guy?",
-              "url": "https://www.youtube.com/watch?v=Y3AtOcacgy8"
+              "titel": "Snapmaker: 🐄 Flexi Cow Articulated Desk Pet #3dprinting #3dprinted #snapmakeru1 #",
+              "url": "https://www.youtube.com/shorts/mWK4_h_O5Kw"
             }
           ],
-          "datum": "2026-12-20"
-        },
-        {
-          "titel": "Funktionsteile / Engineering",
-          "bereich": "Produktidee",
-          "tag": "",
-          "kurztext": "Slant 3D behandelt, warum klassische Filmscharniere versagen. Die Presse berichtet über industriellen Metalldruck und Endlosfaser-Druck für den Desktop.",
-          "quellen": [
-            {
-              "titel": "Slant 3D: Why traditional compliant hinges always fail",
-              "url": "https://www.youtube.com/shorts/awcjoqryMkg"
-            },
-            {
-              "titel": "VoxelMatters: At Formnext, HBD showcases industrial-scale metal AM applications as i",
-              "url": "https://www.voxelmatters.com/at-formnext-hbd-showcases-industrial-scale-metal-am-applications-as-it-scales-up-in-emea"
-            },
-            {
-              "titel": "3Druck.com: Interview mit Ryan Liu von FibreSeek: Wie der 3D-Druck mit Endlosfaser",
-              "url": "https://3druck.com/drucker-und-produkte/interview-mit-ryan-liu-von-fibreseek-wie-der-3d-druck-mit-endlosfasern-zur-desktop-technologie-wird-08166643"
-            }
-          ],
-          "datum": "2026-12-20"
+          "datum": "2026-12-21"
         },
         {
           "titel": "Weihnachten / Saison",
@@ -754,37 +733,37 @@
           "kurztext": "Kurz vor Weihnachten viele Listen mit Ornamenten, Geschenken und befüllbaren Adventshäusern.",
           "quellen": [
             {
-              "titel": "Elegoo: What if you could only use ONE color to show your Christmas mood? 🤎🎄",
-              "url": "https://www.youtube.com/shorts/Br21fVecfCE"
+              "titel": "Snapmaker: 🎅 Santa Claus Hexagon Fidget Toy #3dprinting #3dprinted #snapmakeru1 #",
+              "url": "https://www.youtube.com/shorts/jKNejnMiQ70"
             },
             {
               "titel": "3Druck.com: QIDI senkt zu Weihnachten die Preise der 3D-Drucker Max4, Plus5 und Q2",
               "url": "https://3druck.com/drucker-und-produkte/qidi-senkt-zu-weihnachten-die-preise-der-3d-drucker-max4-plus5-und-q2-20167796"
             },
             {
-              "titel": "Snapmaker: 🚗 Hanging Christmas Car Friends 🎄#3dprinting #3dprinted #snapmakeru1 #",
-              "url": "https://www.youtube.com/shorts/GUt6y2ILghw"
+              "titel": "Elegoo: What if you could only use ONE color to show your Christmas mood? 🤎🎄",
+              "url": "https://www.youtube.com/shorts/Br21fVecfCE"
             },
             {
-              "titel": "Formlabs: Taking my Christmas Lights to the Next Level",
-              "url": "https://www.youtube.com/shorts/QpWOO3kzchA"
+              "titel": "Snapmaker: 🚗 Hanging Christmas Car Friends 🎄#3dprinting #3dprinted #snapmakeru1 #",
+              "url": "https://www.youtube.com/shorts/GUt6y2ILghw"
             }
           ],
           "datum": "2026-12-18"
         },
         {
-          "titel": "Druckfarm / Business",
+          "titel": "Slicer / Software",
           "bereich": "Info",
           "tag": "",
-          "kurztext": "Jahresrückblick zu Übernahmen, Etsy-Einstiegstipps und Slant 3D zu Großfarmen und Druckdienstleistung.",
+          "kurztext": "PrusaSlicer 3.0 mit Projekt-Tabs, Browser-CAD und KI-Werkzeuge (2D-Zeichnung zu 3D, vorbemalte 3MF).",
           "quellen": [
             {
-              "titel": "Slant 3D: Print Farm opened a 3D Print store!",
-              "url": "https://www.youtube.com/watch?v=JeM-EaTGJoY"
+              "titel": "3D Natives: Tripo AI: Wie generative KI die Lücke zwischen Idee und 3D-Druck schli",
+              "url": "https://www.3dnatives.com/de/tripo-ai-generative-ki-21122026"
             },
             {
-              "titel": "3DPrint.com: 3D Printing News Briefs, December 19, 2026: Executives, Relocation, US",
-              "url": "https://3dprint.com/338900/3d-printing-news-briefs-12-19-2026"
+              "titel": "Prusa Research: PrusaSlicer 3.0.0 | Projects in tabs",
+              "url": "https://www.youtube.com/shorts/Hm1ulhmcxjE"
             }
           ],
           "datum": ""
