@@ -1,12 +1,12 @@
 {
   "format": "radar-feed",
   "version": 1,
-  "erstellt": "2026-12-28T09:18:50+00:00",
+  "erstellt": "2026-12-29T09:57:15+00:00",
   "radare": [
     {
       "id": "technik",
       "name": "Technik-Radar",
-      "stand": "2026-12-28",
+      "stand": "2026-12-29",
       "eintraege": [
         {
           "titel": "Druckfarm & Kleinserie",
@@ -15,20 +15,20 @@
           "kurztext": "Große Farmen (Slant 3D, Gantri mit 1.000 Maschinen) zeigen FDM-Serienfertigung im Alltag; Slant öffnet seine Farm vermutlich für Dritte.",
           "quellen": [
             {
-              "titel": "Continuous Composites Brings Fiber 3D Printing Closer to Industrial Production",
-              "url": "https://3dprint.com/339208/continuous-composites-brings-fiber-3d-printing-closer-to-industrial-production"
+              "titel": "EU Defense Project Cuts Part Repair Time by 64% With Robotic Metal 3D Printing",
+              "url": "https://3dprintingindustry.com/news/eu-defense-project-cuts-part-repair-time-by-64-with-robotic-metal-3d-printing-290814"
             },
             {
-              "titel": "China’s 3D Printing in 2026: From Equipment Exports to Production at Scale",
-              "url": "https://3dprint.com/339216/chinas-3d-printing-in-2026-from-equipment-exports-to-production-at-scale"
+              "titel": "Continuum Powders to advance Argos toward production in 2027 after 2026 powder output gains",
+              "url": "https://www.voxelmatters.com/continuum-powders-to-advance-argos-toward-production-in-2027-after-2026-powder-output-gains"
             },
             {
-              "titel": "ABB Robotics and Meltio Expand U.S. Partnership to Cut Metal Part Production From Three Days to Three Hours",
-              "url": "https://3dprintingindustry.com/news/abb-robotics-and-meltio-expand-u-s-partnership-to-cut-metal-part-production-from-three-days-to-three-hours-290595"
+              "titel": "Caracol has the key to agile manufacturing",
+              "url": "https://www.voxelmatters.com/caracol-has-the-key-to-agile-manufacturing"
             },
             {
-              "titel": "3D Printing Industry review of the year: March 2026",
-              "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-march-2026-290566"
+              "titel": "3D Printing Industry review of the year: May 2026",
+              "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-may-2026-290585"
             }
           ],
           "datum": "2026-12-23",
@@ -42,20 +42,20 @@
           "kurztext": "Claude Code erscheint weiter in dichter Folge (v2.1.357 und v2.1.358 an zwei Tagen); 3Druck.com testet mit Meshy Agent Desktop einen Weg vom Prompt zum Druck.",
           "quellen": [
             {
-              "titel": "Show HN: I gave two AI agents a computer, a budget, and NO TASK for a week",
-              "url": "https://github.com/denniscorsi/free-time"
+              "titel": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
+              "url": "https://noricli.dev"
             },
             {
-              "titel": "Ask HN: Burned through $500 (codex) plan and $200 plan (Claude)",
-              "url": "https://news.ycombinator.com/item?id=51076754"
+              "titel": "Ask HN: What are you building with LLM?",
+              "url": "https://news.ycombinator.com/item?id=51093465"
             },
             {
-              "titel": "Rust3D: Neue Open-Source-Alternative zu Blender unterstützt KI-Agenten und STL-Export",
-              "url": "https://3druck.com/programme/rust3d-neue-open-source-alternative-zu-blender-unterstuetzt-ki-agenten-und-stl-export-29168041"
+              "titel": "Show HN: I built an MCP that finds jobs before Google and LinkedIn",
+              "url": "https://github.com/elearningplugins/briansjobsearch-mcp"
             },
             {
-              "titel": "Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA",
-              "url": "https://codepen.io/editor/guiprav2/pen/01a2b5e9-d689-7318-9e5f-e03dd7c19011?orientation=left&panel=false&show=preview"
+              "titel": "Filamech: Kostenloser Roboter-Bausatz für den 3D-Druck lässt sich im Browser und per KI-Agent umgestalten",
+              "url": "https://3druck.com/diy/filamech-kostenloser-roboter-bausatz-fuer-den-3d-druck-laesst-sich-im-browser-und-per-ki-agent-umgestalten-23168091"
             }
           ],
           "datum": "2026-12-25",
@@ -69,25 +69,52 @@
           "kurztext": "Mehrkopfdrucker werden günstig: Snapmaker U1 mit vier Köpfen für 699 Euro im Test.",
           "quellen": [
             {
+              "titel": "Project Redwood: US-Hersteller entwickelt IDEX-3D-Drucker mit 90 Grad heißem Bauraum",
+              "url": "https://3druck.com/drucker-und-produkte/project-redwood-us-hersteller-entwickelt-idex-3d-drucker-mit-90-grad-heissem-bauraum-10168194"
+            },
+            {
+              "titel": "Cute Hairy Hedgehog 🦔✨ #3dprinting #3dprinted #snapmakeru1 #toys #fidgettoys #hedgehog #satisfying",
+              "url": "https://www.youtube.com/shorts/g6gX3vtllkM"
+            },
+            {
+              "titel": "FilaLoom: Werkzeugwechsler der TU Delft webt Garn in FDM-Drucke auf dem Bambu Lab A1 ein",
+              "url": "https://3druck.com/forschung/filaloom-werkzeugwechsler-der-tu-delft-webt-garn-in-fdm-drucke-auf-dem-bambu-lab-a1-ein-25168070"
+            },
+            {
               "titel": "Miniature Jumping Frogs! 🐸✨ #3dprinting #3dprinted #snapmakeru1 #toys #fidgettoys #satifying #frog",
               "url": "https://www.youtube.com/shorts/EjdkMRINync"
-            },
-            {
-              "titel": "🐉 A Dragon Guardian for Your Gaming Setup! 🎮 #3dprinting #snapmakeru1 #games #controller #stand",
-              "url": "https://www.youtube.com/shorts/x8hvFMYcnxs"
-            },
-            {
-              "titel": "🎅🧱 Surprise Chimney #3dprinting #3dprinted #christmas #snapmakeru1 #santa #surprisebox #chimney",
-              "url": "https://www.youtube.com/shorts/ogNla7SYVTM"
-            },
-            {
-              "titel": "🏰 Snapshire | A Little Dragon. A World of Wonders. 🪄",
-              "url": "https://www.youtube.com/watch?v=pptNizvOYiU"
             }
           ],
           "datum": "2026-12-27",
           "ring": "Einsetzen",
           "prio": 72
+        },
+        {
+          "titel": "Code-CAD (CadQuery & Co.)",
+          "bereich": "KI & Automatisierung",
+          "tag": "mega",
+          "kurztext": "build123d v0.14.0 erschienen, dazu Text-to-CAD-Tools (TypePart misst das erzeugte Teil) und Forschung zu Bild-zu-CAD-Programmen. Stärkt vermutlich den eigenen CadQuery-/3D-Gen-Weg für Vorrichtungen.",
+          "quellen": [
+            {
+              "titel": "open3dbuilds: Weitere Open-Source-Alternative zu Claude 3D Builds läuft im Browser",
+              "url": "https://3druck.com/programme/open3dbuilds-weitere-open-source-alternative-zu-claude-3d-builds-laeuft-im-browser-02168019"
+            },
+            {
+              "titel": "Open Maker: Open-Source-Alternative zu Claude 3D Builds veröffentlicht",
+              "url": "https://3druck.com/drucker-und-produkte/open-maker-open-source-alternative-zu-claude-3d-builds-veroeffentlicht-29168000"
+            },
+            {
+              "titel": "PhysCAD: physics-grounded text-to-CAD benchmarking and preference optimization",
+              "url": "https://arxiv.org/abs/2612.35089v1"
+            },
+            {
+              "titel": "PhysCAD: physics-grounded text-to-CAD benchmarking and preference optimization",
+              "url": "https://arxiv.org/abs/2612.35089v2"
+            }
+          ],
+          "datum": "2026-12-18",
+          "ring": "Testen",
+          "prio": 55
         },
         {
           "titel": "Slicer-Updates",
@@ -113,33 +140,6 @@
             }
           ],
           "datum": "2026-12-22",
-          "ring": "Testen",
-          "prio": 55
-        },
-        {
-          "titel": "Code-CAD (CadQuery & Co.)",
-          "bereich": "KI & Automatisierung",
-          "tag": "mega",
-          "kurztext": "build123d v0.14.0 erschienen, dazu Text-to-CAD-Tools (TypePart misst das erzeugte Teil) und Forschung zu Bild-zu-CAD-Programmen. Stärkt vermutlich den eigenen CadQuery-/3D-Gen-Weg für Vorrichtungen.",
-          "quellen": [
-            {
-              "titel": "open3dbuilds: Weitere Open-Source-Alternative zu Claude 3D Builds läuft im Browser",
-              "url": "https://3druck.com/programme/open3dbuilds-weitere-open-source-alternative-zu-claude-3d-builds-laeuft-im-browser-02168019"
-            },
-            {
-              "titel": "Open Maker: Open-Source-Alternative zu Claude 3D Builds veröffentlicht",
-              "url": "https://3druck.com/drucker-und-produkte/open-maker-open-source-alternative-zu-claude-3d-builds-veroeffentlicht-29168000"
-            },
-            {
-              "titel": "PhysCAD: physics-grounded text-to-CAD benchmarking and preference optimization",
-              "url": "https://arxiv.org/abs/2612.35089v1"
-            },
-            {
-              "titel": "v0.15.0",
-              "url": "https://github.com/build123d/build123d/releases/tag/v0.15.0"
-            }
-          ],
-          "datum": "2026-12-18",
           "ring": "Testen",
           "prio": 55
         },
@@ -196,6 +196,33 @@
           "datum": "2026-12-28",
           "ring": "Testen",
           "prio": 50
+        },
+        {
+          "titel": "Qualitätskontrolle & Kalibrierung",
+          "bereich": "Workflow & Kleinserie",
+          "tag": "stabil",
+          "kurztext": "Die Titel bringen wenig Neues: ein Fachartikel zu Sensoren für die Bett-Kalibrierung, dazu der App-Katalog von Printables, der Rest ist fachfremd.",
+          "quellen": [
+            {
+              "titel": "Show HN: I measure your true real-time concurrency and compute calibration",
+              "url": "https://console.scaledynamics.com/playground"
+            },
+            {
+              "titel": "Printables startet App-Katalog für Web-Tools rund um den 3D-Druck",
+              "url": "https://3druck.com/programme/printables-startet-app-katalog-fuer-web-tools-rund-um-den-3d-druck-38167727"
+            },
+            {
+              "titel": "3D-Druck: Neue Photoinitiatoren sollen Harzschrumpfung und Zelltoxizität reduzieren",
+              "url": "https://3druck.com/forschung/3d-druck-neue-photoinitiatoren-sollen-harzschrumpfung-und-zelltoxizitaet-reduzieren-20167361"
+            },
+            {
+              "titel": "RIT Dubai wins Guinness World Record for tallest 3D printed minaret",
+              "url": "https://www.voxelmatters.com/rit-dubai-wins-guinness-world-record-for-tallest-3d-printed-minaret"
+            }
+          ],
+          "datum": "2026-12-29",
+          "ring": "Testen",
+          "prio": 48
         },
         {
           "titel": "Multimaterial-Verbindungen",
@@ -258,6 +285,10 @@
           "kurztext": "Mehrdüsen-Geräte wie der Creality K3 verbreiten sich, Bambu Lab meldet ein Patent zur Erkennung vergessener Druckplatten an.",
           "quellen": [
             {
+              "titel": "LMU München baut Sovol SV04 für rund 2.150 Euro zum gekapselten Hybrid-Bioprinter um",
+              "url": "https://3druck.com/forschung/lmu-muenchen-baut-sovol-sv04-fuer-rund-2-150-euro-zum-gekapselten-hybrid-bioprinter-um-28168045"
+            },
+            {
               "titel": "Snapmaker U1 im Test: 3D-Drucker mit vier Druckköpfen für 699 Euro",
               "url": "https://3druck.com/reviews/snapmaker-u1-test-3d-drucker-42167952"
             },
@@ -268,10 +299,6 @@
             {
               "titel": "Repentium’s RX150 Prints with Three Nozzle Sizes in One Job: Technical Specifications and Pricing",
               "url": "https://3dprintingindustry.com/news/repentiums-rx150-prints-with-three-nozzle-sizes-in-one-job-technical-specifications-and-pricing-290606"
-            },
-            {
-              "titel": "9 3D Printed Christmas Ornaments for Your Tree",
-              "url": "https://blog.snapmaker.com/blog/3d-printed-christmas-ornaments-and-cnc-laser-engraved"
             }
           ],
           "datum": "2026-12-20",
@@ -366,20 +393,20 @@
           "kurztext": "Viele neue Image-to-3D-Modelle auf HF und arXiv (z. B. Fast-SAM3Dv2, Direct3D-v3).",
           "quellen": [
             {
-              "titel": "fastforks/pi3x (image-to-3d)",
-              "url": "https://huggingface.co/fastforks/pi3x"
+              "titel": "peonist-ai/pixal3d-mv-loom (image-to-3d)",
+              "url": "https://huggingface.co/peonist-ai/pixal3d-mv-loom"
             },
             {
-              "titel": "fastforks/loopmap (image-to-3d)",
-              "url": "https://huggingface.co/fastforks/loopmap"
+              "titel": "peonist-ai/pixal3d-loom (image-to-3d)",
+              "url": "https://huggingface.co/peonist-ai/pixal3d-loom"
             },
             {
-              "titel": "fastforks/depth-anything-3-multiview (image-to-3d)",
-              "url": "https://huggingface.co/fastforks/depth-anything-3-multiview"
+              "titel": "peonist-ai/trellis2-4b-loom (image-to-3d)",
+              "url": "https://huggingface.co/peonist-ai/trellis2-4b-loom"
             },
             {
-              "titel": "supermanai6666/TRELLIS.2-4B (image-to-3d)",
-              "url": "https://huggingface.co/supermanai6666/TRELLIS.2-4B"
+              "titel": "anatolicvs/r2s-synthetic-tabletop-splat (image-to-3d)",
+              "url": "https://huggingface.co/anatolicvs/r2s-synthetic-tabletop-splat"
             }
           ],
           "datum": "2026-12-18",
@@ -387,31 +414,31 @@
           "prio": 35
         },
         {
-          "titel": "Qualitätskontrolle & Kalibrierung",
-          "bereich": "Workflow & Kleinserie",
-          "tag": "mega",
-          "kurztext": "Wenig Passendes: Printables startet einen App-Katalog für Web-Tools rund um den 3D-Druck, dazu ein Beitrag zu Sensoren für die Druckbett-Kalibrierung. Mehrere andere Treffer sind themenfremd.",
+          "titel": "Metallguss & Lost-PLA",
+          "bereich": "Hybrid & Formenbau",
+          "tag": "stabil",
+          "kurztext": "",
           "quellen": [
             {
-              "titel": "Show HN: I measure your true real-time concurrency and compute calibration",
-              "url": "https://console.scaledynamics.com/playground"
+              "titel": "v2.1.339",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
             },
             {
-              "titel": "Printables startet App-Katalog für Web-Tools rund um den 3D-Druck",
-              "url": "https://3druck.com/programme/printables-startet-app-katalog-fuer-web-tools-rund-um-den-3d-druck-38167727"
+              "titel": "Rangeview fertigt keramische Gussformen für Turbinenbauteile per 3D-Druck",
+              "url": "https://3druck.com/case-studies/rangeview-fertigt-keramische-gussformen-fuer-turbinenbauteile-per-3d-druck-46166678"
             },
             {
-              "titel": "3D-Druck: Neue Photoinitiatoren sollen Harzschrumpfung und Zelltoxizität reduzieren",
-              "url": "https://3druck.com/forschung/3d-druck-neue-photoinitiatoren-sollen-harzschrumpfung-und-zelltoxizitaet-reduzieren-20167361"
+              "titel": "3D Systems Receives $9 Million Order for SLA Systems for Metal Casting",
+              "url": "https://3dprint.com/338051/3d-systems-gets-9-million-order-for-sla-systems"
             },
             {
-              "titel": "RIT Dubai wins Guinness World Record for tallest 3D printed minaret",
-              "url": "https://www.voxelmatters.com/rit-dubai-wins-guinness-world-record-for-tallest-3d-printed-minaret"
+              "titel": "v2.1.336",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
             }
           ],
-          "datum": "2026-12-27",
+          "datum": "2026-12-29",
           "ring": "Beobachten",
-          "prio": 35
+          "prio": 33
         },
         {
           "titel": "Nicht-planar & G-Code-Design",
@@ -439,33 +466,6 @@
           "datum": "2026-12-27",
           "ring": "Beobachten",
           "prio": 32
-        },
-        {
-          "titel": "Metallguss & Lost-PLA",
-          "bereich": "Hybrid & Formenbau",
-          "tag": "steigt",
-          "kurztext": "Investitionen fließen in gedruckte Gussformen und SLA-Gussmodelle (Rangeview 43 Mio. Dollar, 3D Systems 9 Mio. Das ist Industrie mit Keramik und Harz; für PLA-Urmodelle zeigen die Titel nichts Neues.",
-          "quellen": [
-            {
-              "titel": "v2.1.339",
-              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
-            },
-            {
-              "titel": "Rangeview fertigt keramische Gussformen für Turbinenbauteile per 3D-Druck",
-              "url": "https://3druck.com/case-studies/rangeview-fertigt-keramische-gussformen-fuer-turbinenbauteile-per-3d-druck-46166678"
-            },
-            {
-              "titel": "3D Systems Receives $9 Million Order for SLA Systems for Metal Casting",
-              "url": "https://3dprint.com/338051/3d-systems-gets-9-million-order-for-sla-systems"
-            },
-            {
-              "titel": "v2.1.336",
-              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
-            }
-          ],
-          "datum": "2026-12-27",
-          "ring": "Beobachten",
-          "prio": 31
         },
         {
           "titel": "Neue Filamente & Effekte",
@@ -566,6 +566,10 @@
           "kurztext": "Aktuelle Meldungen betreffen vor allem Metall-AM, Bau-/Granulatdruck und Raketenteile – Industrieklasse ohne direkten Bezug zum eigenen Gerätepark.",
           "quellen": [
             {
+              "titel": "DISCMAM erprobt mobilen Metall-3D-Druck für Reparaturen und Ersatzteile",
+              "url": "https://3druck.com/case-studies/discmam-erprobt-mobilen-metall-3d-druck-fuer-reparaturen-und-ersatzteile-54168047"
+            },
+            {
               "titel": "OrcaSlicer V2.5.5 Official Release",
               "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.5"
             },
@@ -574,12 +578,8 @@
               "url": "https://3druck.com/programme/exstar-mobile-shining-3d-bringt-3d-scans-ohne-pc-auf-das-smartphone-35168032"
             },
             {
-              "titel": "Jacobs Institute receives FDA clearance for 3D printed anatomical models",
-              "url": "https://3dprintingindustry.com/news/jacobs-institute-receives-fda-clearance-for-3d-printed-anatomical-models-290683"
-            },
-            {
-              "titel": "Babcock’s £8 billion submarine maintenance deal: where additive manufacturing fits",
-              "url": "https://3dprintingindustry.com/news/babcocks-8-billion-submarine-maintenance-deal-where-additive-manufacturing-fits-290173"
+              "titel": "3D Printing Industry review of the year: May 2026",
+              "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-may-2026-290585"
             }
           ],
           "datum": "2026-12-18",
@@ -647,6 +647,10 @@
           "kurztext": "Das Thema lässt nach und betrifft vor allem Klipper- und Prusa-Geräte. OpenAMS bringt das Bambu-AMS an Klipper-Drucker; da nur Bambu-Drucker im Einsatz sind, entsteht daraus kein direkter Nutzen.",
           "quellen": [
             {
+              "titel": "Building a \"real changelog\" website for proprietary firmware, thoughts?",
+              "url": "https://news.ycombinator.com/item?id=51099403"
+            },
+            {
               "titel": "OpenAMS: Bambu Lab AMS läuft mit Cortex Bridge jetzt auch an Klipper-3D-Druckern",
               "url": "https://3druck.com/diy/openams-bambu-lab-ams-laeuft-mit-cortex-bridge-jetzt-auch-an-klipper-3d-druckern-58167235"
             },
@@ -657,10 +661,6 @@
             {
               "titel": "OrcaSlicer + Klipper = METAL 3D PRINTER?!",
               "url": "https://www.youtube.com/shorts/o2gAHBxndEc"
-            },
-            {
-              "titel": "Can I replace my Raspberry Pi 4 with this ARM-based mini PC for Klipper?",
-              "url": "https://www.reddit.com/r/klippers/comments/1xyaucq/can_i_replace_my_raspberry_pi_4_with_this"
             }
           ],
           "datum": "2026-12-19",
@@ -699,33 +699,8 @@
     {
       "id": "trend",
       "name": "Trend-Radar",
-      "stand": "2026-12-27",
+      "stand": "2026-12-28",
       "eintraege": [
-        {
-          "titel": "Werkzeughalter / Werkstatt",
-          "bereich": "Produktidee",
-          "tag": "",
-          "kurztext": "STL Flix zeigt Organizer für Lochwände, BikePrint3D bietet druckbare Fahrradwerkzeuge für die Werkstatt. Die übrigen Treffer sind überwiegend allgemeine Branchenmeldungen.",
-          "quellen": [
-            {
-              "titel": "3Druck.com: Fahrradwerkzeuge aus dem 3D-Drucker: BikePrint3D bietet praktische Mod",
-              "url": "https://3druck.com/case-studies/fahrradwerkzeuge-aus-dem-3d-drucker-bikeprint3d-bietet-praktische-modelle-fuer-die-werkstatt-14167991"
-            },
-            {
-              "titel": "STL Flix 3D Printing: Pegboard organizer STL files for FDM printing.",
-              "url": "https://www.youtube.com/shorts/w1T947Ev4Y8"
-            },
-            {
-              "titel": "3Druck.com: Aura AQ: 3D-gedrucktes Luftqualitätsmessgerät erzielt 94.000 US-Dollar",
-              "url": "https://3druck.com/case-studies/aura-aq-3d-gedrucktes-luftqualitaetsmessgeraet-erzielt-94-000-us-dollar-per-crowdfunding-31167933"
-            },
-            {
-              "titel": "TCT Magazine: Lithoz to premiere AM Ceramics USA conference at 2027 AMUG Conference",
-              "url": "https://www.tctmagazine.com/events/lithoz-to-premiere-am-ceramics-usa-conference-at-2027-amug-conference-in-new-jersey"
-            }
-          ],
-          "datum": "2026-12-27"
-        },
         {
           "titel": "Weihnachten / Saison",
           "bereich": "Produktidee",
@@ -733,65 +708,73 @@
           "kurztext": "Hersteller posten Festtagsvideos, darunter Miniaturhäuser, nachgedruckter Baumschmuck und eine Geschenkkarte, die in einem gedruckten Labyrinth steckt.",
           "quellen": [
             {
-              "titel": "3DPrint.com: 3D Printing News Briefs, December 26, 2026: Acquisition, Software, Cer",
-              "url": "https://3dprint.com/339297/3d-printing-news-briefs-12-26-2026"
+              "titel": "3DPrint.com: 3D Printing for New Year’s Eve: Fine 3D Resolution, Finer New Year’s R",
+              "url": "https://3dprint.com/339464/3d-printing-for-new-years-eve-fine-3d-resolution-finer-new-years-resolutions"
             },
             {
               "titel": "Elegoo: We Turned Empty Spools Into a Christmas Tree!",
               "url": "https://www.youtube.com/watch?v=VxrQXlmSc3A"
             },
             {
-              "titel": "Adam Savage's Tested: Why MythBusters Never Did a Home Alone Christmas Special",
-              "url": "https://www.youtube.com/watch?v=lcpAXx3qJ5k"
+              "titel": "3DPrint.com: 3D Printing News Briefs, December 26, 2026: Acquisition, Software, Cer",
+              "url": "https://3dprint.com/339297/3d-printing-news-briefs-12-26-2026"
             },
             {
-              "titel": "3D Printing Nerd: I Made My Own Metal Christmas Ornament!",
-              "url": "https://www.youtube.com/watch?v=Dmt4j1t3C14"
+              "titel": "Adam Savage's Tested: Why MythBusters Never Did a Home Alone Christmas Special",
+              "url": "https://www.youtube.com/watch?v=lcpAXx3qJ5k"
             }
           ],
           "datum": "2026-12-25"
         },
         {
-          "titel": "Lampen / Licht",
+          "titel": "Spielzeug / Fidget",
           "bereich": "Produktidee",
           "tag": "",
-          "kurztext": "Eine Schattenlampe mit Weihnachtsbaum-Motiv und eine Druckfarm, die Lampen für eine Restaurantkette fertigt, stehen im Mittelpunkt. Mehrere andere Treffer haben mit Licht nichts zu tun.",
+          "kurztext": "Snapmaker zeigt saisonale Fidget- und Spielzeug-Shorts (Hexagon-Fidget, Flexi-Kuh, Schneemann-Zauberstab) mit bis zu 30.000 Aufrufen; die Presse-Treffer betreffen eher Bambu-Hardware.",
           "quellen": [
             {
-              "titel": "3Druck.com: Patentanmeldung: Azul 3D will bis zu 100 Projektoren in einem Harz-3D-",
-              "url": "https://3druck.com/industrie/patentanmeldung-azul-3d-will-bis-zu-100-projektoren-in-einem-harz-3d-drucker-kombinieren-13168013"
+              "titel": "Snapmaker: Miniature Jumping Frogs! 🐸✨ #3dprinting #3dprinted #snapmakeru1 #toys",
+              "url": "https://www.youtube.com/shorts/EjdkMRINync"
             },
             {
-              "titel": "Snapmaker: 👑❄ ELSA Folding Fan #3dprinting #3dprinted #snapmakeru1 #frozen #elsa",
-              "url": "https://www.youtube.com/shorts/h-taTiEtN4k"
+              "titel": "Bambu Lab Blog: Flexible strips, rigid structures: how Y-zipper takes shape with 3D pr",
+              "url": "https://blog.bambulab.com/flexible-strips-rigid-structures-how-y-zipper-takes-shape-with-3d-printing"
             },
             {
-              "titel": "VoxelMatters: U.S. Navy commands team up to 3D print 18 fittings for aircraft carrie",
-              "url": "https://www.voxelmatters.com/u-s-navy-commands-team-up-to-3d-print-18-fittings-for-aircraft-carrier"
+              "titel": "3Druck.com: Ultrasint® TPU01 für die Serienfertigung – flexible Bauteile aus dem 3",
+              "url": "https://3druck.com/sponsored/ultrasint-tpu01-serienfertigung-3d-drucker-30167904"
             },
             {
-              "titel": "Make: Magazine: 1802 Animated LED Face Card Blinks Without Code",
-              "url": "https://makezine.com/projects/1802-animated-face-card-blinks-without-code"
+              "titel": "3Druck.com: 3D-Druck: Forschende entwickeln künstliche Muskelfasern mit flüssigen",
+              "url": "https://3druck.com/forschung/3d-druck-forschende-entwickeln-kuenstliche-muskelfasern-mit-fluessigen-elektroden-10167865"
             }
           ],
-          "datum": "2026-12-24"
+          "datum": "2026-12-21"
         },
         {
-          "titel": "Slicer / Software",
-          "bereich": "Info",
+          "titel": "Tabletop / Miniaturen",
+          "bereich": "Produktidee",
           "tag": "",
-          "kurztext": "PrusaSlicer 3.0.0 bringt Projekte in Tabs, die Entwicklerversion von PancakeSlicer soll schneller rechnen als die bekannten Slicer. Dazu kommen mehrere KI-Werkzeuge für Konstruktion und Druckeranbindung sowie ein gemeldeter Arachne-Fehler, der auch in Bambu Studio zu Überextrusion führen kann.",
+          "kurztext": "Wenige Quellen: eine Bestenliste für Resin-Drucker, eine sehr detaillierte Tiamat-Figur von Formlabs und ein Snapmaker-Beitrag zu Zubehör für Schreib- und Spieltisch.",
           "quellen": [
             {
-              "titel": "3Druck.com: Entwicklerversion von PancakeSlicer schlägt OrcaSlicer, Bambu Studio u",
-              "url": "https://3druck.com/programme/entwicklerversion-von-pancakeslicer-schlaegt-orcaslicer-bambu-studio-und-prusaslicer-bei-der-rechenzeit-06168022"
+              "titel": "Snapmaker: Miniature Jumping Frogs! 🐸✨ #3dprinting #3dprinted #snapmakeru1 #toys",
+              "url": "https://www.youtube.com/shorts/EjdkMRINync"
             },
             {
-              "titel": "Prusa Research: PrusaSlicer 3.0.0 | Projects in tabs",
-              "url": "https://www.youtube.com/shorts/Hm1ulhmcxjE"
+              "titel": "3D Printing Industry: The Best Desktop resin 3D printers of 2026: 2026 3D Printing Industry",
+              "url": "https://3dprintingindustry.com/news/the-best-desktop-resin-3d-printers-of-2026-2026-3d-printing-industry-awards-shortlist-290581"
+            },
+            {
+              "titel": "Snapmaker: The Coziest Little Christmas Hideaway 🏡🎄 #3dprinting #snapmakeru1 #chr",
+              "url": "https://www.youtube.com/shorts/HG2zuxmX-Lg"
+            },
+            {
+              "titel": "Snapmaker Blog: 8 3D Printed Gaming Accessories for Your Desk and Game Table",
+              "url": "https://blog.snapmaker.com/blog/3d-printed-gaming-accessories"
             }
           ],
-          "datum": ""
+          "datum": "2026-12-22"
         },
         {
           "titel": "Industrie / AM-Markt",
@@ -800,12 +783,29 @@
           "kurztext": "Branchennews zum Jahresende: Rezyklat-Forschung, Endlosfaser-Druck, Marine- und Rüstungsaufträge, Vollfarb-Desktopdrucker von HeyGears.",
           "quellen": [
             {
-              "titel": "VoxelMatters: Metal AM, not just for the impossible parts",
-              "url": "https://www.voxelmatters.com/metal-am-not-just-for-the-impossible-parts"
+              "titel": "3Druck.com: SolidCraft: Kostenloses Open-Source-CAD könnte zur Alternative für Fus",
+              "url": "https://3druck.com/programme/solidcraft-open-source-cad-alternative-fusion-solidworks-51168036"
             },
             {
               "titel": "Slant 3D: Why No One Sells Voron | We Built a Competitor | SnowX Desktop Metal P",
               "url": "https://www.youtube.com/watch?v=ylQCGHWdZIQ"
+            }
+          ],
+          "datum": ""
+        },
+        {
+          "titel": "Neue Drucker / Hardware",
+          "bereich": "Info",
+          "tag": "",
+          "kurztext": "Gemischte Hardware- und Forschungsmeldungen; für Desktop-FDM relevant ist vor allem ein Test des Snapmaker U1 mit vier Druckköpfen für 699 Euro.",
+          "quellen": [
+            {
+              "titel": "3Druck.com: EXStar Mobile: Shining 3D bringt 3D-Scans ohne PC auf das Smartphone",
+              "url": "https://3druck.com/programme/exstar-mobile-shining-3d-bringt-3d-scans-ohne-pc-auf-das-smartphone-35168032"
+            },
+            {
+              "titel": "Snapmaker: U1 Video Guide: Touchscreen Replacement",
+              "url": "https://www.youtube.com/watch?v=xUWyCz2Z7Ak"
             }
           ],
           "datum": ""
@@ -828,35 +828,18 @@
           "datum": ""
         },
         {
-          "titel": "Ersatzteile / Reparatur",
+          "titel": "Slicer / Software",
           "bereich": "Info",
           "tag": "",
-          "kurztext": "Die Treffer sind überwiegend Industrie- und Forschungsmeldungen, etwa Metall-Ersatzteile für die Verteidigung und Kaltgasspritzen. Dazu kommt ein Reparaturvideo zu einem Vogelroboter.",
+          "kurztext": "PrusaSlicer 3.0.0 bringt Projekte in Tabs, die Entwicklerversion von PancakeSlicer soll schneller rechnen als die bekannten Slicer. Dazu kommen mehrere KI-Werkzeuge für Konstruktion und Druckeranbindung sowie ein gemeldeter Arachne-Fehler, der auch in Bambu Studio zu Überextrusion führen kann.",
           "quellen": [
             {
-              "titel": "VoxelMatters: U.S. Navy commands team up to 3D print 18 fittings for aircraft carrie",
-              "url": "https://www.voxelmatters.com/u-s-navy-commands-team-up-to-3d-print-18-fittings-for-aircraft-carrier"
+              "titel": "3Druck.com: SolidCraft: Kostenloses Open-Source-CAD könnte zur Alternative für Fus",
+              "url": "https://3druck.com/programme/solidcraft-open-source-cad-alternative-fusion-solidworks-51168036"
             },
             {
-              "titel": "Adam Savage's Tested: Adam Savage Cracks Open a Broken Bird Robot",
-              "url": "https://www.youtube.com/shorts/3nHyhiyyQfw"
-            }
-          ],
-          "datum": ""
-        },
-        {
-          "titel": "Resin / SLA",
-          "bereich": "Info",
-          "tag": "",
-          "kurztext": "Neue Formlabs-Harze, Förderung für pflanzenbasierte Harze und ein IPA-freies Reinigungsmittel für SLA- und DLP-Bauteile.",
-          "quellen": [
-            {
-              "titel": "3Druck.com: Patentanmeldung: Azul 3D will bis zu 100 Projektoren in einem Harz-3D-",
-              "url": "https://3druck.com/industrie/patentanmeldung-azul-3d-will-bis-zu-100-projektoren-in-einem-harz-3d-drucker-kombinieren-13168013"
-            },
-            {
-              "titel": "Formlabs: The 3D Printing Resins You’ve Been Waiting For | Formlabs Alpha Resins",
-              "url": "https://www.youtube.com/watch?v=3vrSuuylINg"
+              "titel": "Prusa Research: PrusaSlicer 3.0.0 | Projects in tabs",
+              "url": "https://www.youtube.com/shorts/Hm1ulhmcxjE"
             }
           ],
           "datum": ""
