@@ -1,12 +1,12 @@
 {
   "format": "radar-feed",
   "version": 1,
-  "erstellt": "2026-12-31T11:14:34+00:00",
+  "erstellt": "2027-01-01T06:56:36+00:00",
   "radare": [
     {
       "id": "technik",
       "name": "Technik-Radar",
-      "stand": "2026-12-31",
+      "stand": "2027-01-01",
       "eintraege": [
         {
           "titel": "Druckfarm & Kleinserie",
@@ -14,6 +14,10 @@
           "tag": "mega",
           "kurztext": "Große Farmen (Slant 3D, Gantri mit 1.000 Maschinen) zeigen FDM-Serienfertigung im Alltag; Slant öffnet seine Farm vermutlich für Dritte.",
           "quellen": [
+            {
+              "titel": "Top 10 3DPrint.com Stories of 2026: AM Services, Desktop 3D Printing, & More",
+              "url": "https://3dprint.com/339022/top-10-3dprint-com-stories-of-2026"
+            },
             {
               "titel": "UK Launches £120M Scheme to Help Ceramics Manufacturers Cut Energy Use",
               "url": "https://3dprintingindustry.com/news/uk-launches-120m-scheme-to-help-ceramics-manufacturers-cut-energy-use-290369"
@@ -25,10 +29,6 @@
             {
               "titel": "Firestorm Labs tests mobile xCell production unit on USAF drones",
               "url": "https://www.voxelmatters.com/firestorm-labs-tests-mobile-xcell-production-unit-on-usaf-drones"
-            },
-            {
-              "titel": "Bambuddy 1.4: Open-Source-Alternative zur Bambu-Cloud erhält KI-Schnittstelle und neue Druckfarm-Funktionen",
-              "url": "https://3druck.com/programme/bambuddy-1-4-open-source-alternative-bambu-cloud-35168231"
             }
           ],
           "datum": "2026-12-23",
@@ -42,20 +42,20 @@
           "kurztext": "Claude Code erscheint weiter in dichter Folge (v2.1.357 und v2.1.358 an zwei Tagen); 3Druck.com testet mit Meshy Agent Desktop einen Weg vom Prompt zum Druck.",
           "quellen": [
             {
+              "titel": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
+              "url": "https://agenthire.cc"
+            },
+            {
+              "titel": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+              "url": "https://news.ycombinator.com/item?id=51140488"
+            },
+            {
               "titel": "The state of Rust LLM inference",
               "url": "https://news.ycombinator.com/item?id=51128386"
             },
             {
               "titel": "Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression",
               "url": "https://openloss.com/"
-            },
-            {
-              "titel": "pi-3d-printing: Plugin bringt KI-Agenten, OpenSCAD und Bambu Studio in eine gemeinsame Sitzung",
-              "url": "https://3druck.com/programme/pi-3d-printing-plugin-bringt-ki-agenten-openscad-und-bambu-studio-in-eine-gemeinsame-sitzung-03168286"
-            },
-            {
-              "titel": "Muapi/AI-3D-Model-API (image-to-3d)",
-              "url": "https://huggingface.co/Muapi/AI-3D-Model-API"
             }
           ],
           "datum": "2026-12-25",
@@ -123,6 +123,10 @@
           "kurztext": "OrcaSlicer 2.5.4 ist offiziell erschienen, PrusaSlicer 3.0.0 als Beta mit Projekten in Tabs.",
           "quellen": [
             {
+              "titel": "Melta MK1: 3D-Drucker mit kippbarem Druckbett für nicht-planaren Druck als Vorseriengerät für 1.299 Euro erhältlich",
+              "url": "https://3druck.com/drucker-und-produkte/melta-mk1-3d-drucker-mit-kippbarem-druckbett-fuer-nicht-planaren-druck-als-vorseriengeraet-fuer-1-299-euro-erhaeltlich-00168321"
+            },
+            {
               "titel": "MakoSlicer: Neuer Open-Source-Slicer verspricht bis zu zwölfmal schnelleres Slicing als OrcaSlicer",
               "url": "https://3druck.com/programme/makoslicer-neuer-open-source-slicer-verspricht-bis-zu-zwoelfmal-schnelleres-slicing-als-orcaslicer-10168297"
             },
@@ -133,10 +137,6 @@
             {
               "titel": "U1 Video Guide: Snapmaker Orca Beginner's Guide: Getting Started",
               "url": "https://www.youtube.com/watch?v=ulKzoZemZOw"
-            },
-            {
-              "titel": "Serev3D Slicer: Neue Software vereint Sculpting, Bemalen, KI-Modelle und Slicing in einem Programm",
-              "url": "https://3druck.com/programme/serev3d-slicer-19168278"
             }
           ],
           "datum": "2026-12-22",
@@ -204,6 +204,10 @@
           "kurztext": "Farbmischung wird sichtbar beworben: Snapmaker zeigt Mischfarben-Drucke, CMYKForge winkelabhängige Farben, Flashforge einen Vollfarbdrucker mit Inkjet-Köpfen.",
           "quellen": [
             {
+              "titel": "LONGER ePrint Desktop UV Printer Launched: Technical Specifications and Pricing",
+              "url": "https://3dprintingindustry.com/news/longer-eprint-desktop-uv-printer-launched-technical-specifications-and-pricing-290808"
+            },
+            {
               "titel": "2026: A new era of multi-color 3D printing is here",
               "url": "https://www.voxelmatters.com/2026-a-new-era-of-multi-color-3d-printing-is-here"
             },
@@ -214,10 +218,6 @@
             {
               "titel": "Xaar Inkjet Head Powers Flashforge CJ270 Full Color Desktop 3D Printer",
               "url": "https://3dprint.com/338953/xaar-inkjet-head-powers-flashforge-cj270-full-color-desktop-3d-printer"
-            },
-            {
-              "titel": "Flashforge CJ270: Vollfarb-3D-Druck für den Desktop mit sieben Xaar-Druckköpfen",
-              "url": "https://3druck.com/drucker-und-produkte/flashforge-cj270-vollfarb-3d-druck-fuer-den-desktop-mit-sieben-xaar-druckkoepfen-17167779"
             }
           ],
           "datum": "2026-12-28",
@@ -393,25 +393,52 @@
           "kurztext": "Viele neue Image-to-3D-Modelle auf HF und arXiv (z. B. Fast-SAM3Dv2, Direct3D-v3).",
           "quellen": [
             {
+              "titel": "BasinShapers/trellis2-webgpu (image-to-3d)",
+              "url": "https://huggingface.co/BasinShapers/trellis2-webgpu"
+            },
+            {
+              "titel": "NidAll/FLiTo-1step-INT8-ConvRot-ComfyUI (image-to-3d)",
+              "url": "https://huggingface.co/NidAll/FLiTo-1step-INT8-ConvRot-ComfyUI"
+            },
+            {
+              "titel": "spotnack/spotnacksplat-sm8750-qnn (image-to-3d)",
+              "url": "https://huggingface.co/spotnack/spotnacksplat-sm8750-qnn"
+            },
+            {
               "titel": "amesianx/VecShape (image-to-3d)",
               "url": "https://huggingface.co/amesianx/VecShape"
-            },
-            {
-              "titel": "amesianx/Direct3D-V3-1.1 (image-to-3d)",
-              "url": "https://huggingface.co/amesianx/Direct3D-V3-1.1"
-            },
-            {
-              "titel": "amesianx/Direct3D-V3 (image-to-3d)",
-              "url": "https://huggingface.co/amesianx/Direct3D-V3"
-            },
-            {
-              "titel": "aeraint/kairo-3d (image-to-3d)",
-              "url": "https://huggingface.co/aeraint/kairo-3d"
             }
           ],
           "datum": "2026-12-18",
           "ring": "Beobachten",
           "prio": 35
+        },
+        {
+          "titel": "Nicht-planar & G-Code-Design",
+          "bereich": "Slicer & Firmware",
+          "tag": "neu",
+          "kurztext": "Ein Drucker mit kippbarem Bett (Melta MK1, 1.299 €) ist als Vorserie erhältlich, PancakeSlicer meldet als Entwicklerversion kurze Rechenzeiten. Glattere Oberseiten wären für Sichtteile nützlich, für die Bambu-Drucker ist vermutlich noch nichts alltagstauglich.",
+          "quellen": [
+            {
+              "titel": "Melta MK1: 3D-Drucker mit kippbarem Druckbett für nicht-planaren Druck als Vorseriengerät für 1.299 Euro erhältlich",
+              "url": "https://3druck.com/drucker-und-produkte/melta-mk1-3d-drucker-mit-kippbarem-druckbett-fuer-nicht-planaren-druck-als-vorseriengeraet-fuer-1-299-euro-erhaeltlich-00168321"
+            },
+            {
+              "titel": "Entwicklerversion von PancakeSlicer schlägt OrcaSlicer, Bambu Studio und PrusaSlicer bei der Rechenzeit",
+              "url": "https://3druck.com/programme/entwicklerversion-von-pancakeslicer-schlaegt-orcaslicer-bambu-studio-und-prusaslicer-bei-der-rechenzeit-06168022"
+            },
+            {
+              "titel": "Melt3D is Making Nonplanar 3D Printing Probable",
+              "url": "https://3dprint.com/338677/melt3d-is-making-nonplanar-3d-printing-probable"
+            },
+            {
+              "titel": "Printing Smooth Upper Surfaces with a Non-Planar Slicer",
+              "url": "https://hackaday.com/2026/11/15/printing-smooth-upper-surfaces-with-a-non-planar-slicer"
+            }
+          ],
+          "datum": "2027-01-01",
+          "ring": "Beobachten",
+          "prio": 34
         },
         {
           "titel": "Metallguss & Lost-PLA",
@@ -441,38 +468,15 @@
           "prio": 33
         },
         {
-          "titel": "Nicht-planar & G-Code-Design",
-          "bereich": "Slicer & Firmware",
-          "tag": "stabil",
-          "kurztext": "PancakeSlicer, ein nicht-planarer Slicer zum Selbsthosten, soll in der Entwicklerversion schneller rechnen als OrcaSlicer und Bambu Studio. Glatte Oberseiten wären reizvoll; Unterstützung der Bambu-Geräte ist aus den Titeln nicht belegt.",
-          "quellen": [
-            {
-              "titel": "Entwicklerversion von PancakeSlicer schlägt OrcaSlicer, Bambu Studio und PrusaSlicer bei der Rechenzeit",
-              "url": "https://3druck.com/programme/entwicklerversion-von-pancakeslicer-schlaegt-orcaslicer-bambu-studio-und-prusaslicer-bei-der-rechenzeit-06168022"
-            },
-            {
-              "titel": "Melt3D is Making Nonplanar 3D Printing Probable",
-              "url": "https://3dprint.com/338677/melt3d-is-making-nonplanar-3d-printing-probable"
-            },
-            {
-              "titel": "Printing Smooth Upper Surfaces with a Non-Planar Slicer",
-              "url": "https://hackaday.com/2026/11/15/printing-smooth-upper-surfaces-with-a-non-planar-slicer"
-            },
-            {
-              "titel": "PancakeSlicer: Self-hostable and non-planar slicer for 3D Printing",
-              "url": "https://github.com/ZimengXiong/PancakeSlicer"
-            }
-          ],
-          "datum": "2026-12-27",
-          "ring": "Beobachten",
-          "prio": 32
-        },
-        {
           "titel": "Neue Filamente & Effekte",
           "bereich": "Material",
           "tag": "mega",
           "kurztext": "",
           "quellen": [
+            {
+              "titel": "3D printing resellers: the 2026 3DPI Awards shortlist",
+              "url": "https://3dprintingindustry.com/news/3d-printing-resellers-the-2026-3dpi-awards-shortlist-290923"
+            },
             {
               "titel": "TH Köln and Poly-IQ work on recycled plastic feedstocks",
               "url": "https://www.voxelmatters.com/th-koln-and-poly-iq-work-on-recycled-plastic-feedstocks"
@@ -484,10 +488,6 @@
             {
               "titel": "TH Köln and Poly-IQ target industrial 3D printing with recycled polymers",
               "url": "https://3dprintingindustry.com/news/th-koln-and-poly-iq-target-industrial-3d-printing-with-recycled-polymers-290710"
-            },
-            {
-              "titel": "Ursa Major Self-Funds High-Speed Flight Test for HAVOC Missile System",
-              "url": "https://3dprintingindustry.com/news/ursa-major-self-funds-high-speed-flight-test-for-havoc-missile-system-290602"
             }
           ],
           "datum": "2026-12-18",
@@ -543,6 +543,10 @@
           "kurztext": "Die aktuellen Titel sind fast nur KI-Modelle und Forschung zu Bild-zu-3D, Texturen und Restaurierung, nicht zu Drucknähten. Für bessere Oberflächen an Kundenteilen liefern sie nichts Direktes; der hohe Trefferwert ist vermutlich eine Fehlzuordnung.",
           "quellen": [
             {
+              "titel": "LONGER ePrint Desktop UV Printer Launched: Technical Specifications and Pricing",
+              "url": "https://3dprintingindustry.com/news/longer-eprint-desktop-uv-printer-launched-technical-specifications-and-pricing-290808"
+            },
+            {
               "titel": "Snapmaker Orca 2.5.0 Beta Converts Textured Models into Multicolor 3D Prints",
               "url": "https://3dprintingindustry.com/news/snapmaker-orca-2-5-0-beta-converts-textured-models-into-multicolor-3d-prints-290852"
             },
@@ -553,10 +557,6 @@
             {
               "titel": "GameAsset-dev/GameAsset-Tex-4B (image-to-3d)",
               "url": "https://huggingface.co/GameAsset-dev/GameAsset-Tex-4B"
-            },
-            {
-              "titel": "R3DBridge: Structured-Latent Bridge for 3D Restoration",
-              "url": "https://arxiv.org/abs/2612.29992v1"
             }
           ],
           "datum": "2026-12-28",
@@ -570,20 +570,20 @@
           "kurztext": "Aktuelle Meldungen betreffen vor allem Metall-AM, Bau-/Granulatdruck und Raketenteile – Industrieklasse ohne direkten Bezug zum eigenen Gerätepark.",
           "quellen": [
             {
-              "titel": "Snapmaker Orca 2.5.0 Beta Converts Textured Models into Multicolor 3D Prints",
-              "url": "https://3dprintingindustry.com/news/snapmaker-orca-2-5-0-beta-converts-textured-models-into-multicolor-3d-prints-290852"
+              "titel": "ELEGOO to Launch Saturn 5 Ultra Resin 3D Printer at CES 2027",
+              "url": "https://3dprintingindustry.com/news/elegoo-to-launch-saturn-5-ultra-resin-3d-printer-at-ces-2027-290696"
             },
             {
-              "titel": "UK Launches £120M Scheme to Help Ceramics Manufacturers Cut Energy Use",
-              "url": "https://3dprintingindustry.com/news/uk-launches-120m-scheme-to-help-ceramics-manufacturers-cut-energy-use-290369"
+              "titel": "LONGER ePrint Desktop UV Printer Launched: Technical Specifications and Pricing",
+              "url": "https://3dprintingindustry.com/news/longer-eprint-desktop-uv-printer-launched-technical-specifications-and-pricing-290808"
             },
             {
-              "titel": "SHINING 3D releases EXScan Medixa PC software for body scanning",
-              "url": "https://www.voxelmatters.com/shining-3d-releases-exscan-medixa-pc-software-for-body-scanning"
+              "titel": "Elegoo Saturn 5 Ultra: Ankündigungsseite nennt 16K-LCD, automatische Harzzufuhr und beheizten Tank",
+              "url": "https://3druck.com/drucker-und-produkte/elegoo-saturn-5-ultra-ankuendigungsseite-nennt-16k-lcd-automatische-harzzufuhr-und-beheizten-tank-09168314"
             },
             {
-              "titel": "ICON Completes Four 3D Printed Homes From Its $99,000 Housing Competition",
-              "url": "https://3dprintingindustry.com/news/icon-completes-four-3d-printed-homes-from-its-99000-housing-competition-290797"
+              "titel": "6K Inc. to Go Public in $550M SPAC Merger to Fund Tennessee Battery Materials Plant",
+              "url": "https://3dprintingindustry.com/news/6k-inc-to-go-public-in-550m-spac-merger-to-fund-tennessee-battery-materials-plant-290659"
             }
           ],
           "datum": "2026-12-18",
@@ -678,6 +678,10 @@
           "kurztext": "Treffer betreffen SLS-Anwendungen (Luneburg-Linsen, TPU-Armband, EOS HELIOR), nicht Metall-/Keramikfilament – Thema derzeit falsch gefüllt.",
           "quellen": [
             {
+              "titel": "Metall-3D-Druck: Nippon Sanso und Mitsubishi Materials arbeiten an der Serienfertigung",
+              "url": "https://3druck.com/industrie/metall-3d-druck-nippon-sanso-und-mitsubishi-materials-arbeiten-an-der-serienfertigung-12168329"
+            },
+            {
               "titel": "Startup Verne AM Gains Airbus Backing to Qualify SLS-Printed Luneburg Lenses",
               "url": "https://3dprintingindustry.com/news/startup-verne-am-gains-airbus-backing-to-qualify-sls-printed-luneburg-lenses-290429"
             },
@@ -688,10 +692,6 @@
             {
               "titel": "Futurewave Prints a Screenless Fitness Tracker Band",
               "url": "https://3dprintingindustry.com/news/futurewave-prints-a-screenless-fitness-tracker-band-257695"
-            },
-            {
-              "titel": "Futurewave’s Lattice, an SLS printed TPU mesh for a stylish fitness tracker band",
-              "url": "https://www.voxelmatters.com/futurewaves-lattice-an-sls-printed-tpu-mesh-for-a-stylish-fitness-tracker-band"
             }
           ],
           "datum": "2026-12-18",
@@ -703,33 +703,8 @@
     {
       "id": "trend",
       "name": "Trend-Radar",
-      "stand": "2026-12-30",
+      "stand": "2027-01-01",
       "eintraege": [
-        {
-          "titel": "Ersatzteile / Reparatur",
-          "bereich": "Produktidee",
-          "tag": "",
-          "kurztext": "Münchner U-Bahnhöfe werden laut Fachpresse mit gedruckten Ersatzteilen instand gehalten, auch die US-Marine druckt Ersatzteile an Bord. Die übrigen Meldungen betreffen vor allem Metall-Druck für Rüstung und Luftfahrt.",
-          "quellen": [
-            {
-              "titel": "3Druck.com: US-Marine setzt auf 3D-Druck zur Ersatzteilfertigung an Bord von Schif",
-              "url": "https://3druck.com/case-studies/us-marine-setzt-auf-3d-druck-zur-ersatzteilfertigung-an-bord-von-schiffen-27168212"
-            },
-            {
-              "titel": "Adam Savage's Tested: Adam Savage Cracks Open a Broken Bird Robot",
-              "url": "https://www.youtube.com/shorts/3nHyhiyyQfw"
-            },
-            {
-              "titel": "VoxelMatters: DISCMAM project cuts repair time by about 64% in laser DED demo",
-              "url": "https://www.voxelmatters.com/discmam-project-cuts-repair-time-by-about-64-in-laser-ded-demo"
-            },
-            {
-              "titel": "3D Printing Industry: EU Defense Project Cuts Part Repair Time by 64% With Robotic Metal 3D",
-              "url": "https://3dprintingindustry.com/news/eu-defense-project-cuts-part-repair-time-by-64-with-robotic-metal-3d-printing-290814"
-            }
-          ],
-          "datum": "2026-12-30"
-        },
         {
           "titel": "Lampen / Licht",
           "bereich": "Produktidee",
@@ -737,65 +712,169 @@
           "kurztext": "Kaum echte Lampenthemen: sichtbar sind ein Lithophan-Fächer mit Filmfigur und eine LED-Karte, der Rest sind Industrie- und Forschungsmeldungen.",
           "quellen": [
             {
-              "titel": "VoxelMatters: Yale study links 3D printed guides to more accurate kneecap surgery",
-              "url": "https://www.voxelmatters.com/yale-study-links-3d-printed-guides-to-more-accurate-kneecap-surgery"
+              "titel": "3D Printing Industry: Frog Robot Swims Without Motor or Batteries Using 3D Printed Light-Act",
+              "url": "https://3dprintingindustry.com/news/frog-robot-swims-without-motor-or-batteries-using-3d-printed-light-activated-muscles-290848"
             },
             {
               "titel": "Snapmaker: 👑❄ ELSA Folding Fan #3dprinting #3dprinted #snapmakeru1 #frozen #elsa",
               "url": "https://www.youtube.com/shorts/h-taTiEtN4k"
             },
             {
-              "titel": "3DPrint.com: The Year AI Agents Entered 3D Printing – Part I",
-              "url": "https://3dprint.com/338247/the-year-ai-agents-entered-3d-printing-part-i"
+              "titel": "VoxelMatters: Yale study links 3D printed guides to more accurate kneecap surgery",
+              "url": "https://www.voxelmatters.com/yale-study-links-3d-printed-guides-to-more-accurate-kneecap-surgery"
             },
             {
-              "titel": "VoxelMatters: Aarhus University 3D prints swimming frog robot driven by artificial m",
-              "url": "https://www.voxelmatters.com/aarhus-university-3d-prints-swimming-frog-robot-driven-by-artificial-muscles"
+              "titel": "3DPrint.com: The Year AI Agents Entered 3D Printing – Part I",
+              "url": "https://3dprint.com/338247/the-year-ai-agents-entered-3d-printing-part-i"
             }
           ],
           "datum": "2026-12-29"
         },
         {
-          "titel": "Vasen / Deko",
+          "titel": "Ersatzteile / Reparatur",
           "bereich": "Produktidee",
           "tag": "",
-          "kurztext": "Kurz vor Weihnachten dominieren Christbaumschmuck und leuchtende Deko (ein Elegoo-Video mit rund 134.500 Aufrufen). Daneben zeigt Snapmaker mehrfarbige Pflanztöpfe in Korallenoptik.",
+          "kurztext": "Münchner U-Bahnhöfe werden laut Fachpresse mit gedruckten Ersatzteilen instand gehalten, auch die US-Marine druckt Ersatzteile an Bord. Die übrigen Meldungen betreffen vor allem Metall-Druck für Rüstung und Luftfahrt.",
           "quellen": [
             {
-              "titel": "STL Flix 3D Printing: Why your vase mode prints break (change these 2 numbers) #3dprinting",
-              "url": "https://www.youtube.com/shorts/HWiIbzRoXT0"
+              "titel": "3D Printing Industry: U.S. Navy 3D Prints Copper-Nickel Fittings Within 48 Hours for USS Ger",
+              "url": "https://3dprintingindustry.com/news/u-s-navy-3d-prints-copper-nickel-fittings-within-48-hours-for-uss-gerald-r-ford-repair-290787"
             },
             {
-              "titel": "Snapmaker Blog: 9 3D Printed Christmas Ornaments for Your Tree",
-              "url": "https://blog.snapmaker.com/blog/3d-printed-christmas-ornaments-and-cnc-laser-engraved"
+              "titel": "Adam Savage's Tested: Adam Savage Cracks Open a Broken Bird Robot",
+              "url": "https://www.youtube.com/shorts/3nHyhiyyQfw"
             },
             {
-              "titel": "3D Printing Nerd: I Made My Own Metal Christmas Ornament!",
-              "url": "https://www.youtube.com/watch?v=Dmt4j1t3C14"
+              "titel": "3Druck.com: Stadtwerke München senken Ersatzteilkosten mit industriellem 3D-Druck",
+              "url": "https://3druck.com/case-studies/stadtwerke-muenchen-senken-ersatzteilkosten-mit-industriellem-3d-druck-um-95-prozent-00168295"
             },
             {
-              "titel": "Elegoo: How to Recreate your Christmas Ornament | Scan & Print with ELEGOO",
-              "url": "https://www.youtube.com/watch?v=_0u0ycLesZE"
+              "titel": "3Druck.com: US-Marine setzt auf 3D-Druck zur Ersatzteilfertigung an Bord von Schif",
+              "url": "https://3druck.com/case-studies/us-marine-setzt-auf-3d-druck-zur-ersatzteilfertigung-an-bord-von-schiffen-27168212"
             }
           ],
-          "datum": "2026-12-23"
+          "datum": "2026-12-30"
         },
         {
-          "titel": "Druckfarm / Business",
-          "bereich": "Info",
+          "titel": "Spielzeug / Fidget",
+          "bereich": "Produktidee",
           "tag": "",
-          "kurztext": "Bambuddy 1.4, eine Open-Source-Alternative zur Bambu-Cloud, bringt neue Druckfarm-Funktionen und eine KI-Schnittstelle. Dazu Videos über Geschäftsmodelle im 3D-Druck sowie Jahresrückblicke und Ausblicke der Fachpresse.",
+          "kurztext": "Kurzvideos zeigen Igel, Springfrösche und bewegliche Mecha-Tiere, teils für Multimaterial. Dazu berichten zwei Quellen über einen Y-Reißverschluss, der flexible Streifen in starre Strukturen verwandelt.",
           "quellen": [
             {
-              "titel": "3Druck.com: Bambuddy 1.4: Open-Source-Alternative zur Bambu-Cloud erhält KI-Schnit",
-              "url": "https://3druck.com/programme/bambuddy-1-4-open-source-alternative-bambu-cloud-35168231"
+              "titel": "Snapmaker Blog: 8 3D Printed Mechanical Toys and How They Work",
+              "url": "https://blog.snapmaker.com/blog/3d-printed-mechanical-toys"
             },
             {
-              "titel": "Slant 3D: How to turn 3D models into a real business",
-              "url": "https://www.youtube.com/shorts/0kwsnwahMHQ"
+              "titel": "STL Flix 3D Printing: Articulated mecha animal STL files for FDM printing, designed for mult",
+              "url": "https://www.youtube.com/shorts/sJRI3xRXpeE"
+            },
+            {
+              "titel": "Make: Magazine: Tiny Toy Gets Mighty Makeover",
+              "url": "https://makezine.com/article/technology/tiny-toy-gets-mighty-makeover"
+            },
+            {
+              "titel": "3Druck.com: Filamech: Kostenloser Roboter-Bausatz für den 3D-Druck lässt sich im B",
+              "url": "https://3druck.com/diy/filamech-kostenloser-roboter-bausatz-fuer-den-3d-druck-laesst-sich-im-browser-und-per-ki-agent-umgestalten-23168091"
             }
           ],
-          "datum": ""
+          "datum": "2026-12-29"
+        },
+        {
+          "titel": "Auto / Fahrzeug",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Mehrere Beiträge drehen sich um Fahrradzubehör und Fahrradwerkzeuge für die Werkstatt, dazu ein passgenaues Einzelteil für einen Renault. Der Rest ist Deko und Branchennews.",
+          "quellen": [
+            {
+              "titel": "Snapmaker Blog: 6 Useful 3D Printed Bike Accessories With STL and 3MF Files",
+              "url": "https://blog.snapmaker.com/blog/3d-printed-bike-accessories"
+            },
+            {
+              "titel": "Snapmaker: 🚗 Hanging Christmas Car Friends 🎄#3dprinting #3dprinted #snapmakeru1 #",
+              "url": "https://www.youtube.com/shorts/GUt6y2ILghw"
+            },
+            {
+              "titel": "Snapmaker Blog: 8 3D Printed Mechanical Toys and How They Work",
+              "url": "https://blog.snapmaker.com/blog/3d-printed-mechanical-toys"
+            },
+            {
+              "titel": "3Druck.com: Fahrradwerkzeuge aus dem 3D-Drucker: BikePrint3D bietet praktische Mod",
+              "url": "https://3druck.com/case-studies/fahrradwerkzeuge-aus-dem-3d-drucker-bikeprint3d-bietet-praktische-modelle-fuer-die-werkstatt-14167991"
+            }
+          ],
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "Funktionsteile / Engineering",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Themen sind stützenfreies Drucken mithilfe von Vorrichtungen, Schwächen klassischer Filmscharniere und scharnierlose Brillen aus dem FFF-Druck.",
+          "quellen": [
+            {
+              "titel": "Bambu Lab Blog: Emanuel Lugo and the Arcane arm that actually plays slots",
+              "url": "https://blog.bambulab.com/emanuel-lugo-and-the-arcane-arm-that-actually-plays-slots"
+            },
+            {
+              "titel": "Slant 3D: Why traditional compliant hinges always fail",
+              "url": "https://www.youtube.com/shorts/awcjoqryMkg"
+            },
+            {
+              "titel": "Hackaday 3D-Druck: Fixture Based 3D Printing for No Supports",
+              "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports"
+            },
+            {
+              "titel": "3Druck.com: Slowenisches Designstudio fertigt scharnierlose Sonnenbrille im FFF-3D",
+              "url": "https://3druck.com/case-studies/slowenisches-designstudio-fertigt-scharnierlose-sonnenbrille-im-fff-3d-druck-04167964"
+            }
+          ],
+          "datum": "2026-12-24"
+        },
+        {
+          "titel": "Multicolor / AMS",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Mehrfarbdruck wird als prägendes Thema des Jahres 2026 beschrieben, und Snapmaker Orca wandelt Texturmodelle in Mehrfarbdrucke um. Die meisten Aufrufe hat eine mehrfarbige Lava-Kappe.",
+          "quellen": [
+            {
+              "titel": "3D Printing Industry: Snapmaker Orca 2.5.0 Beta Converts Textured Models into Multicolor 3D",
+              "url": "https://3dprintingindustry.com/news/snapmaker-orca-2-5-0-beta-converts-textured-models-into-multicolor-3d-prints-290852"
+            },
+            {
+              "titel": "Snapmaker: 🐍 Mecha Multicolor Medusa #3dprinting #3dprinted #snapmakeru1 #medusa",
+              "url": "https://www.youtube.com/shorts/ErjBpN3K08g"
+            },
+            {
+              "titel": "VoxelMatters: 2026: A new era of multi-color 3D printing is here",
+              "url": "https://www.voxelmatters.com/2026-a-new-era-of-multi-color-3d-printing-is-here"
+            },
+            {
+              "titel": "3DPrint.com: The AMS Time Capsule",
+              "url": "https://3dprint.com/339561/the-ams-time-capsule"
+            }
+          ],
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "Cosplay / Requisiten",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Nur zwei Beiträge in 14 Tagen: ein Video zum Bau einer DOOM-Maske und ein fachfremder Artikel über Nebelfänger.",
+          "quellen": [
+            {
+              "titel": "Bambu Lab Blog: Emanuel Lugo and the Arcane arm that actually plays slots",
+              "url": "https://blog.bambulab.com/emanuel-lugo-and-the-arcane-arm-that-actually-plays-slots"
+            },
+            {
+              "titel": "Frankly Built: How to Make DOOM MASK!",
+              "url": "https://www.youtube.com/watch?v=xWFhXqM2QNQ"
+            },
+            {
+              "titel": "3D Printing Industry: 3D Printed Fog Harvesters Collect Seven Times More Water Than Flat Des",
+              "url": "https://3dprintingindustry.com/news/3d-printed-fog-harvesters-collect-seven-times-more-water-than-flat-design-290800"
+            }
+          ],
+          "datum": "2026-12-31"
         },
         {
           "titel": "Industrie / AM-Markt",
@@ -804,8 +883,8 @@
           "kurztext": "Vor allem Meldungen zu Metall-Druck, Rüstung und Forschung. Regional interessant: Die Münchner U-Bahn wird laut VoxelMatters mit 3D-gedruckten Ersatzteilen instand gehalten.",
           "quellen": [
             {
-              "titel": "3Druck.com: Open-Source-Metalldrucker aus Schwarzenbek druckt 3DBenchy aus Edelsta",
-              "url": "https://3druck.com/drucker-und-produkte/open-source-metalldrucker-aus-schwarzenbek-druckt-3dbenchy-aus-edelstahl-316l-14168228"
+              "titel": "3Druck.com: Metall-3D-Druck: Nippon Sanso und Mitsubishi Materials arbeiten an der",
+              "url": "https://3druck.com/industrie/metall-3d-druck-nippon-sanso-und-mitsubishi-materials-arbeiten-an-der-serienfertigung-12168329"
             },
             {
               "titel": "Slant 3D: Why No One Sells Voron | We Built a Competitor | SnowX Desktop Metal P",
@@ -815,18 +894,69 @@
           "datum": ""
         },
         {
-          "titel": "Multicolor / AMS",
+          "titel": "Neue Drucker / Hardware",
           "bereich": "Info",
           "tag": "",
-          "kurztext": "Mit drei Treffern in 14 Tagen ist es derzeit ruhig.",
+          "kurztext": "Gemischte Branchenmeldungen: Snapmaker Orca 2.5.0 Beta, 3D-Scan ohne PC auf dem Smartphone (EXStar Mobile), mobiler Metalldruck für Reparaturen.",
           "quellen": [
             {
-              "titel": "VoxelMatters: 2026: A new era of multi-color 3D printing is here",
-              "url": "https://www.voxelmatters.com/2026-a-new-era-of-multi-color-3d-printing-is-here"
+              "titel": "3Druck.com: Elegoo Saturn 5 Ultra: Ankündigungsseite nennt 16K-LCD, automatische H",
+              "url": "https://3druck.com/drucker-und-produkte/elegoo-saturn-5-ultra-ankuendigungsseite-nennt-16k-lcd-automatische-harzzufuhr-und-beheizten-tank-09168314"
             },
             {
-              "titel": "Snapmaker: 🧢🌋 Lava Cap #3dprinting #3dprinted #snapmakeru1 #hat #multicolor #lava",
-              "url": "https://www.youtube.com/shorts/j-gpf7zGl_4"
+              "titel": "Snapmaker: U1 Video Guide: Snapmaker Orca Beginner's Guide: Getting Started",
+              "url": "https://www.youtube.com/watch?v=ulKzoZemZOw"
+            }
+          ],
+          "datum": ""
+        },
+        {
+          "titel": "Druckfarm / Business",
+          "bereich": "Info",
+          "tag": "",
+          "kurztext": "Bambuddy 1.4, eine Open-Source-Alternative zur Bambu-Cloud, bringt neue Druckfarm-Funktionen und eine KI-Schnittstelle. Dazu Videos über Geschäftsmodelle im 3D-Druck sowie Jahresrückblicke und Ausblicke der Fachpresse.",
+          "quellen": [
+            {
+              "titel": "VoxelMatters: NASA opens SBIR funding call for large aerospace AM components",
+              "url": "https://www.voxelmatters.com/nasa-opens-sbir-funding-call-for-large-aerospace-am-components"
+            },
+            {
+              "titel": "Slant 3D: How to turn 3D models into a real business",
+              "url": "https://www.youtube.com/shorts/0kwsnwahMHQ"
+            }
+          ],
+          "datum": ""
+        },
+        {
+          "titel": "Slicer / Software",
+          "bereich": "Info",
+          "tag": "",
+          "kurztext": "Mehrere neue Werkzeuge: MakoSlicer (laut Titel bis zu zwölfmal schneller als OrcaSlicer), Serev3D Slicer, Solidon3D für parametrische Gehäuse und Snapmaker Orca 2.5.0 Beta mit Textur-zu-Mehrfarbdruck.",
+          "quellen": [
+            {
+              "titel": "3Druck.com: Melta MK1: 3D-Drucker mit kippbarem Druckbett für nicht-planaren Druck",
+              "url": "https://3druck.com/drucker-und-produkte/melta-mk1-3d-drucker-mit-kippbarem-druckbett-fuer-nicht-planaren-druck-als-vorseriengeraet-fuer-1-299-euro-erhaeltlich-00168321"
+            },
+            {
+              "titel": "Snapmaker: U1 Video Guide: Snapmaker Orca Beginner's Guide: Getting Started",
+              "url": "https://www.youtube.com/watch?v=ulKzoZemZOw"
+            }
+          ],
+          "datum": ""
+        },
+        {
+          "titel": "Resin / SLA",
+          "bereich": "Info",
+          "tag": "",
+          "kurztext": "Neue Formlabs-Harze, Förderung für pflanzenbasierte Harze und ein IPA-freies Reinigungsmittel für SLA- und DLP-Bauteile.",
+          "quellen": [
+            {
+              "titel": "3Druck.com: Elegoo Saturn 5 Ultra: Ankündigungsseite nennt 16K-LCD, automatische H",
+              "url": "https://3druck.com/drucker-und-produkte/elegoo-saturn-5-ultra-ankuendigungsseite-nennt-16k-lcd-automatische-harzzufuhr-und-beheizten-tank-09168314"
+            },
+            {
+              "titel": "STL Flix 3D Printing: Viking RPG miniatures STL collection for resin printing.",
+              "url": "https://www.youtube.com/shorts/POckf4UPENY"
             }
           ],
           "datum": ""
