@@ -1,13 +1,40 @@
 {
   "format": "radar-feed",
   "version": 1,
-  "erstellt": "2027-01-01T06:56:36+00:00",
+  "erstellt": "2027-01-02T07:01:07+00:00",
   "radare": [
     {
       "id": "technik",
       "name": "Technik-Radar",
-      "stand": "2027-01-01",
+      "stand": "2027-01-02",
       "eintraege": [
+        {
+          "titel": "Code-CAD (CadQuery & Co.)",
+          "bereich": "KI & Automatisierung",
+          "tag": "mega",
+          "kurztext": "KI-gestütztes Code-CAD wächst: Plugin für Agenten mit OpenSCAD und Bambu Studio, automatische Prüfung druckbarer Designs, parametrische Gehäuse, offene Alternativen zu Claude 3D Builds.",
+          "quellen": [
+            {
+              "titel": "pi-3d-printing: Plugin bringt KI-Agenten, OpenSCAD und Bambu Studio in eine gemeinsame Sitzung",
+              "url": "https://3druck.com/programme/pi-3d-printing-plugin-bringt-ki-agenten-openscad-und-bambu-studio-in-eine-gemeinsame-sitzung-03168286"
+            },
+            {
+              "titel": "Show HN: CI for 3D-printable OpenSCAD designs, co-designed with an AI",
+              "url": "https://github.com/shaiss/print-bench"
+            },
+            {
+              "titel": "Solidon3D: Parametrische Gehäusekonstruktion für den 3D-Druck",
+              "url": "https://3druck.com/programme/solidon3d-parametrische-gehaeusekonstruktion-fuer-den-3d-druck-42168216"
+            },
+            {
+              "titel": "open3dbuilds: Weitere Open-Source-Alternative zu Claude 3D Builds läuft im Browser",
+              "url": "https://3druck.com/programme/open3dbuilds-weitere-open-source-alternative-zu-claude-3d-builds-laeuft-im-browser-02168019"
+            }
+          ],
+          "datum": "2027-01-02",
+          "ring": "Einsetzen",
+          "prio": 78
+        },
         {
           "titel": "Druckfarm & Kleinserie",
           "bereich": "Workflow & Kleinserie",
@@ -42,20 +69,20 @@
           "kurztext": "Claude Code erscheint weiter in dichter Folge (v2.1.357 und v2.1.358 an zwei Tagen); 3Druck.com testet mit Meshy Agent Desktop einen Weg vom Prompt zum Druck.",
           "quellen": [
             {
+              "titel": "AI Mechanical Engineering is Not There Yet #claude3dbuilds #vibemanufacturing",
+              "url": "https://www.youtube.com/shorts/pZ01UUtOn54"
+            },
+            {
+              "titel": "Show HN: Cogore – Free, open source platform to learn LLM pretraining",
+              "url": "https://cogore.com/"
+            },
+            {
+              "titel": "Anthropic Launches Claude 3D Builds to Turn Text Prompts into 3D Printable Models",
+              "url": "https://3dprintingindustry.com/news/anthropic-launches-claude-3d-builds-to-turn-text-prompts-into-3d-printable-models-290761"
+            },
+            {
               "titel": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
               "url": "https://agenthire.cc"
-            },
-            {
-              "titel": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-              "url": "https://news.ycombinator.com/item?id=51140488"
-            },
-            {
-              "titel": "The state of Rust LLM inference",
-              "url": "https://news.ycombinator.com/item?id=51128386"
-            },
-            {
-              "titel": "Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression",
-              "url": "https://openloss.com/"
             }
           ],
           "datum": "2026-12-25",
@@ -88,6 +115,33 @@
           "datum": "2026-12-27",
           "ring": "Einsetzen",
           "prio": 72
+        },
+        {
+          "titel": "Bild-/Text-zu-3D",
+          "bereich": "KI & Automatisierung",
+          "tag": "mega",
+          "kurztext": "Sehr viele neue Modellvarianten (67 Treffer in 7 Tagen), meist Ableger von TRELLIS.2, Hunyuan3D und Pixal3D. Viele Kopien bringen wohl kaum Mehrwert.",
+          "quellen": [
+            {
+              "titel": "KalponicStudio/TRELLIS.2-4B-Ojon (image-to-3d)",
+              "url": "https://huggingface.co/KalponicStudio/TRELLIS.2-4B-Ojon"
+            },
+            {
+              "titel": "Amirali-cmyk/pixal3d-sv-q8_0-v1 (image-to-3d)",
+              "url": "https://huggingface.co/Amirali-cmyk/pixal3d-sv-q8_0-v1"
+            },
+            {
+              "titel": "kolenyo/standpoint (image-to-3d)",
+              "url": "https://huggingface.co/kolenyo/standpoint"
+            },
+            {
+              "titel": "metalteca-tech/Hunyuan3D-2 (image-to-3d)",
+              "url": "https://huggingface.co/metalteca-tech/Hunyuan3D-2"
+            }
+          ],
+          "datum": "2027-01-02",
+          "ring": "Testen",
+          "prio": 62
         },
         {
           "titel": "Multimaterial-Verbindungen",
@@ -144,33 +198,6 @@
           "prio": 55
         },
         {
-          "titel": "Code-CAD (CadQuery & Co.)",
-          "bereich": "KI & Automatisierung",
-          "tag": "mega",
-          "kurztext": "build123d v0.14.0 erschienen, dazu Text-to-CAD-Tools (TypePart misst das erzeugte Teil) und Forschung zu Bild-zu-CAD-Programmen. Stärkt vermutlich den eigenen CadQuery-/3D-Gen-Weg für Vorrichtungen.",
-          "quellen": [
-            {
-              "titel": "pi-3d-printing: Plugin bringt KI-Agenten, OpenSCAD und Bambu Studio in eine gemeinsame Sitzung",
-              "url": "https://3druck.com/programme/pi-3d-printing-plugin-bringt-ki-agenten-openscad-und-bambu-studio-in-eine-gemeinsame-sitzung-03168286"
-            },
-            {
-              "titel": "Show HN: CI for 3D-printable OpenSCAD designs, co-designed with an AI",
-              "url": "https://github.com/shaiss/print-bench"
-            },
-            {
-              "titel": "Solidon3D: Parametrische Gehäusekonstruktion für den 3D-Druck",
-              "url": "https://3druck.com/programme/solidon3d-parametrische-gehaeusekonstruktion-fuer-den-3d-druck-42168216"
-            },
-            {
-              "titel": "open3dbuilds: Weitere Open-Source-Alternative zu Claude 3D Builds läuft im Browser",
-              "url": "https://3druck.com/programme/open3dbuilds-weitere-open-source-alternative-zu-claude-3d-builds-laeuft-im-browser-02168019"
-            }
-          ],
-          "datum": "2026-12-18",
-          "ring": "Testen",
-          "prio": 55
-        },
-        {
           "titel": "Spülabfall & Purge",
           "bereich": "Multimaterial & Farbe",
           "tag": "sinkt",
@@ -204,6 +231,10 @@
           "kurztext": "Farbmischung wird sichtbar beworben: Snapmaker zeigt Mischfarben-Drucke, CMYKForge winkelabhängige Farben, Flashforge einen Vollfarbdrucker mit Inkjet-Köpfen.",
           "quellen": [
             {
+              "titel": "Color 3D printing, part 2: the AM market is getting even more colorful",
+              "url": "https://www.voxelmatters.com/color-3d-printing-part-2-the-am-market-is-getting-even-more-colorful"
+            },
+            {
               "titel": "LONGER ePrint Desktop UV Printer Launched: Technical Specifications and Pricing",
               "url": "https://3dprintingindustry.com/news/longer-eprint-desktop-uv-printer-launched-technical-specifications-and-pricing-290808"
             },
@@ -214,10 +245,6 @@
             {
               "titel": "3D prints that change color at different angles: CMYKForge develops OpticalShift",
               "url": "https://www.voxelmatters.com/3d-prints-that-change-color-at-different-angles-cmykforge-develops-opticalshift"
-            },
-            {
-              "titel": "Xaar Inkjet Head Powers Flashforge CJ270 Full Color Desktop 3D Printer",
-              "url": "https://3dprint.com/338953/xaar-inkjet-head-powers-flashforge-cj270-full-color-desktop-3d-printer"
             }
           ],
           "datum": "2026-12-28",
@@ -387,31 +414,31 @@
           "prio": 42
         },
         {
-          "titel": "Bild-/Text-zu-3D",
-          "bereich": "KI & Automatisierung",
+          "titel": "Neue Drucker",
+          "bereich": "Hardware",
           "tag": "mega",
-          "kurztext": "Viele neue Image-to-3D-Modelle auf HF und arXiv (z. B. Fast-SAM3Dv2, Direct3D-v3).",
+          "kurztext": "Aktuell vor allem Resin (Elegoo Saturn 5 Ultra zur CES) und ein Desktop-UV-Drucker von Longer.",
           "quellen": [
             {
-              "titel": "BasinShapers/trellis2-webgpu (image-to-3d)",
-              "url": "https://huggingface.co/BasinShapers/trellis2-webgpu"
+              "titel": "Anthropic Launches Claude 3D Builds to Turn Text Prompts into 3D Printable Models",
+              "url": "https://3dprintingindustry.com/news/anthropic-launches-claude-3d-builds-to-turn-text-prompts-into-3d-printable-models-290761"
             },
             {
-              "titel": "NidAll/FLiTo-1step-INT8-ConvRot-ComfyUI (image-to-3d)",
-              "url": "https://huggingface.co/NidAll/FLiTo-1step-INT8-ConvRot-ComfyUI"
+              "titel": "3D Printing Industry review of the year: November 2026",
+              "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-november-2026-290913"
             },
             {
-              "titel": "spotnack/spotnacksplat-sm8750-qnn (image-to-3d)",
-              "url": "https://huggingface.co/spotnack/spotnacksplat-sm8750-qnn"
+              "titel": "Color 3D printing, part 2: the AM market is getting even more colorful",
+              "url": "https://www.voxelmatters.com/color-3d-printing-part-2-the-am-market-is-getting-even-more-colorful"
             },
             {
-              "titel": "amesianx/VecShape (image-to-3d)",
-              "url": "https://huggingface.co/amesianx/VecShape"
+              "titel": "ELEGOO to Launch Saturn 5 Ultra Resin 3D Printer at CES 2027",
+              "url": "https://3dprintingindustry.com/news/elegoo-to-launch-saturn-5-ultra-resin-3d-printer-at-ces-2027-290696"
             }
           ],
-          "datum": "2026-12-18",
+          "datum": "2027-01-02",
           "ring": "Beobachten",
-          "prio": 35
+          "prio": 38
         },
         {
           "titel": "Nicht-planar & G-Code-Design",
@@ -441,37 +468,10 @@
           "prio": 34
         },
         {
-          "titel": "Metallguss & Lost-PLA",
-          "bereich": "Hybrid & Formenbau",
-          "tag": "stabil",
-          "kurztext": "",
-          "quellen": [
-            {
-              "titel": "v2.1.339",
-              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
-            },
-            {
-              "titel": "Rangeview fertigt keramische Gussformen für Turbinenbauteile per 3D-Druck",
-              "url": "https://3druck.com/case-studies/rangeview-fertigt-keramische-gussformen-fuer-turbinenbauteile-per-3d-druck-46166678"
-            },
-            {
-              "titel": "3D Systems Receives $9 Million Order for SLA Systems for Metal Casting",
-              "url": "https://3dprint.com/338051/3d-systems-gets-9-million-order-for-sla-systems"
-            },
-            {
-              "titel": "v2.1.336",
-              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
-            }
-          ],
-          "datum": "2026-12-29",
-          "ring": "Beobachten",
-          "prio": 33
-        },
-        {
           "titel": "Neue Filamente & Effekte",
           "bereich": "Material",
           "tag": "mega",
-          "kurztext": "",
+          "kurztext": "Diese Woche kaum Neues: Die Titel drehen sich um recycelte Kunststoffe für den industriellen Druck (TH Köln, Poly-IQ), der Rest passt nicht zum Thema.",
           "quellen": [
             {
               "titel": "3D printing resellers: the 2026 3DPI Awards shortlist",
@@ -490,9 +490,36 @@
               "url": "https://3dprintingindustry.com/news/th-koln-and-poly-iq-target-industrial-3d-printing-with-recycled-polymers-290710"
             }
           ],
-          "datum": "2026-12-18",
-          "ring": "Testen",
+          "datum": "2027-01-02",
+          "ring": "Beobachten",
           "prio": 30
+        },
+        {
+          "titel": "Nachbearbeitung & Finish",
+          "bereich": "Workflow & Kleinserie",
+          "tag": "mega",
+          "kurztext": "Die Neuheiten zielen auf Resin-Reinigung, Pulver und Industrie (isostatisches Pressen von Carbonfaser-Bauteilen) und sind hier kaum nutzbar. Für FDM bleibt der Hebel, Nacharbeit und Montage schon in der Konstruktion zu vermeiden.",
+          "quellen": [
+            {
+              "titel": "3D Printing News Briefs, December 30, 2026: Resin Removal, Gas Turbine Parts, & More",
+              "url": "https://3dprint.com/339528/3d-printing-news-briefs-12-30-2026"
+            },
+            {
+              "titel": "3D-Druck: Kaltisostatisches Pressen erhöht Festigkeit recycelter Carbonfaser-Bauteile",
+              "url": "https://3druck.com/forschung/3d-druck-kaltisostatisches-pressen-erhoeht-festigkeit-recycelter-carbonfaser-bauteile-52167807"
+            },
+            {
+              "titel": "3D-Druck: PostProcess patentiert IPA-freies Reinigungsmittel für SLA- und DLP-Bauteile",
+              "url": "https://3druck.com/industrie/3d-druck-postprocess-patentiert-ipa-freies-reinigungsmittel-fuer-sla-und-dlp-bauteile-29167801"
+            },
+            {
+              "titel": "Fusionsforschung: Ultraschall entpulvert 3D-gedruckte Wärmesenken für Wendelstein 7-X",
+              "url": "https://3druck.com/case-studies/fusionsforschung-ultraschall-entpulvert-3d-gedruckte-waermesenken-fuer-wendelstein-7-x-58167749"
+            }
+          ],
+          "datum": "2027-01-02",
+          "ring": "Beobachten",
+          "prio": 28
         },
         {
           "titel": "Festigkeit durch Pfadplanung",
@@ -564,64 +591,37 @@
           "prio": 25
         },
         {
-          "titel": "Neue Drucker",
-          "bereich": "Hardware",
-          "tag": "mega",
-          "kurztext": "Aktuelle Meldungen betreffen vor allem Metall-AM, Bau-/Granulatdruck und Raketenteile – Industrieklasse ohne direkten Bezug zum eigenen Gerätepark.",
+          "titel": "Metallguss & Lost-PLA",
+          "bereich": "Hybrid & Formenbau",
+          "tag": "sinkt",
+          "kurztext": "Interesse sinkt, keine Treffer in 7 Tagen. Die Meldungen zeigen Investitionen in industrielle Gussformen (Rangeview, 3D Systems), nicht in PLA-Ausschmelzen. Als Urmodell-Service für Gießereien der Region dennoch denkbar.",
           "quellen": [
             {
-              "titel": "ELEGOO to Launch Saturn 5 Ultra Resin 3D Printer at CES 2027",
-              "url": "https://3dprintingindustry.com/news/elegoo-to-launch-saturn-5-ultra-resin-3d-printer-at-ces-2027-290696"
+              "titel": "v2.1.339",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
             },
             {
-              "titel": "LONGER ePrint Desktop UV Printer Launched: Technical Specifications and Pricing",
-              "url": "https://3dprintingindustry.com/news/longer-eprint-desktop-uv-printer-launched-technical-specifications-and-pricing-290808"
+              "titel": "Rangeview fertigt keramische Gussformen für Turbinenbauteile per 3D-Druck",
+              "url": "https://3druck.com/case-studies/rangeview-fertigt-keramische-gussformen-fuer-turbinenbauteile-per-3d-druck-46166678"
             },
             {
-              "titel": "Elegoo Saturn 5 Ultra: Ankündigungsseite nennt 16K-LCD, automatische Harzzufuhr und beheizten Tank",
-              "url": "https://3druck.com/drucker-und-produkte/elegoo-saturn-5-ultra-ankuendigungsseite-nennt-16k-lcd-automatische-harzzufuhr-und-beheizten-tank-09168314"
+              "titel": "3D Systems Receives $9 Million Order for SLA Systems for Metal Casting",
+              "url": "https://3dprint.com/338051/3d-systems-gets-9-million-order-for-sla-systems"
             },
             {
-              "titel": "6K Inc. to Go Public in $550M SPAC Merger to Fund Tennessee Battery Materials Plant",
-              "url": "https://3dprintingindustry.com/news/6k-inc-to-go-public-in-550m-spac-merger-to-fund-tennessee-battery-materials-plant-290659"
+              "titel": "v2.1.336",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
             }
           ],
-          "datum": "2026-12-18",
+          "datum": "2027-01-02",
           "ring": "Beobachten",
-          "prio": 20
-        },
-        {
-          "titel": "Nachbearbeitung & Finish",
-          "bereich": "Workflow & Kleinserie",
-          "tag": "mega",
-          "kurztext": "Branchennachrichten (AMT-Insolvenz, DyeMansion übernimmt PostPro, Ultraschall-Entpulvern) betreffen Industrie-Pulverdruck, nicht FDM-Kleingewerbe.",
-          "quellen": [
-            {
-              "titel": "3D Printing News Briefs, December 30, 2026: Resin Removal, Gas Turbine Parts, & More",
-              "url": "https://3dprint.com/339528/3d-printing-news-briefs-12-30-2026"
-            },
-            {
-              "titel": "3D-Druck: Kaltisostatisches Pressen erhöht Festigkeit recycelter Carbonfaser-Bauteile",
-              "url": "https://3druck.com/forschung/3d-druck-kaltisostatisches-pressen-erhoeht-festigkeit-recycelter-carbonfaser-bauteile-52167807"
-            },
-            {
-              "titel": "3D-Druck: PostProcess patentiert IPA-freies Reinigungsmittel für SLA- und DLP-Bauteile",
-              "url": "https://3druck.com/industrie/3d-druck-postprocess-patentiert-ipa-freies-reinigungsmittel-fuer-sla-und-dlp-bauteile-29167801"
-            },
-            {
-              "titel": "Fusionsforschung: Ultraschall entpulvert 3D-gedruckte Wärmesenken für Wendelstein 7-X",
-              "url": "https://3druck.com/case-studies/fusionsforschung-ultraschall-entpulvert-3d-gedruckte-waermesenken-fuer-wendelstein-7-x-58167749"
-            }
-          ],
-          "datum": "2026-12-18",
-          "ring": "Beobachten",
-          "prio": 15
+          "prio": 17
         },
         {
           "titel": "Keramik & Schlickerguss",
           "bereich": "Hybrid & Formenbau",
           "tag": "mega",
-          "kurztext": "Meldungen zu Beton-Unterwasserdruck, Salzbindern und Keramik-Industrie – Forschung bzw. Großanlagen, kein Bezug zu Gießformen aus FDM.",
+          "kurztext": "Die Meldungen betreffen industrielle Keramik: Lithoz-Konferenz in den USA, britisches Förderprogramm.",
           "quellen": [
             {
               "titel": "UK Launches £120M Scheme to Help Ceramics Manufacturers Cut Energy Use",
@@ -640,7 +640,34 @@
               "url": "https://3druck.com/industrie/lithoz-bringt-fachkonferenz-zum-keramischen-3d-druck-in-die-usa-24167930"
             }
           ],
-          "datum": "2026-12-18",
+          "datum": "2027-01-02",
+          "ring": "Beobachten",
+          "prio": 15
+        },
+        {
+          "titel": "Metall- & Keramikfilament",
+          "bereich": "Material",
+          "tag": "stabil",
+          "kurztext": "Die Titel handeln von industriellem Metalldruck und SLS-Teilen, nicht von Metallfilament für FDM-Drucker. Kein Nutzen für die vorhandenen Geräte erkennbar; Druckereignung ist daraus nicht belegt.",
+          "quellen": [
+            {
+              "titel": "Metall-3D-Druck: Nippon Sanso und Mitsubishi Materials arbeiten an der Serienfertigung",
+              "url": "https://3druck.com/industrie/metall-3d-druck-nippon-sanso-und-mitsubishi-materials-arbeiten-an-der-serienfertigung-12168329"
+            },
+            {
+              "titel": "Startup Verne AM Gains Airbus Backing to Qualify SLS-Printed Luneburg Lenses",
+              "url": "https://3dprintingindustry.com/news/startup-verne-am-gains-airbus-backing-to-qualify-sls-printed-luneburg-lenses-290429"
+            },
+            {
+              "titel": "Airbus Développement backs Verne AM’s laser-sintered Luneburg lenses",
+              "url": "https://www.voxelmatters.com/airbus-developpement-backs-verne-ams-laser-sintered-luneburg-lenses"
+            },
+            {
+              "titel": "Futurewave Prints a Screenless Fitness Tracker Band",
+              "url": "https://3dprintingindustry.com/news/futurewave-prints-a-screenless-fitness-tracker-band-257695"
+            }
+          ],
+          "datum": "2027-01-02",
           "ring": "Ignorieren",
           "prio": 10
         },
@@ -670,66 +697,14 @@
           "datum": "2026-12-19",
           "ring": "Ignorieren",
           "prio": 10
-        },
-        {
-          "titel": "Metall- & Keramikfilament",
-          "bereich": "Material",
-          "tag": "stabil",
-          "kurztext": "Treffer betreffen SLS-Anwendungen (Luneburg-Linsen, TPU-Armband, EOS HELIOR), nicht Metall-/Keramikfilament – Thema derzeit falsch gefüllt.",
-          "quellen": [
-            {
-              "titel": "Metall-3D-Druck: Nippon Sanso und Mitsubishi Materials arbeiten an der Serienfertigung",
-              "url": "https://3druck.com/industrie/metall-3d-druck-nippon-sanso-und-mitsubishi-materials-arbeiten-an-der-serienfertigung-12168329"
-            },
-            {
-              "titel": "Startup Verne AM Gains Airbus Backing to Qualify SLS-Printed Luneburg Lenses",
-              "url": "https://3dprintingindustry.com/news/startup-verne-am-gains-airbus-backing-to-qualify-sls-printed-luneburg-lenses-290429"
-            },
-            {
-              "titel": "Airbus Développement backs Verne AM’s laser-sintered Luneburg lenses",
-              "url": "https://www.voxelmatters.com/airbus-developpement-backs-verne-ams-laser-sintered-luneburg-lenses"
-            },
-            {
-              "titel": "Futurewave Prints a Screenless Fitness Tracker Band",
-              "url": "https://3dprintingindustry.com/news/futurewave-prints-a-screenless-fitness-tracker-band-257695"
-            }
-          ],
-          "datum": "2026-12-18",
-          "ring": "Ignorieren",
-          "prio": 5
         }
       ]
     },
     {
       "id": "trend",
       "name": "Trend-Radar",
-      "stand": "2027-01-01",
+      "stand": "2027-01-02",
       "eintraege": [
-        {
-          "titel": "Lampen / Licht",
-          "bereich": "Produktidee",
-          "tag": "",
-          "kurztext": "Kaum echte Lampenthemen: sichtbar sind ein Lithophan-Fächer mit Filmfigur und eine LED-Karte, der Rest sind Industrie- und Forschungsmeldungen.",
-          "quellen": [
-            {
-              "titel": "3D Printing Industry: Frog Robot Swims Without Motor or Batteries Using 3D Printed Light-Act",
-              "url": "https://3dprintingindustry.com/news/frog-robot-swims-without-motor-or-batteries-using-3d-printed-light-activated-muscles-290848"
-            },
-            {
-              "titel": "Snapmaker: 👑❄ ELSA Folding Fan #3dprinting #3dprinted #snapmakeru1 #frozen #elsa",
-              "url": "https://www.youtube.com/shorts/h-taTiEtN4k"
-            },
-            {
-              "titel": "VoxelMatters: Yale study links 3D printed guides to more accurate kneecap surgery",
-              "url": "https://www.voxelmatters.com/yale-study-links-3d-printed-guides-to-more-accurate-kneecap-surgery"
-            },
-            {
-              "titel": "3DPrint.com: The Year AI Agents Entered 3D Printing – Part I",
-              "url": "https://3dprint.com/338247/the-year-ai-agents-entered-3d-printing-part-i"
-            }
-          ],
-          "datum": "2026-12-29"
-        },
         {
           "titel": "Ersatzteile / Reparatur",
           "bereich": "Produktidee",
@@ -737,23 +712,48 @@
           "kurztext": "Münchner U-Bahnhöfe werden laut Fachpresse mit gedruckten Ersatzteilen instand gehalten, auch die US-Marine druckt Ersatzteile an Bord. Die übrigen Meldungen betreffen vor allem Metall-Druck für Rüstung und Luftfahrt.",
           "quellen": [
             {
-              "titel": "3D Printing Industry: U.S. Navy 3D Prints Copper-Nickel Fittings Within 48 Hours for USS Ger",
-              "url": "https://3dprintingindustry.com/news/u-s-navy-3d-prints-copper-nickel-fittings-within-48-hours-for-uss-gerald-r-ford-repair-290787"
+              "titel": "3Druck.com: Quady3D: Wenn die Netzreparatur gewollte Öffnungen im 3D-Modell versch",
+              "url": "https://3druck.com/programme/quady3d-wenn-die-netzreparatur-gewollte-oeffnungen-im-3d-modell-verschliesst-05168340"
             },
             {
               "titel": "Adam Savage's Tested: Adam Savage Cracks Open a Broken Bird Robot",
               "url": "https://www.youtube.com/shorts/3nHyhiyyQfw"
             },
             {
-              "titel": "3Druck.com: Stadtwerke München senken Ersatzteilkosten mit industriellem 3D-Druck",
-              "url": "https://3druck.com/case-studies/stadtwerke-muenchen-senken-ersatzteilkosten-mit-industriellem-3d-druck-um-95-prozent-00168295"
+              "titel": "3D Printing Industry: Titomic to Supply 20 More Cold Spray Systems for Repairs in Ukraine",
+              "url": "https://3dprintingindustry.com/news/titomic-to-supply-20-more-cold-spray-systems-for-repairs-in-ukraine-290700"
             },
             {
-              "titel": "3Druck.com: US-Marine setzt auf 3D-Druck zur Ersatzteilfertigung an Bord von Schif",
-              "url": "https://3druck.com/case-studies/us-marine-setzt-auf-3d-druck-zur-ersatzteilfertigung-an-bord-von-schiffen-27168212"
+              "titel": "3D Printing Industry: U.S. Navy 3D Prints Copper-Nickel Fittings Within 48 Hours for USS Ger",
+              "url": "https://3dprintingindustry.com/news/u-s-navy-3d-prints-copper-nickel-fittings-within-48-hours-for-uss-gerald-r-ford-repair-290787"
             }
           ],
           "datum": "2026-12-30"
+        },
+        {
+          "titel": "Lampen / Licht",
+          "bereich": "Produktidee",
+          "tag": "",
+          "kurztext": "Kaum echte Lampenthemen: sichtbar sind ein Lithophan-Fächer mit Filmfigur und eine LED-Karte, der Rest sind Industrie- und Forschungsmeldungen.",
+          "quellen": [
+            {
+              "titel": "3D Printing Industry: RIT researchers map hydrogel performance to pave the way for 3D biopri",
+              "url": "https://3dprintingindustry.com/news/rit-researchers-map-bioink-performance-to-pave-the-way-for-3d-bioprinted-skin-prosthetics-and-organs-290522"
+            },
+            {
+              "titel": "Snapmaker: 👑❄ ELSA Folding Fan #3dprinting #3dprinted #snapmakeru1 #frozen #elsa",
+              "url": "https://www.youtube.com/shorts/h-taTiEtN4k"
+            },
+            {
+              "titel": "3D Printing Industry: Frog Robot Swims Without Motor or Batteries Using 3D Printed Light-Act",
+              "url": "https://3dprintingindustry.com/news/frog-robot-swims-without-motor-or-batteries-using-3d-printed-light-activated-muscles-290848"
+            },
+            {
+              "titel": "VoxelMatters: Yale study links 3D printed guides to more accurate kneecap surgery",
+              "url": "https://www.voxelmatters.com/yale-study-links-3d-printed-guides-to-more-accurate-kneecap-surgery"
+            }
+          ],
+          "datum": "2026-12-29"
         },
         {
           "titel": "Spielzeug / Fidget",
@@ -762,133 +762,54 @@
           "kurztext": "Kurzvideos zeigen Igel, Springfrösche und bewegliche Mecha-Tiere, teils für Multimaterial. Dazu berichten zwei Quellen über einen Y-Reißverschluss, der flexible Streifen in starre Strukturen verwandelt.",
           "quellen": [
             {
-              "titel": "Snapmaker Blog: 8 3D Printed Mechanical Toys and How They Work",
-              "url": "https://blog.snapmaker.com/blog/3d-printed-mechanical-toys"
+              "titel": "STL Flix 3D Printing: Mini articulated fish and sea creature STL files for FDM printing.",
+              "url": "https://www.youtube.com/shorts/SifaCbhfhp0"
             },
             {
-              "titel": "STL Flix 3D Printing: Articulated mecha animal STL files for FDM printing, designed for mult",
-              "url": "https://www.youtube.com/shorts/sJRI3xRXpeE"
+              "titel": "Snapmaker Blog: 8 3D Printed Mechanical Toys and How They Work",
+              "url": "https://blog.snapmaker.com/blog/3d-printed-mechanical-toys"
             },
             {
               "titel": "Make: Magazine: Tiny Toy Gets Mighty Makeover",
               "url": "https://makezine.com/article/technology/tiny-toy-gets-mighty-makeover"
             },
             {
-              "titel": "3Druck.com: Filamech: Kostenloser Roboter-Bausatz für den 3D-Druck lässt sich im B",
-              "url": "https://3druck.com/diy/filamech-kostenloser-roboter-bausatz-fuer-den-3d-druck-laesst-sich-im-browser-und-per-ki-agent-umgestalten-23168091"
+              "titel": "STL Flix 3D Printing: Articulated mecha animal STL files for FDM printing, designed for mult",
+              "url": "https://www.youtube.com/shorts/sJRI3xRXpeE"
             }
           ],
           "datum": "2026-12-29"
         },
         {
-          "titel": "Auto / Fahrzeug",
-          "bereich": "Produktidee",
-          "tag": "",
-          "kurztext": "Mehrere Beiträge drehen sich um Fahrradzubehör und Fahrradwerkzeuge für die Werkstatt, dazu ein passgenaues Einzelteil für einen Renault. Der Rest ist Deko und Branchennews.",
-          "quellen": [
-            {
-              "titel": "Snapmaker Blog: 6 Useful 3D Printed Bike Accessories With STL and 3MF Files",
-              "url": "https://blog.snapmaker.com/blog/3d-printed-bike-accessories"
-            },
-            {
-              "titel": "Snapmaker: 🚗 Hanging Christmas Car Friends 🎄#3dprinting #3dprinted #snapmakeru1 #",
-              "url": "https://www.youtube.com/shorts/GUt6y2ILghw"
-            },
-            {
-              "titel": "Snapmaker Blog: 8 3D Printed Mechanical Toys and How They Work",
-              "url": "https://blog.snapmaker.com/blog/3d-printed-mechanical-toys"
-            },
-            {
-              "titel": "3Druck.com: Fahrradwerkzeuge aus dem 3D-Drucker: BikePrint3D bietet praktische Mod",
-              "url": "https://3druck.com/case-studies/fahrradwerkzeuge-aus-dem-3d-drucker-bikeprint3d-bietet-praktische-modelle-fuer-die-werkstatt-14167991"
-            }
-          ],
-          "datum": "2026-12-31"
-        },
-        {
-          "titel": "Funktionsteile / Engineering",
-          "bereich": "Produktidee",
-          "tag": "",
-          "kurztext": "Themen sind stützenfreies Drucken mithilfe von Vorrichtungen, Schwächen klassischer Filmscharniere und scharnierlose Brillen aus dem FFF-Druck.",
-          "quellen": [
-            {
-              "titel": "Bambu Lab Blog: Emanuel Lugo and the Arcane arm that actually plays slots",
-              "url": "https://blog.bambulab.com/emanuel-lugo-and-the-arcane-arm-that-actually-plays-slots"
-            },
-            {
-              "titel": "Slant 3D: Why traditional compliant hinges always fail",
-              "url": "https://www.youtube.com/shorts/awcjoqryMkg"
-            },
-            {
-              "titel": "Hackaday 3D-Druck: Fixture Based 3D Printing for No Supports",
-              "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports"
-            },
-            {
-              "titel": "3Druck.com: Slowenisches Designstudio fertigt scharnierlose Sonnenbrille im FFF-3D",
-              "url": "https://3druck.com/case-studies/slowenisches-designstudio-fertigt-scharnierlose-sonnenbrille-im-fff-3d-druck-04167964"
-            }
-          ],
-          "datum": "2026-12-24"
-        },
-        {
-          "titel": "Multicolor / AMS",
-          "bereich": "Produktidee",
-          "tag": "",
-          "kurztext": "Mehrfarbdruck wird als prägendes Thema des Jahres 2026 beschrieben, und Snapmaker Orca wandelt Texturmodelle in Mehrfarbdrucke um. Die meisten Aufrufe hat eine mehrfarbige Lava-Kappe.",
-          "quellen": [
-            {
-              "titel": "3D Printing Industry: Snapmaker Orca 2.5.0 Beta Converts Textured Models into Multicolor 3D",
-              "url": "https://3dprintingindustry.com/news/snapmaker-orca-2-5-0-beta-converts-textured-models-into-multicolor-3d-prints-290852"
-            },
-            {
-              "titel": "Snapmaker: 🐍 Mecha Multicolor Medusa #3dprinting #3dprinted #snapmakeru1 #medusa",
-              "url": "https://www.youtube.com/shorts/ErjBpN3K08g"
-            },
-            {
-              "titel": "VoxelMatters: 2026: A new era of multi-color 3D printing is here",
-              "url": "https://www.voxelmatters.com/2026-a-new-era-of-multi-color-3d-printing-is-here"
-            },
-            {
-              "titel": "3DPrint.com: The AMS Time Capsule",
-              "url": "https://3dprint.com/339561/the-ams-time-capsule"
-            }
-          ],
-          "datum": "2026-12-31"
-        },
-        {
-          "titel": "Cosplay / Requisiten",
-          "bereich": "Produktidee",
-          "tag": "",
-          "kurztext": "Nur zwei Beiträge in 14 Tagen: ein Video zum Bau einer DOOM-Maske und ein fachfremder Artikel über Nebelfänger.",
-          "quellen": [
-            {
-              "titel": "Bambu Lab Blog: Emanuel Lugo and the Arcane arm that actually plays slots",
-              "url": "https://blog.bambulab.com/emanuel-lugo-and-the-arcane-arm-that-actually-plays-slots"
-            },
-            {
-              "titel": "Frankly Built: How to Make DOOM MASK!",
-              "url": "https://www.youtube.com/watch?v=xWFhXqM2QNQ"
-            },
-            {
-              "titel": "3D Printing Industry: 3D Printed Fog Harvesters Collect Seven Times More Water Than Flat Des",
-              "url": "https://3dprintingindustry.com/news/3d-printed-fog-harvesters-collect-seven-times-more-water-than-flat-design-290800"
-            }
-          ],
-          "datum": "2026-12-31"
-        },
-        {
           "titel": "Industrie / AM-Markt",
           "bereich": "Info",
           "tag": "",
-          "kurztext": "Vor allem Meldungen zu Metall-Druck, Rüstung und Forschung. Regional interessant: Die Münchner U-Bahn wird laut VoxelMatters mit 3D-gedruckten Ersatzteilen instand gehalten.",
+          "kurztext": "Zum Jahreswechsel dominieren Meldungen zu Metall-3D-Druck, Luftfahrt-Förderung und Reparatur per Kaltgasspritzen. Dazu kommen Marktausblicke auf 2027 (Titel: viele Daten, wenig Marge) und zum Farbdruck.",
           "quellen": [
             {
-              "titel": "3Druck.com: Metall-3D-Druck: Nippon Sanso und Mitsubishi Materials arbeiten an der",
-              "url": "https://3druck.com/industrie/metall-3d-druck-nippon-sanso-und-mitsubishi-materials-arbeiten-an-der-serienfertigung-12168329"
+              "titel": "VoxelMatters: Phase3D names RMS as Spanish metal AM inspection partner",
+              "url": "https://www.voxelmatters.com/phase3d-names-rms-as-spanish-metal-am-inspection-partner"
             },
             {
               "titel": "Slant 3D: Why No One Sells Voron | We Built a Competitor | SnowX Desktop Metal P",
               "url": "https://www.youtube.com/watch?v=ylQCGHWdZIQ"
+            }
+          ],
+          "datum": ""
+        },
+        {
+          "titel": "Druckfarm / Business",
+          "bereich": "Info",
+          "tag": "",
+          "kurztext": "Die Quellen drehen sich um den Aufbau von Druckfarmen und darum, aus 3D-Modellen ein Geschäft zu machen. Neu sind Bambuddy 1.4 mit Druckfarm-Funktionen und ein Desktop-UV-Drucker von LONGER.",
+          "quellen": [
+            {
+              "titel": "3DPrint.com: Additive Manufacturing 2027 Inflection Point Part 1: Data Rich and Mar",
+              "url": "https://3dprint.com/339521/additive-manufacturing-2027-inflection-point-part-1-data-rich-and-margin-poor"
+            },
+            {
+              "titel": "Slant 3D: How to turn 3D models into a real business",
+              "url": "https://www.youtube.com/shorts/0kwsnwahMHQ"
             }
           ],
           "datum": ""
@@ -900,29 +821,12 @@
           "kurztext": "Gemischte Branchenmeldungen: Snapmaker Orca 2.5.0 Beta, 3D-Scan ohne PC auf dem Smartphone (EXStar Mobile), mobiler Metalldruck für Reparaturen.",
           "quellen": [
             {
-              "titel": "3Druck.com: Elegoo Saturn 5 Ultra: Ankündigungsseite nennt 16K-LCD, automatische H",
-              "url": "https://3druck.com/drucker-und-produkte/elegoo-saturn-5-ultra-ankuendigungsseite-nennt-16k-lcd-automatische-harzzufuhr-und-beheizten-tank-09168314"
+              "titel": "3D Printing Industry: Anthropic Launches Claude 3D Builds to Turn Text Prompts into 3D Print",
+              "url": "https://3dprintingindustry.com/news/anthropic-launches-claude-3d-builds-to-turn-text-prompts-into-3d-printable-models-290761"
             },
             {
               "titel": "Snapmaker: U1 Video Guide: Snapmaker Orca Beginner's Guide: Getting Started",
               "url": "https://www.youtube.com/watch?v=ulKzoZemZOw"
-            }
-          ],
-          "datum": ""
-        },
-        {
-          "titel": "Druckfarm / Business",
-          "bereich": "Info",
-          "tag": "",
-          "kurztext": "Bambuddy 1.4, eine Open-Source-Alternative zur Bambu-Cloud, bringt neue Druckfarm-Funktionen und eine KI-Schnittstelle. Dazu Videos über Geschäftsmodelle im 3D-Druck sowie Jahresrückblicke und Ausblicke der Fachpresse.",
-          "quellen": [
-            {
-              "titel": "VoxelMatters: NASA opens SBIR funding call for large aerospace AM components",
-              "url": "https://www.voxelmatters.com/nasa-opens-sbir-funding-call-for-large-aerospace-am-components"
-            },
-            {
-              "titel": "Slant 3D: How to turn 3D models into a real business",
-              "url": "https://www.youtube.com/shorts/0kwsnwahMHQ"
             }
           ],
           "datum": ""
@@ -934,29 +838,12 @@
           "kurztext": "Mehrere neue Werkzeuge: MakoSlicer (laut Titel bis zu zwölfmal schneller als OrcaSlicer), Serev3D Slicer, Solidon3D für parametrische Gehäuse und Snapmaker Orca 2.5.0 Beta mit Textur-zu-Mehrfarbdruck.",
           "quellen": [
             {
-              "titel": "3Druck.com: Melta MK1: 3D-Drucker mit kippbarem Druckbett für nicht-planaren Druck",
-              "url": "https://3druck.com/drucker-und-produkte/melta-mk1-3d-drucker-mit-kippbarem-druckbett-fuer-nicht-planaren-druck-als-vorseriengeraet-fuer-1-299-euro-erhaeltlich-00168321"
+              "titel": "3D Printing Industry: Anthropic Launches Claude 3D Builds to Turn Text Prompts into 3D Print",
+              "url": "https://3dprintingindustry.com/news/anthropic-launches-claude-3d-builds-to-turn-text-prompts-into-3d-printable-models-290761"
             },
             {
               "titel": "Snapmaker: U1 Video Guide: Snapmaker Orca Beginner's Guide: Getting Started",
               "url": "https://www.youtube.com/watch?v=ulKzoZemZOw"
-            }
-          ],
-          "datum": ""
-        },
-        {
-          "titel": "Resin / SLA",
-          "bereich": "Info",
-          "tag": "",
-          "kurztext": "Neue Formlabs-Harze, Förderung für pflanzenbasierte Harze und ein IPA-freies Reinigungsmittel für SLA- und DLP-Bauteile.",
-          "quellen": [
-            {
-              "titel": "3Druck.com: Elegoo Saturn 5 Ultra: Ankündigungsseite nennt 16K-LCD, automatische H",
-              "url": "https://3druck.com/drucker-und-produkte/elegoo-saturn-5-ultra-ankuendigungsseite-nennt-16k-lcd-automatische-harzzufuhr-und-beheizten-tank-09168314"
-            },
-            {
-              "titel": "STL Flix 3D Printing: Viking RPG miniatures STL collection for resin printing.",
-              "url": "https://www.youtube.com/shorts/POckf4UPENY"
             }
           ],
           "datum": ""
